@@ -3,7 +3,7 @@
 // to Ofertas. The delete is published only when nothing else is waiting; the redirects are removed at the end.
 import { defineVideo } from '../../lib/rec';
 import { morePrivacy, quietTours } from '../_m1-lib/helpers';
-import { EXAMPLE_TITLE, SEO_42, clean, ensureExample, examplePage, pending, removeExample, removeRedirects } from '../_m45-lib/helpers';
+import { EXAMPLE_TITLE, SEO_42, clean, ensureExample, examplePage, onlyOursPending, publishAllIfOurs, removeExample, removeRedirects } from '../_m45-lib/helpers';
 
 export default defineVideo({
   id: '4.3',
@@ -156,8 +156,7 @@ export default defineVideo({
         [all.getByRole('button', { name: 'Ver o que está incluído' }), 'Ver o que está incluído'],
       ],
     });
-    const waiting = await pending(r);
-    const onlyMine = !waiting.docs.length && !waiting.siteDirty && waiting.deletes.every((d) => d.title === EXAMPLE_TITLE);
+    const onlyMine = await onlyOursPending(r);
     if (onlyMine) {
       const review = all.getByRole('button', { name: 'Revisar e publicar tudo' });
       await r.click(review, 'Hoje só tem esta exclusão pendente. Clique em Revisar e publicar tudo.');
@@ -202,7 +201,8 @@ export default defineVideo({
         point: [[side.getByRole('button', { name: 'Ofertas', exact: true }), 'Ofertas']],
       });
     }
-    // Off camera: leave no redirects from this example behind.
+    // Off camera: leave no redirects from this example behind (and publish that, when only our work is waiting).
     await removeRedirects(r);
+    if (!(await publishAllIfOurs(r))) process.stdout.write('    ! left unpublished: other changes are waiting\n');
   },
 });

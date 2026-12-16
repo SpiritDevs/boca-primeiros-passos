@@ -1,4 +1,6 @@
 // Helpers for modules 4 and 5 (páginas, menus). No script.ts here, so the CLI skips this folder.
+import { execFileSync } from 'node:child_process';
+import { readFileSync } from 'node:fs';
 import type { Page } from 'playwright';
 import type { Rec } from '../../lib/rec';
 
@@ -58,11 +60,58 @@ export async function pending(r: Rec) {
   return { docs, deletes: (b.publishState?.pendingDeletes ?? []) as { id: string; title: string }[], siteDirty: !!b.publishState?.siteDirty };
 }
 
+/** Top-level site paths (e.g. "settings.redirects") where the draft differs from the live release. Read-only query
+ * of the local development database; [] when nothing differs, null when it can't tell. */
+export async function siteDiff(r: Rec): Promise<string[] | null> {
+  try {
+    const pw = readFileSync('/Users/coreybaines/wb-tut/rec/data/development/postgres-password', 'utf8').trim();
+    const out = execFileSync(
+      'psql',
+      ['-h', '127.0.0.1', '-p', '55432', '-U', 'webbuildr', 'webbuildr_dev', '-At', '-c',
+        "SELECT r.site_json FROM project_meta m JOIN releases r ON r.project_id=m.project_id AND r.id=m.value WHERE m.project_id='prj_ob4vjcfdkq' AND m.key='current_release'"],
+      { env: { ...process.env, PGPASSWORD: pw }, encoding: 'utf8' },
+    );
+    const live = JSON.parse(out);
+    const draft = (await state(r)).site;
+    const diffs: string[] = [];
+    for (const k of new Set([...Object.keys(live), ...Object.keys(draft)])) {
+      if (k !== 'settings') {
+        if (JSON.stringify(live[k]) !== JSON.stringify(draft[k])) diffs.push(k);
+        continue;
+      }
+      for (const s of new Set([...Object.keys(live.settings ?? {}), ...Object.keys(draft.settings ?? {})]))
+        if (JSON.stringify(live.settings?.[s] ?? null) !== JSON.stringify(draft.settings?.[s] ?? null)) diffs.push(`settings.${s}`);
+    }
+    return diffs;
+  } catch {
+    return null;
+  }
+}
+
+/** Nothing but our own work is waiting for "Publicar tudo": no changed docs, only the example page deleted, and the
+ * site differs from the live one only in its redirects (which this video changes). */
+export async function onlyOursPending(r: Rec) {
+  const p = await pending(r);
+  if (p.docs.length || p.deletes.some((d) => d.title !== EXAMPLE_TITLE)) return false;
+  if (!p.siteDirty) return true;
+  const d = await siteDiff(r);
+  return !!d && d.every((x) => x === 'settings.redirects');
+}
+
+/** Publish everything, but only when what's waiting is our own (see onlyOursPending). */
+export async function publishAllIfOurs(r: Rec) {
+  const p = await pending(r);
+  if (!p.docs.length && !p.deletes.length && !p.siteDirty) return true;
+  if (!(await onlyOursPending(r))) return false;
+  await api(r).post('/admin/api/publish', {});
+  return true;
+}
+
 /** A deleted page stays live until a full publish. Run one only when nothing but our own deletes is waiting. */
 export async function purgeIfSafe(r: Rec) {
   const p = await pending(r);
   if (!p.deletes.length) return true;
-  if (p.docs.length || p.siteDirty || p.deletes.some((d) => d.title !== EXAMPLE_TITLE)) {
+  if (!(await onlyOursPending(r))) {
     process.stdout.write(`    ! not publishing the delete: other changes are waiting (${p.docs.map((d) => d.title).join(', ')}${p.siteDirty ? ', site settings' : ''})\n`);
     return false;
   }

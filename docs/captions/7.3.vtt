@@ -1,0 +1,238 @@
+WEBVTT
+
+1
+00:00:03.550 --> 00:00:06.952
+Quase todo parafuso da
+Boca vem em várias medidas.
+
+2
+00:00:06.962 --> 00:00:10.637
+Na loja, elas aparecem assim, numa grade.
+
+3
+00:00:11.250 --> 00:00:15.152
+O comprimento fica na horizontal,
+a espessura na vertical.
+
+4
+00:00:15.162 --> 00:00:18.587
+O cliente toca numa
+medida e põe a quantidade.
+
+5
+00:00:19.183 --> 00:00:23.295
+Onde a casa está riscada,
+aquela medida não é fabricada.
+
+6
+00:00:23.883 --> 00:00:28.008
+Vamos montar uma grade assim no
+painel, com um produto de exemplo.
+
+7
+00:00:28.617 --> 00:00:30.492
+Clique em Novo produto.
+
+8
+00:00:31.250 --> 00:00:32.390
+Dê um nome.
+
+9
+00:00:32.400 --> 00:00:36.237
+Aqui, parafuso sextavado inox, exemplo.
+
+10
+00:00:36.817 --> 00:00:38.529
+Em Categoria…
+
+11
+00:00:39.450 --> 00:00:41.475
+escolha Parafusos.
+
+12
+00:00:42.083 --> 00:00:44.798
+Em Variantes, clique em Com opções.
+
+13
+00:00:44.808 --> 00:00:47.408
+Cada opção é um tipo de medida.
+
+14
+00:00:48.017 --> 00:00:51.254
+Na primeira opção, escreva Comprimento.
+
+15
+00:00:51.850 --> 00:00:57.812
+Ao lado, os comprimentos, do menor para
+o maior, separados por ponto e vírgula.
+
+16
+00:00:58.417 --> 00:01:01.017
+Clique em Adicionar outra opção.
+
+17
+00:01:01.617 --> 00:01:03.704
+Esta se chama Diâmetro.
+
+18
+00:01:04.783 --> 00:01:12.770
+Nos diâmetros, a vírgula do número fica,
+como no resto da loja: 4,2, 4,8 e 6,3.
+
+19
+00:01:13.350 --> 00:01:16.265
+O ponto e vírgula separa
+uma medida da outra.
+
+20
+00:01:16.275 --> 00:01:21.837
+Quatro comprimentos vezes três diâmetros:
+o painel vai criar 12 variantes.
+
+21
+00:01:22.450 --> 00:01:24.412
+Clique em Criar o produto.
+
+22
+00:01:25.083 --> 00:01:27.670
+Abra a aba Variantes.
+
+23
+00:01:28.283 --> 00:01:32.983
+Aqui estão as duas opções, com as
+medidas na ordem em que você digitou.
+
+24
+00:01:33.583 --> 00:01:37.473
+Em Seletor na página do produto,
+escolha Grade de medidas.
+
+25
+00:01:37.483 --> 00:01:40.720
+Ela aparece quando o
+produto tem duas opções.
+
+26
+00:01:41.350 --> 00:01:44.273
+Pronto: a grade mostra
+todas as combinações,
+
+27
+00:01:44.283 --> 00:01:47.400
+comprimento de um lado
+e diâmetro do outro.
+
+28
+00:01:48.017 --> 00:01:50.682
+Agora, as medidas que não existem.
+
+29
+00:01:50.692 --> 00:01:53.242
+Desça até a lista de variantes.
+
+30
+00:01:53.817 --> 00:01:55.994
+Marque as que não são fabricadas.
+
+31
+00:01:56.004 --> 00:01:59.667
+Por exemplo, 38 por 4,2…
+
+32
+00:02:00.283 --> 00:02:02.845
+e 13 por 6,3.
+
+33
+00:02:03.450 --> 00:02:06.375
+Na barra que aparece, clique em Remover.
+
+34
+00:02:06.950 --> 00:02:09.450
+Suba de volta até a grade.
+
+35
+00:02:10.050 --> 00:02:12.952
+As duas medidas viraram um espaço vazio.
+
+36
+00:02:12.962 --> 00:02:17.987
+Na loja, o cliente vê essas casas
+riscadas, como não fabricadas.
+
+37
+00:02:18.583 --> 00:02:21.823
+E elas ficam guardadas
+em Combinações ausentes.
+
+38
+00:02:21.833 --> 00:02:26.333
+Se a Boca passar a ter uma delas,
+é só clicar para incluir de volta.
+
+39
+00:02:26.950 --> 00:02:29.200
+Suba até as opções.
+
+40
+00:02:29.783 --> 00:02:33.673
+Para uma medida nova, use o
+Adicionar ao lado dos valores.
+
+41
+00:02:33.683 --> 00:02:36.445
+Digite a medida e aperte Enter.
+
+42
+00:02:37.050 --> 00:02:38.357
+Uma regra importante:
+
+43
+00:02:38.367 --> 00:02:41.933
+use sempre os mesmos nomes de
+opção em todos os produtos,
+
+44
+00:02:41.943 --> 00:02:43.690
+como Comprimento e Diâmetro.
+
+45
+00:02:43.700 --> 00:02:47.675
+É assim que os filtros da
+categoria juntam os parafusos.
+
+46
+00:02:48.283 --> 00:02:49.610
+Clique em Salvar.
+
+47
+00:02:49.620 --> 00:02:53.458
+Este exemplo continua como
+rascunho, fora do site.
+
+48
+00:02:54.050 --> 00:02:54.540
+Pronto.
+
+49
+00:02:54.550 --> 00:02:57.609
+Com a grade, o cliente acha
+a medida certa num toque,
+
+50
+00:02:57.619 --> 00:02:59.837
+e vê na hora o que a Boca não tem.
+
+51
+00:03:01.350 --> 00:03:07.602
+Dica: Separe as medidas com ponto e vírgula
+e deixe a vírgula do número, como 4,2.
+
+52
+00:03:07.612 --> 00:03:11.828
+E use sempre os mesmos nomes,
+Comprimento, Diâmetro, Espessura,
+
+53
+00:03:11.838 --> 00:03:16.112
+em todos os produtos, para os
+filtros da loja juntarem tudo.

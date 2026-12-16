@@ -135,8 +135,12 @@ export default defineVideo({
       'Ocultar do site tira a seção do site, sem apagar.',
       { target: hide },
     );
-    await r.say('Ela continua aqui no editor, apagadinha, para você mostrar de novo quando quiser. Bom para avisos que voltam, como horário de feriado.', {
-      point: [[added.nth(1), 'apagadinha']],
+    await r.say('Ela continua aqui no editor, apagadinha e marcada como Oculto. Para mostrar de novo, é só clicar em Mostrar. Bom para avisos que voltam, como horário de feriado.', {
+      point: [
+        [added.nth(1), 'apagadinha'],
+        [p.getByText('Oculto', { exact: true }).first(), 'Oculto'],
+        [p.getByRole('button', { name: 'Mostrar', exact: true }).first(), 'clicar em Mostrar'],
+      ],
     });
     const del = p.getByRole('button', { name: 'Excluir', exact: true });
     await r.act(
