@@ -1,0 +1,35 @@
+{
+  "resumo": "Hoje o site da Boca abre no endereço que veio com o Webbuildr. Quando vocês quiserem, ele passa para bocadosparafusos.com.br. Quem faz a troca é a nossa equipe. Aqui você vê onde ficam os endereços, o que acontece quando o domínio entra e o que vocês precisam fornecer.",
+  "passos": [
+    "No painel do site, abra Domínios, no menu do lado.",
+    "O Endereço padrão (boca.webbuildr.space) é o Principal hoje. Ele sempre funciona e não pode ser removido.",
+    "A nossa equipe clica em Adicionar domínio, digita bocadosparafusos.com.br e deixa marcado Redirecionar domínios raiz para www.",
+    "Entram dois endereços: www.bocadosparafusos.com.br, que abre o site, e bocadosparafusos.com.br, que leva para o com www.",
+    "A ficha do domínio mostra Aguardando DNS e a lista dos registros DNS (tipo, nome e valor).",
+    "Vocês dão acesso à nossa equipe na conta do Registro.br ou criam lá os registros que a gente mandar por e-mail.",
+    "Quando o status fica verde, em Conectado, a equipe clica em Tornar principal. O endereço antigo passa a levar o cliente para o novo, na mesma página."
+  ],
+  "dicas": [
+    "Anotem a data de vencimento do domínio no Registro.br. Domínio vencido tira do ar o site e o e-mail da loja.",
+    "Ponham o endereço novo no cartão de visita, na fachada e no WhatsApp só depois que ele aparecer como Conectado.",
+    "Links antigos mandados no WhatsApp continuam funcionando: eles levam para a mesma página no endereço novo."
+  ],
+  "perguntas": [
+    {
+      "p": "Precisamos fazer alguma coisa no painel?",
+      "r": "Não. A nossa equipe adiciona o domínio e confere a ligação. De vocês, só precisamos do acesso à conta do Registro.br, ou que vocês criem lá os registros que a gente mandar por e-mail."
+    },
+    {
+      "p": "Quanto tempo leva?",
+      "r": "Depois que os registros entram no Registro.br, costuma levar menos de uma hora. Às vezes leva até um dia para chegar a todo mundo. Nesse meio-tempo, o site continua no ar no endereço de hoje."
+    },
+    {
+      "p": "O e-mail contato@bocadosparafusos.com.br vai parar?",
+      "r": "Não. O e-mail é outro serviço, e o Webbuildr não cuida de e-mail. A troca mexe só nos registros do site, e os registros do e-mail ficam como estão."
+    },
+    {
+      "p": "Precisa comprar certificado para o cadeado do https?",
+      "r": "Não. O cadeado vem sozinho quando o domínio fica Conectado. Não precisa comprar nem renovar certificado."
+    }
+  ]
+}

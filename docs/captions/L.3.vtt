@@ -1,0 +1,284 @@
+WEBVTT
+
+1
+00:00:03.550 --> 00:00:07.987
+Marcelo, Roberta: hoje a Boca
+trabalha só com orçamento.
+
+2
+00:00:08.583 --> 00:00:13.036
+Para vender direto no site, com
+Pix e cartão, tudo começa aqui,
+
+3
+00:00:13.046 --> 00:00:16.058
+em Comércio, Configurações, Pagamentos.
+
+4
+00:00:16.683 --> 00:00:18.848
+Quem recebe o dinheiro é o Stripe.
+
+5
+00:00:18.858 --> 00:00:22.208
+Este quadro diz: Ainda não conectado.
+
+6
+00:00:22.817 --> 00:00:26.005
+Para conectar, o Stripe
+pede os dados da empresa,
+
+7
+00:00:26.015 --> 00:00:29.267
+a conta bancária e um
+documento de identidade.
+
+8
+00:00:29.883 --> 00:00:33.260
+O botão Conectar Stripe
+leva às contas de pagamento.
+
+9
+00:00:33.270 --> 00:00:34.595
+Clique nele.
+
+10
+00:00:35.217 --> 00:00:39.069
+O Stripe ainda precisa ser
+liberado pela equipe do Webbuildr.
+
+11
+00:00:39.079 --> 00:00:41.779
+Por isso, usamos o modo de teste.
+
+12
+00:00:42.383 --> 00:00:44.470
+Clique em Adicionar conta.
+
+13
+00:00:45.083 --> 00:00:49.983
+O provedor é Pagamentos de teste: nenhum
+dinheiro de verdade é movimentado.
+
+14
+00:00:50.583 --> 00:00:52.670
+Clique em Adicionar conta.
+
+15
+00:00:53.283 --> 00:00:56.158
+Pronto: é a conta padrão da Boca.
+
+16
+00:00:56.750 --> 00:01:01.712
+De volta à loja, o quadro agora
+mostra Pagamentos de teste, Conectado.
+
+17
+00:01:02.317 --> 00:01:06.167
+Em Formas de pagamento, o
+cartão fica sempre ligado.
+
+18
+00:01:06.783 --> 00:01:08.995
+O Pix também já está ligado.
+
+19
+00:01:09.583 --> 00:01:13.458
+Mais abaixo vem o mais
+importante: o Modo de venda.
+
+20
+00:01:14.050 --> 00:01:15.690
+Orçamento é como hoje.
+
+21
+00:01:15.700 --> 00:01:17.402
+Comprar vende direto.
+
+22
+00:01:17.412 --> 00:01:19.775
+Ambos deixa o cliente escolher.
+
+23
+00:01:20.383 --> 00:01:26.185
+Para a Boca, Ambos: quem quer pagar, paga;
+quem quer preço especial, pede orçamento.
+
+24
+00:01:26.195 --> 00:01:27.783
+Clique em Ambos.
+
+25
+00:01:28.383 --> 00:01:30.573
+Clique em Salvar alterações.
+
+26
+00:01:30.583 --> 00:01:33.558
+Vale na hora, sem publicar o site.
+
+27
+00:01:34.183 --> 00:01:38.883
+Agora, a aba Checkout: a
+página onde o cliente paga.
+
+28
+00:01:39.483 --> 00:01:43.208
+Pedido mínimo recusa
+pedidos abaixo de um valor.
+
+29
+00:01:43.817 --> 00:01:48.219
+Página de termos e Página de
+devoluções ganham um link no checkout.
+
+30
+00:01:48.229 --> 00:01:50.329
+Vamos escolher as duas.
+
+31
+00:01:50.950 --> 00:01:53.112
+Abra Página de termos.
+
+32
+00:01:53.717 --> 00:01:55.467
+Digite Termos.
+
+33
+00:01:56.883 --> 00:01:58.658
+E escolha a página.
+
+34
+00:01:59.517 --> 00:02:02.354
+Agora, Página de devoluções.
+
+35
+00:02:02.950 --> 00:02:04.650
+Digite Trocas.
+
+36
+00:02:06.117 --> 00:02:07.892
+E escolha a página.
+
+37
+00:02:08.750 --> 00:02:11.225
+Clique em Salvar alterações.
+
+38
+00:02:11.817 --> 00:02:17.654
+Logo abaixo ficam os Documentos
+fiscais dos clientes: o CPF ou CNPJ.
+
+39
+00:02:18.250 --> 00:02:24.037
+Quando a Boca emitir nota fiscal pelo site,
+deixe o CPF do checkout em Obrigatório.
+
+40
+00:02:24.650 --> 00:02:29.340
+No site, com preços de exemplo, o
+botão agora é Adicionar ao carrinho.
+
+41
+00:02:29.350 --> 00:02:30.700
+Clique nele.
+
+42
+00:02:31.317 --> 00:02:33.054
+Clique em Ver carrinho.
+
+43
+00:02:33.950 --> 00:02:38.528
+No carrinho, o cliente escolhe:
+Finalizar compra, para pagar agora,
+
+44
+00:02:38.538 --> 00:02:40.500
+ou Enviar como orçamento.
+
+45
+00:02:41.083 --> 00:02:43.145
+Clique em Finalizar compra.
+
+46
+00:02:43.750 --> 00:02:46.362
+Preencha como o cliente: o e-mail,
+
+47
+00:02:47.150 --> 00:02:50.250
+depois o nome, o celular e o CPF.
+
+48
+00:02:50.850 --> 00:02:52.562
+Clique em Continuar.
+
+49
+00:02:53.483 --> 00:02:55.910
+A entrega fica para o próximo vídeo.
+
+50
+00:02:55.920 --> 00:02:58.845
+Aqui, escolha Retirar na loja.
+
+51
+00:02:59.450 --> 00:03:02.750
+A Loja Itaipu já vem marcada, e é grátis.
+
+52
+00:03:03.350 --> 00:03:05.062
+Clique em Continuar.
+
+53
+00:03:05.983 --> 00:03:13.145
+No modo de teste, aparece só o Pagamento
+de teste, com o cartão 4242 já preenchido.
+
+54
+00:03:13.717 --> 00:03:18.429
+Com o Stripe da Boca conectado, aqui
+aparecem o Pix e o cartão de verdade.
+
+55
+00:03:19.050 --> 00:03:20.550
+Clique em Pagar.
+
+56
+00:03:21.683 --> 00:03:23.960
+Pronto: Obrigado pelo pedido.
+
+57
+00:03:23.970 --> 00:03:28.833
+E a faixa amarela avisa: pedido de
+teste, nenhum dinheiro foi cobrado.
+
+58
+00:03:29.450 --> 00:03:34.762
+No painel, a compra já aparece em
+Comércio, Pedidos, no alto da lista.
+
+59
+00:03:35.350 --> 00:03:39.900
+Está marcada como Pedido de teste,
+paga, e espera em Para embalar.
+
+60
+00:03:40.483 --> 00:03:43.689
+Antes de vender de verdade:
+conectem o Stripe da Boca,
+
+61
+00:03:43.699 --> 00:03:48.058
+confiram os preços e façam uma compra
+pequena com um cartão de vocês.
+
+62
+00:03:49.083 --> 00:03:53.487
+Dica: Faça a primeira compra de
+verdade com o cartão da própria loja,
+
+63
+00:03:53.497 --> 00:03:54.510
+num item barato.
+
+64
+00:03:54.520 --> 00:03:58.245
+Você vê tudo o que o cliente
+vê, do carrinho ao e-mail.

@@ -1,0 +1,251 @@
+WEBVTT
+
+1
+00:00:03.550 --> 00:00:06.835
+Marcelo, Roberta: hoje
+a Boca só faz orçamento,
+
+2
+00:00:06.845 --> 00:00:09.990
+então a nota fiscal pelo
+site está desligada.
+
+3
+00:00:10.000 --> 00:00:14.287
+Quando vocês venderem pelo site,
+ela se liga em Configurações.
+
+4
+00:00:14.917 --> 00:00:16.704
+Abra a aba Imposto.
+
+5
+00:00:17.550 --> 00:00:22.875
+O quadro Brasil: CNPJ e NF-e tem o
+que a nota precisa saber da loja.
+
+6
+00:00:23.450 --> 00:00:26.627
+Em CNPJ vai o CNPJ da Boca.
+
+7
+00:00:26.637 --> 00:00:29.525
+No vídeo usamos um número de exemplo.
+
+8
+00:00:30.117 --> 00:00:34.032
+Em Inscrição Estadual, o
+número da loja na Sefaz do Rio.
+
+9
+00:00:34.042 --> 00:00:36.292
+O contador tem os dois.
+
+10
+00:00:36.883 --> 00:00:42.708
+Agora, o Provedor de NF-e: a empresa que
+manda cada nota para a Sefaz autorizar.
+
+11
+00:00:43.283 --> 00:00:45.885
+Para valer, é a Focus NFe.
+
+12
+00:00:45.895 --> 00:00:50.695
+Para treinar, tem o Provedor de
+teste, que não emite nada de verdade.
+
+13
+00:00:51.317 --> 00:00:54.367
+No vídeo, escolha Provedor de teste.
+
+14
+00:00:54.983 --> 00:01:00.685
+Em Ambiente, Homologação é o modo de
+testes da Sefaz: a nota sai, mas não vale.
+
+15
+00:01:00.695 --> 00:01:03.258
+Produção é a nota de verdade.
+
+16
+00:01:03.883 --> 00:01:06.935
+Em Série, use o número
+que o contador indicar.
+
+17
+00:01:06.945 --> 00:01:12.533
+Se a loja já emite NF-e por outro
+sistema, escolha outra série, como a 2.
+
+18
+00:01:13.150 --> 00:01:17.900
+Assim os números das notas do site
+não se cruzam com os do outro sistema.
+
+19
+00:01:18.517 --> 00:01:20.992
+Clique em Salvar alterações.
+
+20
+00:01:21.583 --> 00:01:23.160
+Pronto, salvo.
+
+21
+00:01:23.170 --> 00:01:26.145
+Vale na hora, sem publicar o site.
+
+22
+00:01:26.750 --> 00:01:28.615
+E a Focus NFe?
+
+23
+00:01:28.625 --> 00:01:30.265
+A conta é de vocês.
+
+24
+00:01:30.275 --> 00:01:34.575
+Lá vai o cadastro da empresa
+e o certificado digital A1.
+
+25
+00:01:35.183 --> 00:01:38.588
+A Sefaz também precisa liberar
+a empresa para emitir NF-e.
+
+26
+00:01:38.598 --> 00:01:41.320
+Normalmente é o contador quem cuida disso.
+
+27
+00:01:41.917 --> 00:01:46.407
+Com tudo pronto, a equipe do Webbuildr
+liga a conta da Focus à loja.
+
+28
+00:01:46.417 --> 00:01:49.217
+Essa ligação não tem campo aqui na tela.
+
+29
+00:01:49.817 --> 00:01:53.960
+Resumindo, peça ao contador
+o CNPJ, a Inscrição Estadual,
+
+30
+00:01:53.970 --> 00:01:56.479
+o regime de impostos e a série.
+
+31
+00:01:57.083 --> 00:01:59.235
+Agora, um pedido pago.
+
+32
+00:01:59.245 --> 00:02:03.385
+A Cliente Exemplo acabou de comprar
+no site, com um cartão de teste.
+
+33
+00:02:03.395 --> 00:02:05.170
+Clique em Pedidos.
+
+34
+00:02:05.783 --> 00:02:08.558
+Abra o pedido dela, o 1009.
+
+35
+00:02:09.150 --> 00:02:11.100
+Desça até NF-e.
+
+36
+00:02:11.783 --> 00:02:15.510
+A nota já foi para a Sefaz sozinha,
+assim que o pedido foi pago.
+
+37
+00:02:15.520 --> 00:02:18.008
+Ninguém precisou clicar em nada.
+
+38
+00:02:18.617 --> 00:02:22.082
+E repare: Homologação, sem valor fiscal.
+
+39
+00:02:22.092 --> 00:02:24.017
+É uma nota de teste.
+
+40
+00:02:24.617 --> 00:02:27.557
+A Sefaz costuma levar um ou dois minutos.
+
+41
+00:02:27.567 --> 00:02:30.792
+Para não esperar, clique
+em Verificar agora.
+
+42
+00:02:31.383 --> 00:02:32.523
+Autorizada.
+
+43
+00:02:32.533 --> 00:02:36.033
+Aqui ficam o número da
+nota e a chave de acesso.
+
+44
+00:02:36.617 --> 00:02:39.044
+Em DANFE fica o PDF da nota.
+
+45
+00:02:39.054 --> 00:02:42.279
+O XML é o arquivo que o contador pede.
+
+46
+00:02:42.883 --> 00:02:45.348
+O site não manda a nota para o cliente.
+
+47
+00:02:45.358 --> 00:02:48.795
+Baixe o DANFE e envie
+por e-mail ou WhatsApp.
+
+48
+00:02:49.417 --> 00:02:52.907
+Se precisar cancelar, use Cancelar NF-e.
+
+49
+00:02:52.917 --> 00:02:58.079
+A Sefaz pede um motivo, e em geral
+só aceita até 24 horas depois.
+
+50
+00:02:58.650 --> 00:03:02.452
+Cancelar a nota não cancela o
+pedido nem devolve o dinheiro.
+
+51
+00:03:02.462 --> 00:03:04.787
+Isso se faz no próprio pedido.
+
+52
+00:03:05.383 --> 00:03:09.430
+Antes de ligar de verdade: o
+contador confere uma nota de teste,
+
+53
+00:03:09.440 --> 00:03:13.620
+vocês mudam o Ambiente para
+Produção, e a equipe liga a Focus.
+
+54
+00:03:15.117 --> 00:03:17.457
+Dica: Antes de passar para Produção,
+
+55
+00:03:17.467 --> 00:03:20.657
+peça ao contador para
+conferir uma nota de teste.
+
+56
+00:03:20.667 --> 00:03:24.529
+Uma nota errada em Produção
+dá trabalho para cancelar.

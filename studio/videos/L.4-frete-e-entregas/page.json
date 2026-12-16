@@ -1,0 +1,31 @@
+{
+  "resumo": "Onde se configura o frete quando o site vender direto: a retirada nas duas lojas, a entrega em Niterói com o carro da loja (por faixa de CEP, grátis acima de um valor), uma zona com tarifa para o estado do Rio e o Melhor Envio para Correios e transportadoras. No fim, o que o cliente vê no carrinho e no checkout.",
+  "passos": [
+    "No painel, abra Comércio › Configurações › Frete. Em Retirada na loja, confira que a Loja Itaipu e a Loja Piratininga estão ligadas (horários e instruções ficam em Locais).",
+    "Em Entrega local, clique em Adicionar área. Dê um nome que o cliente entende (Entrega em Niterói) e escolha em Sai de a loja de onde o carro sai.",
+    "Em CEPs, escreva a faixa de Niterói: 24000-000–24399-999. Para mais faixas ou CEPs soltos, separe por vírgula.",
+    "Marque os dias de entrega, confira o Preço, ponha o valor em Grátis acima de e clique em Salvar.",
+    "Para mais longe, use Zonas: cada zona cobre estados ou faixas de CEP e tem as suas tarifas, com preço e prazo. Em cada tarifa dá para ligar o frete grátis acima de um valor.",
+    "Para Correios e transportadoras, clique em Conectar uma transportadora e escolha Melhor Envio. Ele pede o Token, gerado no site do Melhor Envio, e um e-mail de contato.",
+    "Confira como cliente: no carrinho, digite um CEP em Calcular frete e clique em Calcular. Faça isso com um CEP de Niterói e com um de fora."
+  ],
+  "dicas": [
+    "Comece com a retirada e a entrega em Niterói. Quando a entrega local estiver redonda, abram o resto do estado.",
+    "Escreva o CEP com os oito números. Uma faixa vai do menor para o maior, como 24000-000–24399-999.",
+    "A etiqueta do Melhor Envio é paga com o saldo da conta de vocês lá. Deixe saldo antes de despachar."
+  ],
+  "perguntas": [
+    {
+      "p": "O cliente de Niterói vê a entrega local e também a tarifa do estado?",
+      "r": "Sim. Para um CEP de Niterói aparecem a Entrega em Niterói, com as próximas datas, a tarifa do estado e a retirada nas lojas. O cliente escolhe a que preferir."
+    },
+    {
+      "p": "Preciso publicar o site depois de mudar o frete?",
+      "r": "Não. O frete entra no ar assim que você salva."
+    },
+    {
+      "p": "Sem Melhor Envio, como mando para outro estado?",
+      "r": "Crie uma zona para esses estados com uma tarifa de preço fixo, por peso ou pelo total do carrinho. A etiqueta, nesse caso, vocês fazem no site da transportadora."
+    }
+  ]
+}

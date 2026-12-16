@@ -1,0 +1,36 @@
+{
+  "resumo": "Para quando a Boca quiser mostrar preços no site. Você acha os produtos que ainda estão sem preço, dá preço a uma embalagem na aba Preços, reajusta muitos preços de uma vez no Editor em massa e desliga Ocultar preços dos clientes. No vídeo os preços são de exemplo.",
+  "passos": [
+    "Em Comércio › Produtos, abra os filtros e escolha Sem preço › Preço sob consulta. A lista mostra os produtos que ainda têm alguma medida sem preço.",
+    "Abra o produto e vá na aba Preços. Em Preços para, escolha a medida ou a embalagem (por exemplo 6 × 30 mm × 100 un.).",
+    "Digite o preço da embalagem em Preço. Logo abaixo o painel mostra quanto dá por peça, para você conferir a conta. Clique em Salvar: o preço vai ao ar na hora.",
+    "Para mudar muitos preços de uma vez, abra Produtos › Editor em massa e filtre por Marca ou Categoria.",
+    "Marque todas as linhas, escolha Alterar em %, digite a porcentagem e, em Arredondar para, escolha 5 centavos ou .95. Clique em Aplicar e confira as células em amarelo.",
+    "Clique em Salvar alterações no alto do Editor em massa.",
+    "Em Comércio › Configurações › Geral, desligue Ocultar preços dos clientes e clique em Salvar alterações.",
+    "Abra o site e confira um produto e uma categoria: os preços já aparecem."
+  ],
+  "dicas": [
+    "Quando o fornecedor reajustar, filtre pela marca no Editor em massa e aplique a porcentagem de uma vez. Leva um minuto, e o site muda na hora.",
+    "Antes de desligar Ocultar preços, use o filtro Sem preço. A lista precisa estar vazia, senão o cliente vê Consultar preço em alguns produtos e preço em outros.",
+    "Com os preços à mostra, produto sem controle de estoque aparece como Disponível. Se alguma medida falta com frequência, combinem quem atualiza o estoque."
+  ],
+  "perguntas": [
+    {
+      "p": "Se eu mostrar os preços, o cliente já pode pagar pelo site?",
+      "r": "Não. Enquanto o Modo de venda estiver em Orçamento, o botão continua Adicionar ao orçamento e todo carrinho vira pedido de orçamento. Para receber pagamento pelo site, o modo muda para Comprar ou Ambos, como mostra o vídeo de pagamentos."
+    },
+    {
+      "p": "O que acontece com os orçamentos que já mandei?",
+      "r": "Nada muda. Cada orçamento guarda os preços que vocês deram. Os pedidos novos chegam com os preços do site já preenchidos, e vocês conferem e enviam como sempre."
+    },
+    {
+      "p": "O preço é do pacote ou da peça?",
+      "r": "Do jeito que o produto é vendido. Num produto em pacote, como o Pacote c/ 100, o preço é da embalagem. Na aba Preços o painel mostra quanto dá por peça, só para vocês conferirem; no site o cliente vê o preço do pacote."
+    },
+    {
+      "p": "Preciso publicar o site depois de mudar preços?",
+      "r": "Não. Preços e a chave Ocultar preços dos clientes valem assim que você salva."
+    }
+  ]
+}

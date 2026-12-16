@@ -1,0 +1,35 @@
+{
+  "resumo": "Quando a Boca vender pelo site, cada pedido pago pode ganhar a sua NF-e sem ninguém clicar em nada. Neste vídeo você vê onde ficam os dados da nota (CNPJ, Inscrição Estadual, provedor, ambiente e série), o que pedir ao contador e à Focus NFe, e onde a nota aparece no pedido. Tudo foi filmado com o Provedor de teste, em Homologação: nenhuma nota de verdade foi emitida.",
+  "passos": [
+    "Em Comércio › Configurações, abra a aba Imposto.",
+    "No quadro Brasil: CNPJ e NF-e, preencha o CNPJ e a Inscrição Estadual da loja.",
+    "Em Provedor de NF-e, escolha Focus NFe (para treinar, Provedor de teste).",
+    "Deixe o Ambiente em Homologação (testes) até o contador aprovar uma nota de teste.",
+    "Em Série, use o número que o contador indicar e clique em Salvar alterações.",
+    "Peça à equipe do Webbuildr para ligar a conta da Focus NFe à loja.",
+    "Quando um pedido for pago, abra o pedido e desça até NF-e: lá ficam o número, a chave de acesso, o DANFE e o XML."
+  ],
+  "dicas": [
+    "Antes de passar para Produção, peça ao contador para conferir uma nota de teste. Uma nota errada em Produção dá trabalho para cancelar.",
+    "Se a loja já emite NF-e por outro sistema, use outra série no site. Assim os números das notas não se cruzam.",
+    "O site não manda a nota para o cliente. Baixe o DANFE no pedido e envie junto com a confirmação, por e-mail ou WhatsApp."
+  ],
+  "perguntas": [
+    {
+      "p": "Preciso clicar em algum botão para emitir a nota?",
+      "r": "Não. Quando o pedido é pago, no site ou quando vocês clicam em Marcar como pago, o site pede a nota sozinho ao provedor. Se a Sefaz rejeitar, aparece o motivo e o botão Emitir de novo."
+    },
+    {
+      "p": "Onde coloco o certificado digital?",
+      "r": "No painel da Focus NFe, não no Webbuildr. A conta da Focus é da Boca. Depois, a equipe do Webbuildr liga essa conta à loja."
+    },
+    {
+      "p": "O que é Homologação?",
+      "r": "É o modo de testes da Sefaz. A nota sai, mas não tem valor fiscal. Só mude para Produção quando o contador conferir uma nota de teste."
+    },
+    {
+      "p": "Cancelar a nota cancela o pedido?",
+      "r": "Não. Cancelar NF-e cancela só a nota, e a Sefaz em geral só aceita até 24 horas depois de autorizar. O pedido e o reembolso vocês resolvem no próprio pedido."
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "resumo": "Quando a Boca vender pelo site com entrega, cada pedido pago passa por Pedidos: separar as peças, marcar como enviado com o código dos Correios e, se o cliente devolver alguma coisa, aprovar, receber e reembolsar. Tudo foi filmado em modo de teste, com o pedido da Cliente Exemplo: nenhum dinheiro de verdade se moveu.",
+  "passos": [
+    "Em Comércio › Pedidos, abra a aba Para embalar.",
+    "Marque o pedido e clique em Imprimir lista de separação. Vá marcando as peças conforme separa.",
+    "Abra o pedido e clique em Marcar como enviado.",
+    "Confira o que vai na remessa e de qual loja sai.",
+    "Cole o Código de rastreamento, escreva a Transportadora (Correios) e deixe marcado Avisar o cliente por e-mail que está a caminho.",
+    "Clique em Marcar como enviado. O cliente recebe o e-mail com o código.",
+    "Quando o cliente pedir uma devolução, abra a aba Devoluções e o pedido. Clique em Aprovar, depois em Marcar como recebida quando a peça chegar.",
+    "Clique em Reembolsar para devolver o dinheiro e fechar a devolução."
+  ],
+  "dicas": [
+    "Cole o código de rastreio no mesmo dia em que a caixa sai. O cliente para de perguntar \"cadê meu pedido?\" no WhatsApp.",
+    "Leve o celular pela loja com a lista de separação aberta. As marcações ficam guardadas enquanto você separa.",
+    "Só clique em Marcar como recebida depois de conferir a peça no balcão. Peça com defeito não volta para o estoque."
+  ],
+  "perguntas": [
+    {
+      "p": "Dá para mandar parte do pedido agora e o resto depois?",
+      "r": "Dá. Em Marcar como enviado, diminua a quantidade das peças que ainda não chegaram. O pedido continua em Para embalar com o que falta, e o cliente recebe outro e-mail quando o resto sair."
+    },
+    {
+      "p": "E se o cliente devolver pelo WhatsApp, sem pedir no site?",
+      "r": "Abra o pedido e use Reembolsar, na parte de Pagamento. Lá você escolhe as peças que voltaram, a loja onde elas voltam para o estoque e o motivo."
+    },
+    {
+      "p": "O dinheiro volta na hora?",
+      "r": "No vídeo, não: a loja está em modo de teste e nenhum dinheiro se move. Na loja de verdade, o reembolso volta pelo mesmo meio de pagamento, e o banco pode levar alguns dias úteis para mostrar."
+    },
+    {
+      "p": "O cliente fica sabendo de cada passo?",
+      "r": "Sim. Ele recebe um e-mail quando o pedido sai, e a cada etapa da devolução: aprovada, recebida e reembolsada."
+    }
+  ]
+}

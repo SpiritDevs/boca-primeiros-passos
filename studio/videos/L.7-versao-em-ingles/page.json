@@ -1,0 +1,36 @@
+{
+  "resumo": "O site da Boca tem uma versão em inglês, no endereço com /en no final. Veja onde ficam os idiomas, o que o cliente de fora vê, onde ficam os textos em inglês, como corrigir um texto e como desligar o inglês se vocês decidirem não manter.",
+  "passos": [
+    "Clique na engrenagem (Configurações do site) e, em Site, abra Idiomas.",
+    "Confira a linha do inglês: a barra mostra quanto está traduzido, e Publicado quer dizer que os clientes já veem.",
+    "No site, clique em Idioma e escolha English para ver o que o cliente de fora vê.",
+    "No painel, abra Traduções e procure o texto pelo nome em português, por exemplo o nome de um produto.",
+    "Clique na linha, corrija o inglês e clique em Salvar. Se estiver certo, clique em Marcar como revisada.",
+    "Em Filtros, escolha Precisa de revisão ou Desatualizada para ver o que conferir.",
+    "Para corrigir na página: abra o site, mude para English, clique em Editar página, clique no texto, corrija no quadro e clique em Salvar. Depois, publique.",
+    "Para desligar o inglês: em Idiomas, abra o inglês, escolha Oculto em Visitantes e publique o site."
+  ],
+  "dicas": [
+    "Mudou um texto em português? Abra a mesma página em inglês e confira. O texto antigo em inglês continua no ar até alguém corrigir.",
+    "Hoje a tradução automática da Boca não está ligada. Texto novo aparece em português no site em inglês até alguém traduzir.",
+    "Oculto é mais fácil de desfazer que Remover: as traduções ficam guardadas e voltam quando vocês escolhem Publicado de novo."
+  ],
+  "perguntas": [
+    {
+      "p": "Criei um produto novo. Por que o nome dele aparece em português no site em inglês?",
+      "r": "Os nomes dos produtos em inglês ficam em Traduções, como Textos do catálogo da loja. Um produto novo, ou com nome mudado, ainda não está lá. Peçam à equipe Webbuildr para colocar os textos novos em Traduções, e aí é só escrever o inglês."
+    },
+    {
+      "p": "Mudei um texto em português. O inglês muda sozinho?",
+      "r": "Não. A tradução automática da Boca ainda não está ligada. O inglês antigo continua no site e aparece como Desatualizada em Traduções. Corrijam vocês mesmos ou peçam à equipe Webbuildr."
+    },
+    {
+      "p": "Se eu desligar o inglês, perco as traduções?",
+      "r": "Não. Com Oculto, o inglês sai do site e as traduções ficam guardadas. Para voltar, escolham Publicado de novo e publiquem."
+    },
+    {
+      "p": "Preciso publicar depois de corrigir um texto em inglês?",
+      "r": "Sim. Um texto em inglês corrigido no editor ou em Traduções fica como rascunho até alguém publicar, como qualquer mudança no site."
+    }
+  ]
+}

@@ -1,0 +1,208 @@
+WEBVTT
+
+1
+00:00:03.550 --> 00:00:08.815
+Marcelo, Roberta: hoje o site da Boca
+usa o endereço que veio com o Webbuildr.
+
+2
+00:00:08.825 --> 00:00:13.415
+Quando quiserem, ele vira
+bocadosparafusos.com.br.
+
+3
+00:00:13.425 --> 00:00:16.075
+Os endereços ficam em Domínios.
+
+4
+00:00:16.683 --> 00:00:19.510
+O primeiro da lista é o Endereço padrão.
+
+5
+00:00:19.520 --> 00:00:22.683
+A estrela mostra que
+hoje ele é o Principal.
+
+6
+00:00:23.283 --> 00:00:28.023
+No painel de vocês, ele aparece
+como boca.webbuildr.space.
+
+7
+00:00:28.033 --> 00:00:32.295
+Aqui o nome é outro porque o vídeo
+foi gravado numa cópia de testes.
+
+8
+00:00:32.883 --> 00:00:37.510
+Enquanto o site fica nesse endereço,
+o Google não mostra a Boca nas buscas.
+
+9
+00:00:37.520 --> 00:00:41.895
+Com um domínio próprio como principal,
+o site pode aparecer no Google.
+
+10
+00:00:42.517 --> 00:00:46.104
+Abra o endereço padrão para
+ver o que acontece com ele.
+
+11
+00:00:46.683 --> 00:00:48.385
+Sempre conectado.
+
+12
+00:00:48.395 --> 00:00:51.658
+Ele sempre funciona e
+não pode ser removido.
+
+13
+00:00:52.250 --> 00:00:53.675
+Feche a ficha.
+
+14
+00:00:54.883 --> 00:00:58.377
+Quem conecta o domínio é a nossa
+equipe, mas vale ver como é.
+
+15
+00:00:58.387 --> 00:01:00.245
+Começa em Adicionar domínio.
+
+16
+00:01:00.850 --> 00:01:05.850
+Aqui entra o domínio, sem https e sem www.
+
+17
+00:01:06.450 --> 00:01:10.827
+Redirecionar domínios raiz
+para www fica marcado.
+
+18
+00:01:10.837 --> 00:01:14.925
+Com ou sem www, o cliente chega no site.
+
+19
+00:01:15.517 --> 00:01:19.779
+Em Conectar a um ambiente fica
+Produção, que é o site publicado.
+
+20
+00:01:20.383 --> 00:01:22.670
+Clique em Adicionar domínio.
+
+21
+00:01:23.283 --> 00:01:25.223
+Entram dois endereços.
+
+22
+00:01:25.233 --> 00:01:31.170
+O com www abre o site, e o sem
+www leva o visitante para ele.
+
+23
+00:01:31.750 --> 00:01:34.725
+Abra o endereço com www.
+
+24
+00:01:35.317 --> 00:01:38.944
+Aqui aparece Só local por
+causa da cópia de testes.
+
+25
+00:01:38.954 --> 00:01:41.927
+No painel de vocês,
+aparece Aguardando DNS,
+
+26
+00:01:41.937 --> 00:01:46.004
+com os registros que dizem
+à internet onde está o site.
+
+27
+00:01:46.583 --> 00:01:50.682
+Esses registros são criados
+onde o domínio está registrado:
+
+28
+00:01:50.692 --> 00:01:53.170
+no Registro.br, no nome da Boca.
+
+29
+00:01:53.750 --> 00:01:55.656
+Vocês dão acesso à nossa equipe lá,
+
+30
+00:01:55.666 --> 00:01:58.762
+ou criam os registros que
+a gente mandar por e-mail.
+
+31
+00:01:59.350 --> 00:02:01.240
+Depois, é esperar.
+
+32
+00:02:01.250 --> 00:02:04.977
+Costuma levar menos de uma
+hora, às vezes até um dia.
+
+33
+00:02:04.987 --> 00:02:07.650
+Verificar agora confere na hora.
+
+34
+00:02:08.250 --> 00:02:13.550
+Quando o status ficar verde, em Conectado,
+a equipe clica em Tornar principal.
+
+35
+00:02:14.150 --> 00:02:16.847
+Aí o endereço antigo continua funcionando,
+
+36
+00:02:16.857 --> 00:02:19.940
+mas leva o cliente para
+o novo, na mesma página.
+
+37
+00:02:19.950 --> 00:02:22.875
+Link mandado no WhatsApp não quebra.
+
+38
+00:02:23.483 --> 00:02:27.585
+E o cadeado do https vem sozinho
+quando o domínio conecta.
+
+39
+00:02:27.595 --> 00:02:30.295
+Não precisa comprar certificado.
+
+40
+00:02:30.883 --> 00:02:34.760
+O e-mail é outro serviço, e
+o Webbuildr não cuida dele.
+
+41
+00:02:34.770 --> 00:02:39.695
+A troca mexe só nos registros do
+site, e o e-mail continua onde está.
+
+42
+00:02:40.283 --> 00:02:45.385
+Antes da troca, confiram se vocês
+conseguem entrar na conta do Registro.br.
+
+43
+00:02:45.395 --> 00:02:47.733
+O resto fica com a nossa equipe.
+
+44
+00:02:49.217 --> 00:02:53.894
+Dica: Anotem a data de vencimento
+do domínio no Registro.br.
+
+45
+00:02:53.904 --> 00:02:57.854
+Domínio vencido tira do ar
+o site e o e-mail da loja.

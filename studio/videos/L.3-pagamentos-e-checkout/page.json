@@ -1,0 +1,36 @@
+{
+  "resumo": "Como o site da Boca passa a receber pagamentos. O Stripe recebe o dinheiro, com Pix e cartão. O Modo de venda passa para Ambos, e o checkout ganha as páginas de termos e de trocas. No vídeo a loja está em modo de teste, com preços de exemplo: fazemos uma compra de teste do carrinho até a confirmação e achamos o pedido em Pedidos.",
+  "passos": [
+    "No painel, abra Comércio › Configurações › Pagamentos. O quadro de cima mostra se a loja já está conectada ao Stripe.",
+    "Clique em Conectar Stripe. O Stripe pede os dados da empresa, a conta bancária e um documento de identidade. Hoje essa conexão ainda precisa ser liberada pela equipe do Webbuildr.",
+    "Para testar sem dinheiro de verdade, em Pagamentos da organização clique em Adicionar conta, deixe Pagamentos de teste e clique em Adicionar conta.",
+    "De volta a Comércio › Configurações › Pagamentos, confira as Formas de pagamento: cartão sempre ligado, Pix ligado.",
+    "Em Modo de venda, escolha Ambos e clique em Salvar alterações. O cliente passa a poder pagar ou mandar o carrinho como orçamento.",
+    "Na aba Checkout, escolha a Página de termos (Termos de Uso) e a Página de devoluções (Política de Trocas) e clique em Salvar alterações.",
+    "Ainda em Checkout, em Documentos fiscais dos clientes, deixe o CPF ou CNPJ do checkout em Obrigatório quando a loja emitir nota fiscal pelo site.",
+    "Faça uma compra de teste no site (o cartão 4242 4242 4242 4242 já vem preenchido) e confira o pedido em Comércio › Pedidos."
+  ],
+  "dicas": [
+    "Faça a primeira compra de verdade com o cartão da própria loja, num item barato. Você vê tudo o que o cliente vê, do carrinho ao e-mail.",
+    "Com Ambos, quem compra pouco paga na hora, e a construtora que quer preço especial continua pedindo orçamento.",
+    "Uma compra com Pagamentos de teste nunca vira dinheiro. Antes de abrir as vendas, troque para a conta Stripe da Boca."
+  ],
+  "perguntas": [
+    {
+      "p": "O dinheiro do Pix e do cartão cai onde?",
+      "r": "Na conta bancária que a Boca cadastrar no Stripe. O Stripe recebe o pagamento e repassa para essa conta, e vocês acompanham tudo no painel do próprio Stripe."
+    },
+    {
+      "p": "O cliente precisa criar conta para comprar?",
+      "r": "Não. Qualquer pessoa compra sem conta, só com e-mail, nome e celular."
+    },
+    {
+      "p": "Se eu mudar o Modo de venda para Ambos, os orçamentos param?",
+      "r": "Não. No carrinho, o cliente escolhe entre Finalizar compra e Enviar como orçamento. Produto sem preço ou marcado só para orçamento continua virando orçamento."
+    },
+    {
+      "p": "Como sei que um pedido foi de teste?",
+      "r": "A página de confirmação avisa: Pedido de teste, nenhum dinheiro foi cobrado. Em Comércio › Pedidos, ele aparece marcado como Pedido de teste."
+    }
+  ]
+}

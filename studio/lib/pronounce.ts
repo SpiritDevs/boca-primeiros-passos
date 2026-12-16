@@ -20,6 +20,19 @@ export const PRONOUNCE: Record<string, string> = {
   checkout: 'tchéquiaute',
   'mega menu': 'méga menu',
   Esc: 'ésqui',
+  // Nota fiscal words, as a Brazilian accountant says them.
+  'NF-e': 'éne éfe é',
+  DANFE: 'dânfe',
+  XML: 'xís ême éle',
+  A1: 'á um',
+  // The discount code in the discounts video.
+  BOCA10: 'Boca dez',
+  // Web addresses, said the way people in Brazil read them aloud.
+  www: 'dáblio dáblio dáblio',
+  https: 'agá tê tê pê ésse',
+  'bocadosparafusos.com.br': 'boca dos parafusos ponto com ponto bê érre',
+  'Registro.br': 'Registro ponto bê érre',
+  'boca.webbuildr.space': 'boca ponto Web Builder ponto spêice',
 };
 
 export function pronounce(text: string): string {

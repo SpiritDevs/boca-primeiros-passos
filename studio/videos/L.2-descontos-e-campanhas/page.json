@@ -1,0 +1,36 @@
+{
+  "resumo": "Para quando a Boca mostrar preços e vender pelo site. Você cria um cupom de 10% com limite de usos e data para acabar, programa uma campanha de 20% numa categoria com início e fim, e vê o que o cliente encontra no site e no carrinho. No vídeo os preços são de exemplo.",
+  "passos": [
+    "Abra Comércio › Descontos e clique em Novo desconto. Escolha o tipo, por exemplo % de desconto.",
+    "Dê um nome que a equipe entenda, confira a porcentagem e se o desconto sai dos itens ou do pedido inteiro.",
+    "Em Como os clientes recebem, escolha Com código e digite o cupom (por exemplo BOCA10). Escolha Automático para um desconto que vale sem código.",
+    "Em Limites e programação, preencha Total de usos, Por cliente (contado pelo e-mail) e Fim. Confira a Prévia e clique em Adicionar desconto.",
+    "Para uma promoção com data, abra a aba Campanhas › Nova campanha. Dê um nome, adicione a categoria, coleção ou marca e a porcentagem.",
+    "Preencha Fim (Início em branco começa na hora), clique em Revisar campanha, confira a lista de preços e clique em Iniciar campanha.",
+    "No site, confira a categoria (preço antigo riscado) e teste o cupom num carrinho, no campo Cupom de desconto.",
+    "Para encerrar antes da data, abra o desconto ou a campanha e clique em Pausar."
+  ],
+  "dicas": [
+    "Todo cupom com data para acabar e limite por cliente. Assim um código que vazou num grupo de WhatsApp não vira prejuízo.",
+    "Cupom e campanha não se somam. Se o cliente tiver os dois, o carrinho dá o desconto maior.",
+    "Antes de divulgar um cupom, teste num carrinho do site. Leva um minuto e evita cliente reclamando que o código não funciona."
+  ],
+  "perguntas": [
+    {
+      "p": "Qual a diferença entre um desconto e uma campanha?",
+      "r": "O desconto (aba Descontos) pode pedir um código, ter gasto mínimo e limites de uso. A campanha (aba Campanhas) baixa o preço de uma categoria, coleção ou marca entre duas datas, e o site mostra o preço antigo riscado. Quando a campanha acaba, os preços normais voltam sozinhos."
+    },
+    {
+      "p": "O cliente pode usar cupom num pedido de orçamento?",
+      "r": "Enquanto a loja estiver no Modo de venda Orçamento, o carrinho não mostra o campo de cupom. O campo aparece quando o modo é Comprar ou Ambos."
+    },
+    {
+      "p": "Como encerro um cupom antes da data?",
+      "r": "Abra o desconto em Comércio › Descontos e clique em Pausar. Para a campanha, é o mesmo botão na ficha da campanha. Os pedidos que já usaram o desconto continuam com ele."
+    },
+    {
+      "p": "Como sei se um cupom está sendo usado?",
+      "r": "A lista de Descontos mostra os usos de cada cupom (por exemplo 0 / 100, quando o limite é cem) e a data em que ele acaba."
+    }
+  ]
+}
