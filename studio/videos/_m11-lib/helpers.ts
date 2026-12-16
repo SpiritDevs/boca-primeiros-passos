@@ -81,6 +81,23 @@ export async function retirePopup(r: Rec, id: string, title?: string) {
   }
 }
 
+/**
+ * Undo the Barra de avisos (announcement-bar) as 11.5 leaves it: its sections out of every doc (they go into the
+ * header and footer doc, so they'd show on every page and go live with anyone's page publish), the plugin's switch
+ * back to how `plugins` had it, and the plugin taken off the site again unless it was there before.
+ */
+export async function restoreBar(r: Rec, plugins: Record<string, unknown>, wasAdded: boolean) {
+  const s = await siteState(r);
+  const remove: unknown[] = [];
+  for (const d of Object.values(s.state.docs) as any[]) {
+    for (const sec of d.sections ?? []) if (String(sec.type).startsWith('announcement-bar:')) remove.push({ op: 'section.remove', docId: d.id, sectionId: sec.id });
+  }
+  await ops(r, remove, 'm11-bar');
+  await ops(r, [{ op: 'site.set', path: 'settings.plugins', value: plugins }], 'm11-bar');
+  if (!wasAdded) await api(r, 'DELETE', `/admin/api/extensions/announcement-bar${P}`).catch((e) => console.warn(`! ${e}`));
+  return `${remove.length} bar section(s) removed, plugins put back${wasAdded ? '' : ', plugin taken off the site'}`;
+}
+
 /** Scroll the editor's left sidebar (Páginas) so `target` shows, off camera. */
 export async function sidebarTo(r: Rec, text: string) {
   const side = r.page.locator('aside').first();

@@ -19,120 +19,129 @@ funcionamento: de segunda a sexta,
 no sábado e no domingo.
 
 5
-00:00:15.683 --> 00:00:18.048
+00:00:15.683 --> 00:00:17.960
 Embaixo do título fica o selo.
 
 6
-00:00:18.058 --> 00:00:22.598
-Como agora é madrugada, ele
-diz Fechado agora, abre às 8h.
+00:00:17.970 --> 00:00:22.047
+Ele muda sozinho com a hora:
+Aberto agora, com a hora de fechar,
 
 7
-00:00:22.608 --> 00:00:26.995
-No horário da loja, ele vira
-Aberto agora, com a hora de fechar.
+00:00:22.057 --> 00:00:24.733
+ou Fechado agora, com a hora de abrir.
 
 8
-00:00:27.583 --> 00:00:31.248
-O site faz essa conta sozinho,
+00:00:25.350 --> 00:00:28.340
+O site faz essa conta
 pelo horário de Brasília.
 
 9
-00:00:31.258 --> 00:00:34.383
+00:00:28.350 --> 00:00:31.412
 Você só precisa manter os horários certos.
 
 10
-00:00:34.983 --> 00:00:39.470
+00:00:32.017 --> 00:00:36.504
 Para mudar, abra a página da loja
 no editor e desça até o horário.
 
 11
-00:00:40.083 --> 00:00:41.558
-Clique na seção.
+00:00:37.117 --> 00:00:40.917
+O selo aparece aqui também,
+do mesmo jeito que no site.
 
 12
-00:00:42.717 --> 00:00:45.654
-E depois em Configurações da seção.
+00:00:41.517 --> 00:00:42.992
+Clique na seção.
 
 13
-00:00:46.250 --> 00:00:51.050
-Cada linha da lista é um horário:
-dias úteis, sábado e domingo.
+00:00:44.150 --> 00:00:48.000
+E depois em Configurações
+da seção, na barra dela.
 
 14
-00:00:51.650 --> 00:00:53.400
-Abra o Horário 1.
+00:00:48.583 --> 00:00:53.820
+Em Horários, cada linha é um horário:
+dias úteis, sábado e domingo.
 
 15
-00:00:54.283 --> 00:00:58.898
+00:00:54.417 --> 00:00:56.167
+Abra o Horário 1.
+
+16
+00:00:57.050 --> 00:01:01.665
 Os dias são escolhidos em De e
 Até: segunda-feira até sexta-feira.
 
-16
-00:00:58.908 --> 00:01:02.508
+17
+00:01:01.675 --> 00:01:05.275
 Escolha sempre por aqui,
 em vez de escrever o dia.
 
-17
-00:01:03.083 --> 00:01:05.655
-Assim o selo Aberto agora entende os dias,
-
 18
-00:01:05.665 --> 00:01:09.295
+00:01:05.850 --> 00:01:07.627
+Assim o selo entende os dias,
+
+19
+00:01:07.637 --> 00:01:11.275
 e quem abrir o site em outro
 idioma vê os nomes certos.
 
-19
-00:01:09.883 --> 00:01:11.408
+20
+00:01:11.883 --> 00:01:13.408
 Desça um pouco.
 
-20
-00:01:12.517 --> 00:01:16.842
+21
+00:01:14.517 --> 00:01:18.557
 Em Horários vai a hora de abrir e
 de fechar, como oito às dezoito.
 
-21
-00:01:17.450 --> 00:01:18.790
-E os feriados?
-
 22
-00:01:18.800 --> 00:01:21.050
-Desça até Observação.
+00:01:18.567 --> 00:01:22.292
+Num dia sem expediente, escreva Fechado.
 
 23
-00:01:21.650 --> 00:01:24.140
-Escreva aqui o que vale nos feriados.
+00:01:22.883 --> 00:01:24.223
+E os feriados?
 
 24
-00:01:24.150 --> 00:01:27.737
+00:01:24.233 --> 00:01:26.483
+Desça até Observação.
+
+25
+00:01:27.083 --> 00:01:29.573
+Escreva aqui o que vale nos feriados.
+
+26
+00:01:29.583 --> 00:01:33.170
 O texto aparece embaixo
 dos horários, na página.
 
-25
-00:01:28.317 --> 00:01:32.699
-Num feriado específico, como o Natal,
-avise também na barra de avisos,
-
-26
-00:01:32.709 --> 00:01:34.654
-que aparece em outro vídeo.
-
 27
-00:01:35.250 --> 00:01:39.362
+00:01:33.750 --> 00:01:36.016
+Num feriado específico, como o Natal,
+
+28
+00:01:36.026 --> 00:01:40.150
+avise também com a barra de
+avisos, que aparece em outro vídeo.
+
+29
+00:01:40.750 --> 00:01:44.862
 Depois de mudar, clique em Publicar
 para a mudança ir para o site.
 
-28
-00:01:40.850 --> 00:01:44.515
+30
+00:01:46.350 --> 00:01:50.015
 Dica: Mudou o horário no
 fim do ano ou num feriado?
 
-29
-00:01:44.525 --> 00:01:48.390
+31
+00:01:50.025 --> 00:01:53.890
 Atualize aqui e também no
 Google Maps, no mesmo dia.
 
-30
-00:01:48.400 --> 00:01:51.412
+32
+00:01:53.900 --> 00:01:56.912
 Cliente que dá com a
 porta fechada não volta.

@@ -1,0 +1,31 @@
+{
+  "resumo": "O site tem complementos prontos para ligar quando a Boca precisar: Barra de avisos, Blog, Contagem regressiva, Agendas e outros. Eles ficam em Configurações › Temas e plugins e chegam desligados. Neste vídeo, a Barra de avisos serve de exemplo: ligar, usar e desligar de novo.",
+  "passos": [
+    "No painel, clique na engrenagem (Configurações do site), embaixo à esquerda, e depois em Temas e plugins.",
+    "Abra a aba Plugins. No alto estão os complementos que a Boca já usa, cada um com a sua chave.",
+    "Em Mais plugins para adicionar, clique em Adicionar a este site no complemento que quer usar. Ele entra desligado.",
+    "Clique na chave para ligar. Aparece Ativado para este site.",
+    "No editor, passe o mouse na borda de uma seção, clique em Adicionar seção, busque aviso e escolha um desenho da Barra de avisos.",
+    "Clique na mensagem da barra e escreva o seu aviso. Ela vale para todas as páginas e vai para o site quando você publicar.",
+    "Para tirar a barra, clique nela e na lixeira. Se não for usar tão cedo, desligue a chave em Temas e plugins."
+  ],
+  "dicas": [
+    "Desligar o complemento não tira a barra das páginas. Exclua a seção primeiro.",
+    "Escreva o aviso curto: o dia, o horário e o que muda. Por exemplo: 'Dia 24, as lojas fecham às 13h'.",
+    "Agendas deixa uma promoção começar e terminar sozinha, no dia e na hora que você marcar."
+  ],
+  "perguntas": [
+    {
+      "p": "Ligar um complemento novo muda alguma coisa no site sozinho?",
+      "r": "Não. Ele só passa a aparecer em Adicionar seção, no editor. O site muda quando você coloca a seção numa página e publica."
+    },
+    {
+      "p": "O cliente pode fechar a barra de avisos?",
+      "r": "Pode, no X do canto. Ela continua fechada para ele até você mudar a mensagem."
+    },
+    {
+      "p": "Qual a diferença entre a Barra de avisos e um pop-up?",
+      "r": "A barra é uma faixa fina no alto, que não atrapalha a navegação. O pop-up abre uma janela por cima da página. Para feriado e horário diferente, a barra costuma bastar."
+    }
+  ]
+}

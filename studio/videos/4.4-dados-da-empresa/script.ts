@@ -3,7 +3,7 @@
 // Nothing is changed (the run checks that the business details are the same at the end).
 import { defineVideo } from '../../lib/rec';
 import { morePrivacy, quietTours } from '../_m1-lib/helpers';
-import { clean, state } from '../_m45-lib/helpers';
+import { clean, noDevReloads, state } from '../_m45-lib/helpers';
 
 const KEYS = ['name', 'address', 'mapsUrl', 'phone', 'phoneLink', 'email', 'tagline', 'hours'];
 
@@ -18,6 +18,7 @@ export default defineVideo({
     const p = r.page;
     await morePrivacy(r);
     await quietTours(r);
+    await noDevReloads(r);
     const before = await state(r);
     const snap = (s: any) => JSON.stringify(KEYS.map((k) => (k === 'name' ? s.site.name : s.site.settings[k])));
     await r.open('/store/settings');
@@ -74,7 +75,7 @@ export default defineVideo({
       ],
     });
     await r.say('Tudo se salva sozinho e entra no ar quando você publica. Hoje está tudo certo, então não vamos mudar nada.', {
-      point: [[main.getByText('As configurações estão no ar').first(), 'entra no ar']],
+      point: [[p.getByText('As configurações estão no ar').or(p.getByRole('button', { name: 'Publicar configurações' })).first(), 'quando você publica']],
     });
 
     // Comércio uses the same details
@@ -149,11 +150,11 @@ export default defineVideo({
     await clean(p);
     const hoursHead = p.getByRole('heading', { name: 'Horário de funcionamento' }).first();
     await r.scroll(hoursHead, 'No site no ar, a página da loja mostra o horário de novo, mais embaixo.', { align: 0.3 });
-    await r.say('É a seção Horário de funcionamento: cada dia da semana e um aviso de aberto ou fechado agora.', {
+    await r.say('É a seção Horário de funcionamento: cada dia da semana e um aviso que diz se a loja está aberta agora.', {
       point: [
         [hoursHead, 'Horário de funcionamento'],
         [p.getByText('sábado', { exact: true }).first(), 'cada dia da semana'],
-        [p.getByText(/^(Aberto|Fechado) agora/).first(), 'aberto ou fechado agora'],
+        [p.getByText(/^(Aberto|Fechado|Abre|Fecha) /).first(), 'um aviso'],
       ],
     });
     await r.say('Então, quando o horário mudar, atualize nos dois lugares da página: no cartão da loja e nesta seção.', {

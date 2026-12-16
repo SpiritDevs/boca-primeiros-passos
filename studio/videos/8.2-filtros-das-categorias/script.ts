@@ -37,7 +37,7 @@ export default defineVideo({
     });
     const ten = p.getByRole('checkbox', { name: /^10 mm/ }).first();
     await r.say('Ao lado de cada medida, o número diz quantos produtos têm aquela medida.', {
-      point: [[p.getByText(/^10 mm\s*9$/).first().or(ten), 'o número']],
+      point: [[p.locator('label[data-ve-item="comprimento-10-mm"] [data-field="count"]').first(), 'o número']],
     });
     await r.click(ten, 'O cliente quer parafuso de 10 milímetros? Marca 10 mm.');
     await r.wait(800);
