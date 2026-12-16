@@ -1,0 +1,31 @@
+{
+  "resumo": "As categorias organizam a loja: aparecem nos menus, nas listagens e no caminho Loja › Parafusos › …. Neste vídeo você vê a árvore de categorias, cria uma subcategoria de exemplo dentro de Parafusos, oculta, muda de lugar e exclui.",
+  "passos": [
+    "No painel, abra Comércio › Produtos e clique na aba Categorias.",
+    "Clique em Nova categoria e escreva o Nome. O Endereço acompanha o nome sozinho.",
+    "Em Dentro de, escolha a categoria-mãe (por exemplo, Parafusos) para criar uma subcategoria.",
+    "No alto, troque Visível por Oculto enquanto prepara a categoria.",
+    "Clique em Adicionar. Entra no ar ao salvar, sem publicar o site.",
+    "Para mudar de lugar, use os três pontinhos da linha: Mover para dentro, Mover para fora ou Escolha uma posição. No computador, também dá para arrastar pela alça.",
+    "Para mostrar a categoria, abra-a e troque Oculto por Visível. Para excluir, abra-a, clique nos três pontinhos e em Excluir categoria."
+  ],
+  "dicas": [
+    "Dê às categorias o nome que o cliente fala no balcão, como Parafuso Autobrocante, e não o código do fornecedor.",
+    "Crie a categoria Oculta, ponha os produtos e a foto, e só depois troque para Visível.",
+    "Excluiu sem querer? Clique em Desfazer no aviso que aparece embaixo."
+  ],
+  "perguntas": [
+    {
+      "p": "Se eu excluir uma categoria, os produtos somem?",
+      "r": "Não. Os produtos continuam à venda e nas outras categorias. Só a página da categoria e os links do menu para ela saem do site."
+    },
+    {
+      "p": "Qual a diferença entre categoria e coleção?",
+      "r": "A categoria é a prateleira fixa da loja, com página e lugar no menu. A coleção junta produtos para uma vitrine, como Ferragens ou Ofertas, e um produto pode estar em várias. Os vídeos 8.3 e 8.4 mostram as coleções."
+    },
+    {
+      "p": "Preciso publicar o site depois de criar uma categoria?",
+      "r": "Não. A categoria entra no ar ao salvar. Só os menus do cabeçalho, feitos no editor, precisam de Publicar."
+    }
+  ]
+}

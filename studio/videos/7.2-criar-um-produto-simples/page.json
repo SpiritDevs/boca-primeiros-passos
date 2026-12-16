@@ -1,0 +1,31 @@
+{
+  "resumo": "Como cadastrar um produto de uma medida só, do Novo produto até a página na loja: nome, categoria, preço sob consulta, SKU, descrição e a passagem de Rascunho para Publicado.",
+  "passos": [
+    "Em Comércio › Produtos, clique em Novo produto.",
+    "Em Nome, escreva o produto, o acabamento, a medida e a embalagem. O Endereço se preenche sozinho.",
+    "Em Categoria, escolha onde o produto fica na loja, por exemplo Arruelas.",
+    "Deixe o Preço vazio para ficar Preço sob consulta. Coloque o código do item em SKU.",
+    "Com uma medida só, deixe Uma variante e clique em Criar o produto. Ele nasce como Rascunho.",
+    "Escreva a Descrição: o que é, do que é feito e o que vem no pacote.",
+    "No quadro Venda, em No site, clique em Publicado e depois em Salvar. O produto vai ao ar na hora."
+  ],
+  "dicas": [
+    "Escreva o nome do jeito que o cliente pede no balcão: o que é, o acabamento, a medida e a embalagem.",
+    "O SKU aparece na página do produto como Cód. Use o mesmo código que vocês usam na loja.",
+    "Enquanto o produto está em Rascunho, só a equipe vê. Pode preencher com calma e publicar depois."
+  ],
+  "perguntas": [
+    {
+      "p": "Preciso clicar em Publicar no site depois de salvar o produto?",
+      "r": "Não. Com No site em Publicado, o produto vai ao ar quando você clica em Salvar. O Publicar do site serve para páginas e menus."
+    },
+    {
+      "p": "Posso cadastrar um produto sem preço?",
+      "r": "Pode, e é o normal na Boca. Sem preço, a loja mostra Consultar preço e o cliente coloca o produto no orçamento."
+    },
+    {
+      "p": "E se o produto tiver várias medidas?",
+      "r": "Escolha Com opções em vez de Uma variante. O próximo vídeo mostra como montar a grade de medidas."
+    }
+  ]
+}

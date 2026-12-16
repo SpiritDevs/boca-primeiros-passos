@@ -106,7 +106,7 @@ async function film(r: Rec) {
   await r.say('E aqui está ele na loja, do jeito que o cliente vê. O nome, a categoria e o código.', {
     point: [
       [sp.getByRole('heading', { level: 1 }), 'O nome'],
-      [sp.getByRole('navigation', { name: /trilha|breadcrumb|caminho/i }).getByText('Arruelas').first().or(sp.getByText('Arruelas', { exact: true }).first()), 'a categoria'],
+      [sp.getByRole('navigation', { name: 'Navegação estrutural' }).getByRole('link', { name: 'Arruelas' }), 'a categoria'],
       [sp.getByText(/Cód\./).first(), 'o código'],
     ],
   });

@@ -1,0 +1,23 @@
+{
+  "resumo": "Como mudar o texto de um botão e para onde ele leva: uma página do site, o WhatsApp da loja, um telefone, um e-mail ou um arquivo PDF, como a tabela de medidas de parafusos.",
+  "passos": [
+    "No editor, clique no botão que você quer mudar. Abre o painel do botão.",
+    "Em \"Rótulo\", escreva o texto que aparece no botão.",
+    "Em \"Leva a\", escolha o destino: \"Página\", \"Loja\", \"Web\", \"Arquivo\", \"Telefone\", \"E-mail\" e outros.",
+    "Para uma página do site, escolha na lista ou procure pelo nome.",
+    "Para o WhatsApp, use \"Web\" com o endereço https://wa.me/ seguido de 55, o DDD e o número, tudo junto (por exemplo, https://wa.me/5521999990000).",
+    "Ligue \"Abrir em uma nova aba\" para links que saem do site, como o WhatsApp.",
+    "Para um PDF, clique em \"Arquivo\" e escolha o documento da biblioteca, ou clique em \"Enviar\" para mandar um novo.",
+    "Feche o painel. A mudança fica no rascunho até você publicar."
+  ],
+  "dicas": [
+    "Coloque a tabela de medidas em PDF num botão. O cliente confere a bitola antes de pedir, e o balcão recebe menos dúvidas.",
+    "No link do WhatsApp, dá para deixar uma mensagem pronta, como \"Olá! Vim do site\". Assim vocês sabem que o cliente chegou pelo site.",
+    "Escreva no botão o que acontece ao clicar: \"Ver as lojas\", \"Pedir orçamento no WhatsApp\". Evite \"Clique aqui\"."
+  ],
+  "perguntas": [
+    { "p": "Como faço um botão que abre o WhatsApp da loja?", "r": "No botão, em \"Leva a\", escolha \"Web\" e escreva https://wa.me/ seguido de 55, o DDD e o número, sem espaços nem traços. Ligue \"Abrir em uma nova aba\"." },
+    { "p": "Troquei o PDF por uma versão nova. Preciso mudar o botão?", "r": "Não. Substitua o arquivo na Biblioteca, em \"Conteúdo\": o link continua funcionando e passa a abrir o arquivo novo." },
+    { "p": "Posso pôr o telefone fixo da loja num botão?", "r": "Pode. Em \"Leva a\", escolha \"Telefone\" e digite o número com DDD. No celular, o cliente toca e já liga." }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "resumo": "Uma coleção inteligente se monta sozinha a partir de regras, como a Parafusos e fixadores da Boca, que junta as categorias de fixação. Neste vídeo você monta uma de exemplo com regras de marca e de categoria, compara Todas as regras com Qualquer regra na prévia e depois exclui.",
+  "passos": [
+    "No painel, abra Comércio › Produtos › Coleções e clique em Nova coleção.",
+    "Escolha Coleção inteligente e escreva o Nome da coleção.",
+    "Na primeira regra, troque Disponibilidade pelo que quer olhar, como Marca, e escolha os valores. Clique em Concluído.",
+    "Confira a prévia em Produtos incluídos. Em Excluídos fica o que ficou de fora.",
+    "Para juntar mais regras, clique em Adicionar regra.",
+    "Escolha Todas as regras (o produto precisa cumprir todas) ou Qualquer regra (basta uma).",
+    "Clique em Salvar coleção. Ela começa Oculta: troque para Visível quando quiser mostrar."
+  ],
+  "dicas": [
+    "Regra não enxerga medida nem acabamento. Para juntar tudo o que é inox ou zincado, ponha uma tag nos produtos e use a regra Tag.",
+    "Vários valores na mesma regra valem um ou outro: Marca é fischer ou Walsywa.",
+    "Olhe sempre a prévia antes de salvar. Se a contagem parecer estranha, troque entre Todas as regras e Qualquer regra."
+  ],
+  "perguntas": [
+    {
+      "p": "Quando entra um produto novo, preciso pôr na coleção?",
+      "r": "Não, se ele cumprir as regras. A coleção acompanha o catálogo: um parafuso novo na categoria Parafusos entra sozinho em Parafusos e fixadores."
+    },
+    {
+      "p": "Qual a diferença entre Todas as regras e Qualquer regra?",
+      "r": "Com Todas as regras, o produto precisa cumprir cada regra ao mesmo tempo, então entram menos produtos. Com Qualquer regra, basta cumprir uma, então entram mais."
+    },
+    {
+      "p": "Posso transformar uma coleção manual em inteligente?",
+      "r": "Pode. Abra a coleção, clique nos três pontinhos e em Mudar para coleção inteligente. Ao salvar, as regras substituem a escolha feita à mão."
+    }
+  ]
+}

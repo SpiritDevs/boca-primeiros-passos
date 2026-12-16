@@ -1,0 +1,22 @@
+{
+  "resumo": "Errou e publicou? O \"Histórico de versões\" guarda todas as versões publicadas de cada página. Este vídeo mostra como comparar versões, voltar com segurança usando \"Restaurar no rascunho\" e quando usar \"Restaurar e publicar agora\".",
+  "passos": [
+    "No editor, abra a página e clique no relógio no alto (\"Histórico de versões\").",
+    "A lista mostra as versões, da mais nova para a mais antiga. A marcada como \"Publicado\" é a que está no ar.",
+    "Embaixo de cada versão aparece o que mudou. Trechos riscados foram apagados; trechos em verde foram acrescentados.",
+    "Clique na versão que você quer de volta. \"Destacar\" marca as diferenças e \"Lado a lado\" mostra as duas versões juntas.",
+    "Clique no botão de restaurar e escolha \"Restaurar no rascunho\": o rascunho fica igual a essa versão e nada muda no site.",
+    "A setinha ao lado oferece \"Restaurar e publicar agora\", que coloca a versão no ar na hora.",
+    "Clique em \"Continuar editando\" e depois em \"Publicar página\" para colocar a versão restaurada no ar."
+  ],
+  "dicas": [
+    "Antes de uma mudança grande, dê um nome à versão atual no menu \"⋯\" do histórico. Fica fácil achar depois.",
+    "Prefira \"Restaurar no rascunho\": dá tempo de conferir a página antes de publicar.",
+    "Restaurar não apaga nada. A versão com o erro continua no histórico, caso você precise dela."
+  ],
+  "perguntas": [
+    { "p": "Apaguei um texto e publiquei. Perdi o texto?", "r": "Não. Abra o \"Histórico de versões\", escolha a versão de antes e use \"Restaurar no rascunho\". Depois é só publicar." },
+    { "p": "Qual a diferença entre restaurar no rascunho e restaurar e publicar agora?", "r": "No rascunho, nada muda no site até você publicar. \"Restaurar e publicar agora\" coloca a versão antiga no ar na mesma hora. Use só quando tiver certeza." },
+    { "p": "O histórico também guarda o menu e o rodapé?", "r": "Guarda. No alto do histórico, troque de \"Esta página\" para \"Cabeçalho e rodapé\"." }
+  ]
+}

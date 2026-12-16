@@ -1,0 +1,32 @@
+{
+  "resumo": "Como cadastrar um produto com várias medidas e montar a grade de medidas que o cliente vê na loja: as opções Comprimento e Diâmetro, os valores com vírgula, as medidas que não existem e como incluir uma medida nova depois.",
+  "passos": [
+    "Em Comércio › Produtos, clique em Novo produto, dê o nome e escolha a categoria.",
+    "Em Variantes, clique em Com opções.",
+    "Na primeira opção, escreva Comprimento e, nos valores, os comprimentos do menor para o maior, separados por ponto e vírgula: 13; 19; 25; 38.",
+    "Clique em Adicionar outra opção, escreva Diâmetro e os valores com a vírgula do número: 4,2; 4,8; 6,3. Confira o total em Cria N variantes.",
+    "Clique em Criar o produto, abra a aba Variantes e, em Seletor na página do produto, escolha Grade de medidas.",
+    "Na lista de variantes, marque as medidas que não são fabricadas e clique em Remover. Elas viram espaços vazios na grade e ficam em Combinações ausentes.",
+    "Para uma medida nova, use + Adicionar ao lado dos valores. Depois clique em Salvar."
+  ],
+  "dicas": [
+    "Separe as medidas com ponto e vírgula e deixe a vírgula do número, como 4,2. É assim que o resto da loja escreve.",
+    "Digite as medidas na ordem, da menor para a maior. A grade e os botões seguem essa ordem.",
+    "Use sempre os mesmos nomes de opção, como Comprimento, Diâmetro e Espessura, em todos os produtos. É assim que os filtros da categoria juntam os parafusos.",
+    "A grade de medidas só aparece quando o produto tem exatamente duas opções."
+  ],
+  "perguntas": [
+    {
+      "p": "Apaguei uma medida sem querer. Perdi ela?",
+      "r": "Não. Ela fica em Combinações ausentes, na aba Variantes. Clique nela para incluir de volta e salve."
+    },
+    {
+      "p": "O que o cliente vê nas medidas que eu removi?",
+      "r": "Na grade da loja, a casa fica riscada como Não fabricado. O cliente não consegue escolher essa medida."
+    },
+    {
+      "p": "E se o produto tiver três opções, como comprimento, diâmetro e embalagem?",
+      "r": "Funciona, mas aí a loja mostra botões em vez da grade. A grade de medidas precisa de exatamente duas opções."
+    }
+  ]
+}

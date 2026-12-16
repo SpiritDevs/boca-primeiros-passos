@@ -1,0 +1,23 @@
+{
+  "resumo": "Cada página é feita de seções, faixas uma embaixo da outra. Este vídeo mostra como acrescentar uma seção pela biblioteca, mudar a ordem, fazer uma cópia, ocultar sem apagar e excluir, com o \"Desfazer\" para voltar atrás.",
+  "passos": [
+    "No editor, passe o mouse na linha entre duas seções e clique em \"Adicionar seção\". No celular, selecione uma seção e toque em \"Adicionar\".",
+    "Na biblioteca, escolha um tipo à esquerda (por exemplo, \"Perguntas frequentes\") ou pesquise pelo nome, e clique na seção para inserir.",
+    "A seção nova entra no lugar marcado, com um texto de exemplo. Troque os textos como no vídeo \"Mudar textos\".",
+    "Para mudar a ordem, use as setas \"Mover para cima\" e \"Mover para baixo\", ou arraste pela alça.",
+    "\"Duplicar\" faz uma cópia logo abaixo.",
+    "\"Ocultar do site\" tira a seção do site sem apagar: ela fica apagada no editor, marcada como \"Oculto\", e pode voltar com \"Mostrar\".",
+    "\"Excluir\" apaga na hora, sem perguntar. O aviso \"Seção excluída\" tem o botão \"Desfazer\".",
+    "O cabeçalho e o rodapé são os mesmos em todas as páginas e são editados à parte."
+  ],
+  "dicas": [
+    "Vai fechar num feriado? Monte o aviso numa seção, deixe oculta e mostre só na véspera.",
+    "Antes de excluir uma seção que talvez volte, prefira ocultar. É mais fácil mostrar de novo do que montar tudo outra vez.",
+    "Lembre de publicar depois de mexer nas seções: até lá, o cliente vê a página como estava."
+  ],
+  "perguntas": [
+    { "p": "Excluí uma seção sem querer. E agora?", "r": "Clique em \"Desfazer\" no aviso \"Seção excluída\" ou no alto do editor. Se já publicou, use o \"Histórico de versões\" da página." },
+    { "p": "Qual a diferença entre ocultar e excluir?", "r": "Ocultar tira a seção do site, mas ela continua no editor para você mostrar de novo. Excluir apaga a seção da página." },
+    { "p": "A seção nova veio com um texto que não tem nada a ver com a Boca. Está certo?", "r": "Está. Toda seção nova vem com um texto de exemplo. Clique nos textos e troque pelos da loja antes de publicar." }
+  ]
+}

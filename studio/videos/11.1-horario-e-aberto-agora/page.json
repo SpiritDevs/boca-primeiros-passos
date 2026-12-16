@@ -1,0 +1,31 @@
+{
+  "resumo": "As páginas das lojas mostram o horário de funcionamento e um selo que diz se a loja está aberta agora. O site calcula o selo sozinho, pelo horário de Brasília. Você só mantém os horários em dia no editor.",
+  "passos": [
+    "No site, a página da loja (por exemplo, Loja Itaipu) mostra a seção Horário de funcionamento e o selo Aberto agora ou Fechado agora.",
+    "Para mudar, abra a página da loja no editor e clique na seção de horário.",
+    "Clique em Configurações da seção. Em Horários, cada linha é um horário (dias úteis, sábado, domingo).",
+    "Abra um horário e escolha os dias em De e Até, em vez de escrever o dia.",
+    "Em Horários, escreva a hora de abrir e fechar, por exemplo 08:00 - 18:00.",
+    "Para feriados, use a Observação, que aparece embaixo dos horários.",
+    "Clique em Publicar para a mudança ir para o site."
+  ],
+  "dicas": [
+    "Escolha os dias nas listas De e Até. Dia escrito à mão o selo Aberto agora não entende.",
+    "Para um feriado específico, como o Natal, avise também na barra de avisos.",
+    "Mudou o horário? Atualize também no Google Maps, no mesmo dia."
+  ],
+  "perguntas": [
+    {
+      "p": "O selo Aberto agora usa o horário de onde?",
+      "r": "Do fuso da Boca, o horário de Brasília, definido em Configurações › País e fuso horário. Não depende do celular do cliente."
+    },
+    {
+      "p": "Mudei o horário de Itaipu. Muda também em Piratininga?",
+      "r": "Não. Cada loja tem a sua página e a sua seção de horário. Mude nas duas se for o caso."
+    },
+    {
+      "p": "Posso colocar um horário de almoço?",
+      "r": "Pode. Em Horários, escreva por exemplo 08:00 - 12:00 e 13:00 - 18:00."
+    }
+  ]
+}

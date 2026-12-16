@@ -29,15 +29,20 @@ export async function quietTours(r: Rec) {
     content: `try { for (const k of Object.keys(localStorage)) if (k.startsWith('ve:tours')) localStorage.removeItem(k); } catch (e) {}`,
   });
   await r.context.route('**/admin/api/me/tours', async (route) => {
-    if (route.request().method() !== 'GET') {
-      return route.fulfill({ status: 200, contentType: 'application/json', body: route.request().postData() || '{}' });
+    try {
+      if (route.request().method() !== 'GET') {
+        return await route.fulfill({ status: 200, contentType: 'application/json', body: route.request().postData() || '{}' });
+      }
+      const res = await route.fetch();
+      const j = await res.json().catch(() => null);
+      if (!j || !j.tours) return await route.fulfill({ response: res });
+      j.tours.off = true;
+      j.inviters = [];
+      return await route.fulfill({ response: res, json: j });
+    } catch {
+      // the page moved on while the request was in flight
+      await route.abort().catch(() => {});
     }
-    const res = await route.fetch();
-    const j = await res.json().catch(() => null);
-    if (!j || !j.tours) return route.fulfill({ response: res });
-    j.tours.off = true;
-    j.inviters = [];
-    return route.fulfill({ response: res, json: j });
   });
   // The tour chip at the foot of the rail.
   await r.context.addInitScript({

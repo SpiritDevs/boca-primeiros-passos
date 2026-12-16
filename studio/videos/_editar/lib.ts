@@ -63,7 +63,7 @@ function api(r: Rec) {
       return res.json();
     },
     async post(path: string, data: unknown) {
-      const res = await req.post(base + path, { headers, data });
+      const res = await req.post(base + path, { headers, data, timeout: 180_000 });
       if (!res.ok()) throw new Error(`POST ${path}: ${res.status()} ${await res.text()}`);
       return res.json();
     },
@@ -119,6 +119,18 @@ export async function setField(r: Rec, docId: string, sectionId: string, path: s
 /** Publish one page (off camera). */
 export async function publishPage(r: Rec, docId: string) {
   await api(r).post('/admin/api/publish', { docIds: [docId] });
+}
+
+/** Make sure a file is in the library (upload it off camera if it isn't). */
+export async function ensureUpload(r: Rec, file: string, name: string, mimeType: string) {
+  const res = await api(r).get(`/admin/api/library?q=${encodeURIComponent(name)}`);
+  if ((res.assets ?? []).some((a: { name?: string }) => a.name === name)) return;
+  const { readFileSync } = await import('node:fs');
+  const up = await r.context.request.post(`${r.cfg.adminBase}/admin/api/library/assets`, {
+    headers: { 'x-ve-project': 'store', origin: r.cfg.adminBase },
+    multipart: { file: { name, mimeType, buffer: readFileSync(file) } },
+  });
+  if (!up.ok()) throw new Error(`upload ${name}: ${up.status()}`);
 }
 
 /** Delete library uploads whose file name contains `name` (test uploads from an earlier take). */

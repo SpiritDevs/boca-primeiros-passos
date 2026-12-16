@@ -1,0 +1,22 @@
+{
+  "resumo": "Como escolher o que o Google mostra de uma página: o título, a descrição, a palavra-chave e a foto que aparece quando alguém manda o link pelo WhatsApp. Tudo fica em \"Configurações da página\", na aba SEO.",
+  "passos": [
+    "No editor, clique nos três pontinhos da página e escolha \"Configurações da página\".",
+    "Abra a aba \"SEO\". No alto, a \"Prévia na busca\" mostra como a página aparece no Google.",
+    "Em \"Título de SEO\", escreva o que é e onde fica. O contador ajuda: até 60 letras.",
+    "Em \"Descrição\", conte em uma ou duas frases o que a pessoa encontra na página. Até 160 letras.",
+    "Em \"Palavras-chave\", escreva a busca que o cliente faz no Google e aperte Enter.",
+    "Em \"Imagem de compartilhamento\", escolha a foto que aparece quando o link é enviado. Confira o \"Texto alternativo\".",
+    "Clique na setinha ao lado de \"Publicar página\", marque \"Só esta página\" e clique em \"Publicar esta página\"."
+  ],
+  "dicas": [
+    "Escreva o que o cliente digita, não o nome técnico. \"parafuso sextavado Niterói\" funciona melhor que \"fixador métrico classe 8.8\".",
+    "Cada página precisa de um título e uma descrição diferentes. Assim o Google sabe qual mostrar para cada busca.",
+    "Para a foto de compartilhamento, use uma foto de produto bem iluminada, com fundo limpo."
+  ],
+  "perguntas": [
+    { "p": "Mudei o título e o Google ainda mostra o antigo. Fiz algo errado?", "r": "Provavelmente não. Confira se a página foi publicada. Depois disso, o Google só atualiza quando visita o site de novo, o que pode levar alguns dias." },
+    { "p": "Se eu deixar o Título de SEO em branco, o que aparece?", "r": "Aparece o nome da página seguido de Boca dos Parafusos. Funciona, mas um título que diz o que é e onde fica atrai mais cliques." },
+    { "p": "Para que serve a palavra-chave?", "r": "É a busca pela qual você quer que a página seja encontrada. Depois de publicar, o editor dá uma nota mostrando se essa busca aparece no título, na descrição e no texto." }
+  ]
+}

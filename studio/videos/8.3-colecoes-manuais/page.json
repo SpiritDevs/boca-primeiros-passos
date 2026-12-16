@@ -1,0 +1,31 @@
+{
+  "resumo": "Uma coleção manual junta produtos que você escolhe um por um, na ordem que quiser, para uma vitrine do site, como Ferragens e Drywall. Neste vídeo você vê Ferragens por dentro e cria uma coleção de exemplo, Para fixar prateleiras, que depois é excluída.",
+  "passos": [
+    "No painel, abra Comércio › Produtos e clique na aba Coleções.",
+    "Clique numa coleção, como Ferragens, para ver os produtos e a ordem. Usada em mostra em que página do site ela aparece.",
+    "Para criar, clique em Nova coleção e escolha Coleção manual.",
+    "Escreva o Nome da coleção e clique em Adicionar produtos.",
+    "Busque pelo nome (por exemplo, bucha), marque os produtos e clique em Adicionar N produtos.",
+    "Arraste pela alça para mudar a ordem. A coleção nova começa Oculta: troque para Visível quando quiser mostrar.",
+    "Clique em Salvar coleção. Para excluir, abra a coleção, clique nos três pontinhos e em Excluir coleção."
+  ],
+  "dicas": [
+    "Monte coleções pensando na obra do cliente, como Para fixar prateleiras ou Kit para portão. Ele leva tudo de uma vez e não esquece a bucha.",
+    "A ordem da coleção é a ordem da vitrine: ponha primeiro o que mais vende.",
+    "Antes de mexer numa coleção, olhe Usada em para saber que página do site muda junto."
+  ],
+  "perguntas": [
+    {
+      "p": "Excluir uma coleção apaga os produtos?",
+      "r": "Não. Os produtos continuam na loja e nas categorias. Só a coleção deixa de existir, e as vitrines que a usavam ficam sem ela."
+    },
+    {
+      "p": "Um produto pode estar em várias coleções?",
+      "r": "Pode. Uma bucha pode estar em Para fixar prateleiras e em Drywall ao mesmo tempo, sem duplicar o produto."
+    },
+    {
+      "p": "Criei a coleção e ela não aparece no site. Por quê?",
+      "r": "Coleção nova começa Oculta e só aparece numa página quando uma seção de produtos do editor usa ela. Troque para Visível e ponha a coleção numa página pelo editor."
+    }
+  ]
+}

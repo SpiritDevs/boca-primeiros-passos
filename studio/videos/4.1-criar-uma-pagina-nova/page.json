@@ -1,0 +1,23 @@
+{
+  "resumo": "Como criar uma página nova no editor: o jeito rápido pelo sinal de mais, a subpágina que fica dentro de outra, os três tipos de página e o que significam os grupos \"Navegação principal\" e \"Sem link\" no site da Boca.",
+  "passos": [
+    "No Painel, clique em \"Editar site\" e fique na aba \"Páginas\".",
+    "Para criar rápido, clique no sinal de mais ao lado do grupo (por exemplo, \"Sem link\"), digite o nome e aperte Enter. Sai uma página em branco.",
+    "Para criar uma página dentro de outra, clique nos três pontinhos da página de cima (por exemplo, Ofertas) e escolha \"Adicionar subpágina\".",
+    "Digite o \"Título da página\". Confira o endereço que aparece embaixo e a página em \"Fica abaixo de\".",
+    "Escolha o tipo: \"Página em branco\", \"A partir de um layout\" ou \"Link\".",
+    "Clique em \"Criar página\". Ela aparece na lista com a etiqueta \"Rascunho\".",
+    "Para colocar conteúdo, use \"Adicionar uma seção\".",
+    "Para trocar a página de grupo depois, use os três pontinhos › \"Mover para\"."
+  ],
+  "dicas": [
+    "Dê nomes curtos, do jeito que o cliente fala no balcão: Promoções, Parafusos inox, Trocas. O endereço da página sai do nome.",
+    "No site da Boca, o menu do alto (Departamentos e atalhos) é montado à parte. Uma página nova só aparece nele quando você coloca um link para ela, como mostram os vídeos de menus.",
+    "A página nova começa como rascunho. Monte tudo com calma: ninguém vê até você publicar."
+  ],
+  "perguntas": [
+    { "p": "Criei a página. Por que ela não aparece no site?", "r": "Porque ela ainda é rascunho. Publique a página e coloque um link para ela no menu, num botão ou no rodapé. Sem link, o cliente só chega nela pelo endereço." },
+    { "p": "Qual a diferença entre Navegação principal e Sem link?", "r": "São dois grupos para organizar as páginas. Na Navegação principal ficam as páginas dos departamentos; em Sem link, as outras. No site da Boca, o grupo não muda o menu do alto, que é montado à parte." },
+    { "p": "Criei no lugar errado. Tenho que apagar?", "r": "Não. Clique nos três pontinhos da página e use \"Mover para\". Dá para levar a página para outro grupo ou para dentro de outra página." }
+  ]
+}

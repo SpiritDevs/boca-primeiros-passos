@@ -36,7 +36,18 @@ export default defineVideo({
     await r.say('Calma. O editor guarda todas as versões publicadas da página. É o Histórico de versões, este relógio aqui no alto.', {
       point: [[clock, 'este relógio']],
     });
-    await press(r, clock, 'Clique no relógio.');
+    await r.act(
+      async () => {
+        await clock.click();
+        await p.waitForTimeout(1500);
+        await copy.locator('section:has-text("Balcão de bairro")').first().evaluate((el) => el.scrollIntoView({ block: 'start' })).catch(() => {});
+        await p.waitForTimeout(800);
+        await clean(p);
+        await rest(p);
+      },
+      'Clique no relógio.',
+      { target: clock },
+    );
     const panel = p.getByRole('complementary', { name: 'Histórico de versões' });
     const versions = panel.getByRole('button', { name: /^Versão \d+/ });
     await r.say('À direita aparece a lista de versões, da mais nova para a mais antiga. A de cima, marcada como Publicado, é a que está no ar agora.', {
@@ -99,11 +110,26 @@ export default defineVideo({
       'Hoje vamos pelo caminho seguro: Restaurar no rascunho.',
       { target: safe },
     );
-    const para2 = frame.locator('[data-ve-bind="s:s_story:body"] p').nth(1);
-    await para2.waitFor({ timeout: 10_000 });
-    await scrollTo(r, story);
-    await rest(p);
-    await r.say('O parágrafo voltou, por enquanto só no rascunho.', { point: [[para2, 'parágrafo voltou']] });
+    const draftRow = panel.getByRole('button', { name: /^Rascunho atual/ }).first();
+    const restored = frame.getByText(/O jeito continua o mesmo/).first();
+    await r.say('O parágrafo voltou, marcado em verde. No histórico, aparece o Rascunho atual, ainda fora do ar.', {
+      point: [
+        [restored, 'parágrafo voltou'],
+        [draftRow, 'Rascunho atual'],
+      ],
+    });
+    await r.act(
+      async () => {
+        await panel.getByRole('button', { name: 'Continuar editando' }).click();
+        await banner.getByRole('button', { name: /^Publicar página/ }).waitFor();
+        await p.waitForTimeout(1000);
+        await clean(p);
+        await scrollTo(r, story);
+        await rest(p);
+      },
+      'Clique em Continuar editando para voltar ao editor.',
+      { target: panel.getByRole('button', { name: 'Continuar editando' }) },
+    );
     const publish = banner.getByRole('button', { name: /^Publicar página/ });
     await r.act(
       async () => {
