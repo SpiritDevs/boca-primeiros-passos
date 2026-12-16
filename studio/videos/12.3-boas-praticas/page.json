@@ -1,0 +1,32 @@
+{
+  "resumo": "Os cuidados que evitam problemas no site da Boca: publicar de propósito, conferir no celular, desfazer erros, cuidar da senha e do código de acesso, e não deixar testes aparecendo na loja.",
+  "passos": [
+    "Lembre que o editor guarda tudo como rascunho. Nada vai para o site antes de você publicar.",
+    "Publique quando terminar e conferir. Na seta do botão de publicar, prefira Só esta página.",
+    "Antes de publicar, clique em Celular, no alto do editor, e veja se nada ficou cortado. Depois volte para Computador.",
+    "Errou? Use Desfazer e Refazer, ou o relógio do Histórico de versões para trazer a página de volta.",
+    "Num computador que não é seu, clique no seu nome, embaixo à esquerda, e em Sair quando terminar.",
+    "Não empreste a senha. Cada pessoa da loja recebe o próprio convite em Usuários.",
+    "Marque Confiar neste dispositivo só no seu celular ou no seu computador, nunca no computador do balcão.",
+    "Teste produtos como Rascunho e apague depois. Produto Publicado aparece na loja na hora."
+  ],
+  "dicas": [
+    "Antes de uma mudança grande, peça para o outro conferir no celular.",
+    "Prefira Só esta página ao publicar: assim você não leva junto uma mudança que outra pessoa ainda está fazendo.",
+    "Computador compartilhado: nunca marque Confiar neste dispositivo e sempre clique em Sair."
+  ],
+  "perguntas": [
+    {
+      "p": "Publiquei uma coisa errada. E agora?",
+      "r": "Abra o Histórico de versões, no relógio do editor, escolha a versão de antes e restaure. Depois publique de novo. O vídeo 3.7 mostra o passo a passo."
+    },
+    {
+      "p": "Posso usar a mesma senha que o Marcelo para entrar?",
+      "r": "Não. Cada pessoa precisa do próprio acesso, por convite. Assim dá para saber quem mudou o quê e tirar o acesso de alguém sem atrapalhar os outros."
+    },
+    {
+      "p": "Por que o painel pede um código toda vez?",
+      "r": "É uma proteção a mais para a sua conta. No seu próprio celular ou computador, marque Confiar neste dispositivo e ele não pede o código por 30 dias."
+    }
+  ]
+}

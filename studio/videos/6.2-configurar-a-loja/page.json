@@ -5,7 +5,7 @@
     "Confira Ocultar preços dos clientes: ligado, o site mostra Consultar preço em todos os produtos.",
     "Em Modo de venda, a Boca usa Orçamento. Comprar vende direto com pagamento no site; Ambos deixa o cliente escolher.",
     "Abra a aba Pagamentos e vá ao quadro Modo de venda: Os orçamentos valem por (dias), Número de WhatsApp para orçamentos (com 55 e DDD, sem espaços) e Avisar estas pessoas sobre novos orçamentos (e-mails separados por vírgula).",
-    "Em Pedir CPF ou CNPJ, escolha Não pedir, Opcional ou Obrigatório.",
+    "Para o carrinho pedir CPF ou CNPJ, use o link Defina em Checkout › Documentos fiscais dos clientes e, em CPF ou CNPJ em orçamentos, escolha Desativado, Opcional ou Obrigatório.",
     "Depois de mudar algo, clique em Salvar alterações. Para desistir, clique em Descartar. Vale na hora, sem publicar o site.",
     "Na aba E-mails, confira Nome do remetente (em branco, usa Boca dos Parafusos) e Respostas vão para."
   ],

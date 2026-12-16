@@ -1,0 +1,23 @@
+{
+  "resumo": "Um departamento do mega menu pode levar direto para uma página ou abrir um submenu. Este vídeo monta o submenu de Ferragens: categorias, produtos em destaque ligados a uma coleção e um banner com foto e botão.",
+  "passos": [
+    "No editor, na aba \"Páginas\", clique em \"Editar mega menu\" e depois em \"Organizar menu\".",
+    "Clique no departamento. Se ele tem o ícone de corrente, é um link direto e aparece \"Monte seu submenu\".",
+    "Clique em \"Adicionar uma categoria\" e escolha uma categoria ou coleção da lista. Para pôr mais, use \"Adicionar\", ao lado de \"Categorias\".",
+    "Se quiser que a lista se encha sozinha, escolha uma opção em \"Preencher com\": departamentos da loja, categorias de Parafusos, coleções ou marcas.",
+    "Em \"Produtos em destaque\", clique em \"Adicionar produto\", abra \"Coleções\", escolha uma coleção e clique em \"Usar coleção\".",
+    "Clique em \"Adicionar banner\": escolha o \"Destino\", a foto (com \"Texto alternativo\"), o \"Título do banner\" e o \"Texto do botão\". Depois, \"Concluído\".",
+    "Clique em \"Editar na página\" para ver o submenu como o cliente vê.",
+    "Feche o painel e publique o site para o submenu aparecer no ar."
+  ],
+  "dicas": [
+    "Use o banner para o que está saindo bem no balcão e troque quando mudar a época. Banner parado há meses, o cliente nem vê mais.",
+    "Ligue os produtos em destaque a uma coleção: quando você muda a coleção na loja, o menu acompanha sem você abrir o editor.",
+    "Escreva o título do banner como você fala com o cliente: curto, com o nome do produto."
+  ],
+  "perguntas": [
+    { "p": "Montei o submenu e o site continua igual. Por quê?", "r": "Mudanças no mega menu só aparecem no site depois de publicar. Publique e confira no celular." },
+    { "p": "O que acontece com o link do departamento quando ele ganha um submenu?", "r": "O departamento passa a abrir o submenu. A página dele continua no botão \"Ver todos\", no fim do submenu." },
+    { "p": "Preciso pôr categorias, produtos e banner?", "r": "Não. Basta uma das três coisas para o departamento abrir um submenu. Ponha o que ajuda o cliente a achar o que procura." }
+  ]
+}

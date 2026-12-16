@@ -91,42 +91,23 @@ export default defineVideo({
       point: [[tabs.getByRole('link', { name: /^Empresas/ }), 'Empresas']],
     });
 
-    // CPF / CNPJ: the setting (Configurações › Checkout › Documentos fiscais dos clientes) and where it shows (the
-    // quote sheet). "Transformar em pedido" doesn't copy it to the order yet, so the customer sheet has none.
-    await r.click(rail.getByRole('link', { name: 'Configurações', exact: true }), 'E o CPF ou o CNPJ? Quem pede é o carrinho do site. A regra fica em Configurações.');
-    await r.wait(600);
-    const checkoutTab = main.getByRole('link', { name: 'Checkout', exact: true });
-    const taxList = main.getByRole('list', { name: 'Documentos fiscais dos clientes' });
-    const onQuotes = main.getByRole('combobox', { name: 'CPF ou CNPJ em orçamentos' });
-    await r.act(
-      async () => {
-        await checkoutTab.click();
-        await taxList.waitFor();
-        await p.waitForTimeout(400);
-        await taxList.evaluate((el) => el.scrollIntoView({ block: 'end', behavior: 'instant' as ScrollBehavior }));
-      },
-      'Na aba Checkout, desça até Documentos fiscais dos clientes.',
-      { target: checkoutTab },
-    );
-    await r.say('Na linha CPF ou CNPJ, em Orçamentos, a Boca usa Opcional: o cliente preenche se quiser a nota no nome dele ou da empresa.', {
-      point: [
-        [taxList.getByText('CPF ou CNPJ', { exact: true }), 'CPF ou CNPJ'],
-        [main.getByText('Orçamentos', { exact: true }).last(), 'em Orçamentos'],
-        [onQuotes, 'Opcional'],
-      ],
-      zoom: taxList,
-    });
-
-    await r.click(rail.getByRole('link', { name: /^Orçamentos/ }), 'O número que o cliente digita aparece no orçamento dele. Abra Orçamentos.');
+    // CPF / CNPJ: where it shows (the quote sheet) and where the rule lives (Configurações › Checkout › Documentos
+    // fiscais dos clientes, named but not opened: that tab also shows an Afterpay/Klarna/Zip line we keep out of frame).
+    await r.click(rail.getByRole('link', { name: /^Orçamentos/ }), 'E o CPF ou o CNPJ? O cliente digita no carrinho, e o número aparece no orçamento dele. Abra Orçamentos.');
     await r.wait(600);
     await r.click(main.getByRole('navigation', { name: 'Seções' }).getByRole('link', { name: /^Fechados/ }), 'O do Paulo já virou pedido e foi pago, por isso está em Fechados.');
     await r.wait(600);
     await r.click(main.getByRole('button', { name: /^Q-\d+, Paulo Exemplo/ }), 'Abra o orçamento dele.');
     await r.wait(800);
     const qsheet = p.getByRole('dialog', { name: 'Orçamento' });
+    const cnpj = qsheet.getByText(/CNPJ 11\.222\.333/);
     await r.say('No alto, ao lado do nome, está o CNPJ da construtora. É esse número que vai na nota.', {
-      point: [[qsheet.getByText(/CNPJ 11\.222\.333/), 'o CNPJ']],
-      zoom: qsheet.getByText(/CNPJ 11\.222\.333/),
+      point: [[cnpj, 'o CNPJ']],
+      zoom: cnpj,
+    });
+    await r.say('Se o carrinho pede esse número ou não, vocês escolhem em Configurações, na aba Checkout. Hoje ele é opcional.', {
+      // the open sheet hides the rail from role queries; the link is still on screen
+      point: [[p.locator('a[href="/store/commerce/settings"]').first(), 'Configurações']],
     });
 
     // Customer accounts: Complementos › Membros.

@@ -70,11 +70,9 @@ async function film(r: Rec) {
   await r.click(exRow.getByText(EXEMPLO, { exact: true }), 'Abra o parafuso de exemplo.');
   const s = p.getByRole('dialog').filter({ hasText: 'Nome e descrição' });
   await s.getByText('Nome e descrição').waitFor();
-  const org = s.getByText('Organizar', { exact: true }).first();
-  await r.scroll(org, 'Desça até o quadro Organizar, à direita.', { align: 0.12 });
-  await r.say('Aqui ficam a categoria, a marca e as tags do produto. A marca liga o produto à página da marca.', {
+  await r.scroll(s.getByText('Também listado em', { exact: true }).first(), 'Desça até o quadro Organizar, à direita.', { align: 0.1 });
+  await r.say('Aqui ficam a marca e as tags do produto. A marca liga o produto à página da marca, como a da fischer.', {
     point: [
-      [s.getByText('Categoria principal', { exact: true }).last(), 'a categoria'],
       [s.getByText('Busque ou adicione uma marca').first(), 'a marca'],
       [s.getByText('Adicionar tags').first(), 'as tags'],
     ],

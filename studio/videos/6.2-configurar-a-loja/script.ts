@@ -98,18 +98,13 @@ export default defineVideo({
         [card.getByRole('textbox', { name: 'Avisar estas pessoas sobre novos orçamentos' }), 'o contato e o comercial'],
       ],
     });
-    const tax = card.getByRole('combobox', { name: 'Pedir CPF ou CNPJ' });
-    await r.click(tax, 'E Pedir CPF ou CNPJ decide se o carrinho pede esse número. Clique para ver as opções.');
-    await r.wait(400);
-    const opt = (name: string) => p.getByRole('option', { name });
-    await r.say('Não pedir esconde o campo. Obrigatório só deixa enviar com o número. A Boca usa Opcional: quem quiser, preenche.', {
+    // The CPF/CNPJ choice moved to Checkout › Documentos fiscais dos clientes; this card now only links there.
+    await r.say('E o CPF ou CNPJ? Quem decide se o carrinho pede esse número é a aba Checkout. Este link leva direto para lá. A Boca deixa Opcional.', {
       point: [
-        [opt('Não pedir'), 'Não pedir'],
-        [opt('Obrigatório'), 'Obrigatório'],
-        [opt('Opcional'), 'Opcional'],
+        [card.getByText('Documentos fiscais nos orçamentos', { exact: true }), 'o CPF ou CNPJ'],
+        [card.getByRole('link', { name: /Documentos fiscais dos clientes/ }), 'Este link'],
       ],
     });
-    await r.act(() => p.keyboard.press('Escape'), 'Feche com Esc, sem mudar nada.');
 
     // Saving: show the bar, then throw the change away.
     await r.type(valid(), '10', 'Para mudar alguma coisa, é só editar. Por exemplo, dez dias.');

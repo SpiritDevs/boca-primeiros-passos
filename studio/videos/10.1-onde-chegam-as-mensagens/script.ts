@@ -30,7 +30,7 @@ export default defineVideo({
       point: [
         [tabs.getByRole('link', { name: /^Envios/ }), 'Envios'],
         [tabs.getByRole('link', { name: 'Formulários', exact: true }), 'ficam Formulários'],
-        [tabs.getByRole('link', { name: 'Spam', exact: true }), 'Spam'],
+        [tabs.getByRole('link', { name: /^Spam/ }), 'Spam'],
         [tabs.getByRole('link', { name: 'Relatórios', exact: true }), 'Relatórios'],
       ],
     });

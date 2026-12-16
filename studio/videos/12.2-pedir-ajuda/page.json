@@ -1,0 +1,32 @@
+{
+  "resumo": "Como falar com a equipe do Webbuildr pela Ajuda e como deixar um comentário direto numa página do site com a barra de revisão. E onde pedir um serviço maior com Solicitar trabalho.",
+  "passos": [
+    "No painel, clique em Ajuda, embaixo à esquerda, e abra Mensagens.",
+    "Clique em Nova mensagem, escolha Uma pergunta, Um problema ou Uma ideia, e escreva.",
+    "Clique em Enviar para a equipe. A resposta chega na Ajuda e no seu e-mail, em geral em até um dia útil.",
+    "Para comentar o site, clique no botão ao lado de Editar site. O site abre numa aba nova, com a barra de revisão embaixo.",
+    "Clique em Comentar e depois no ponto da página que quer comentar. Escreva o que precisa mudar.",
+    "Em Todos, escolha quem vê: Todos, Só a equipe ou Solicitar trabalho, que manda o pedido para a equipe como um serviço.",
+    "Clique em Comentar. Em Comentários e chat você vê os comentários da página e clica em Resolver quando estiver feito.",
+    "No painel, em Feedback, ficam todos os comentários, abertos e resolvidos."
+  ],
+  "dicas": [
+    "Comente no ponto exato da página. Fica muito mais claro do que uma mensagem longa.",
+    "Num problema, adicione uma captura da tela. A equipe entende na hora o que você está vendo.",
+    "Os clientes não veem a barra de revisão nem os comentários. Só quem tem acesso ao painel."
+  ],
+  "perguntas": [
+    {
+      "p": "Os clientes conseguem ver os meus comentários no site?",
+      "r": "Não. A barra de revisão e os comentários só aparecem para quem está conectado ao painel. Em Todos, convidados com um link de compartilhamento também veem; em Só a equipe, ninguém de fora."
+    },
+    {
+      "p": "Quanto tempo a equipe leva para responder?",
+      "r": "Em geral, até um dia útil. A resposta aparece na Ajuda, em Mensagens, e chega também no seu e-mail."
+    },
+    {
+      "p": "Qual a diferença entre comentar e Solicitar trabalho?",
+      "r": "Um comentário é um recado sobre a página. Solicitar trabalho vira um serviço para a nossa equipe fazer, como uma página nova ou uma mudança maior."
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "resumo": "Onde ver se o site está funcionando para a loja: os números do Painel, a Visão geral de Análises com visitas, resultados e velocidade, e a Saúde do site, com o que falta para o Google mostrar a Boca.",
+  "passos": [
+    "Abra o Painel. Os três cartões de cima mostram Visitantes, Cliques no Google e Saúde do site.",
+    "Escolha o período em 7 dias, 30 dias ou 90 dias.",
+    "Para mais detalhes, clique em Análises, na lateral.",
+    "Em Visão geral, veja Visitas, Visitantes, Resultados e Velocidade da página.",
+    "Desça até O que corrigir a seguir e use Abrir para ir direto à página do problema.",
+    "Na aba Saúde do site, veja a nota por área e a lista de problemas.",
+    "Cliques no Google só começa a contar quando o site estiver no domínio próprio da Boca."
+  ],
+  "dicas": [
+    "Uma vez por mês, resolva o primeiro item de O que corrigir a seguir.",
+    "Num site novo, os números começam baixos. Compare um mês com o outro, não um dia com o outro.",
+    "A Saúde do site é verificada sozinha depois de cada publicação."
+  ],
+  "perguntas": [
+    {
+      "p": "Por que Cliques no Google está vazio?",
+      "r": "O site ainda está no endereço de teste, que o Google não mostra. Quando a Boca estiver no domínio próprio, os cliques começam a aparecer."
+    },
+    {
+      "p": "O que conta como Resultado?",
+      "r": "O que os clientes fazem no site e importa para a loja, como mandar um formulário."
+    },
+    {
+      "p": "Preciso fazer alguma coisa para a Saúde do site ser verificada?",
+      "r": "Não. Ela roda sozinha depois de cada publicação. Se quiser, clique em Verificar de novo."
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "resumo": "Três jeitos de organizar os produtos: as marcas (fischer, Orbi Química, Walsywa) com sua página na loja, as tags para filtrar e agrupar, e o status Publicado, Rascunho ou Arquivado.",
+  "passos": [
+    "Em Comércio › Produtos, clique em Marcas para ver as marcas e quantos produtos cada uma tem. Clique numa marca para ver a página dela: capa, texto e produtos em destaque.",
+    "Na ficha do produto, desça até o quadro Organizar: lá ficam a Marca e as Tags.",
+    "Clique em Adicionar tags, escolha uma tag que já existe ou digite uma nova e clique em Adicionar tag. Depois clique em Concluído e em Salvar.",
+    "Para ver só os produtos com uma tag, abra os filtros, escolha Tag e a tag. Clique em Limpar para ver tudo.",
+    "Para vários produtos de uma vez, marque os produtos na lista e use Organizar (coleção, tags ou marca) ou Alterar status.",
+    "Em Alterar status, escolha Publicado (no site), Rascunho (fora do site) ou Arquivado (sai da loja, mas fica nos pedidos antigos)."
+  ],
+  "dicas": [
+    "Combinem uma lista curta de tags e usem sempre as mesmas palavras: inox, zincado, galvanizado, bicromatizado.",
+    "Para tirar um produto do site por um tempo, use Rascunho. Ele não é apagado e volta com Publicado.",
+    "Tags ajudam a montar coleções e descontos, como uma semana do inox."
+  ],
+  "perguntas": [
+    {
+      "p": "Qual a diferença entre tag e categoria?",
+      "r": "A categoria é onde o produto fica na loja e aparece no caminho da página. A tag é uma etiqueta para filtrar e agrupar, e um produto pode ter várias."
+    },
+    {
+      "p": "Arquivar apaga o produto?",
+      "r": "Não. Arquivado sai da loja e da lista principal, mas continua nos pedidos e orçamentos antigos."
+    },
+    {
+      "p": "Como cadastro uma marca nova?",
+      "r": "Em Marcas, clique em Nova marca, ou digite o nome no campo Marca da ficha do produto. Depois complete a página da marca com logo, capa e texto."
+    }
+  ]
+}
