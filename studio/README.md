@@ -102,6 +102,34 @@ Options on action steps: `highlight: true` outlines the target before the click;
 action and outlined on the result. `zoom: true` zooms toward the highlight or the target. `at: 0.4` lands the click
 at 40% of the sentence instead of 75%. `hold: 1` keeps the step on screen one more second.
 
+### Point at what you talk about (`point`) — required
+
+The client's first feedback: "you talk about what you can press and do, but the cursor doesn't move". Viewers
+follow the cursor, so **every sentence that names or describes something on screen points at it**. Give each
+thing the sentence names, with the phrase that names it; the cursor glides there just before the phrase is spoken
+and a yellow ring shows it, then it moves on:
+
+```ts
+await r.say('No alto ficam a busca, a escolha da sua loja e o carrinho de orçamento.', {
+  point: [
+    [p.getByRole('link', { name: /Buscar produtos/ }).first(), 'a busca'],
+    [p.getByText('Minha loja').first(), 'a escolha da sua loja'],
+    [p.getByRole('link', { name: /Carrinho/ }).first(), 'o carrinho'],
+  ],
+});
+// on actions the points come first, then the cursor goes on to click the target
+await r.click(p.getByRole('link', { name: 'Ferragens' }), 'Logo abaixo fica o menu de departamentos. Clique em Ferragens.', {
+  point: [[p.getByRole('button', { name: /Departamentos/ }), 'menu de departamentos']],
+});
+```
+
+- The phrase must appear in the sentence (case doesn't matter). Without a phrase the points are spread evenly.
+- A `say` with a `highlight` and no `point` now also moves the cursor to the highlight.
+- Points are measured on the screen as it is at the start of the step; something off screen is skipped with a
+  warning (scroll to it first). Keep to 1–4 points per sentence, in the order the sentence names them.
+- Overview sentences ("Aqui você tem X, Y e Z") are the most important ones to point: one point per item.
+- Reference: `videos/_teste-pontos/script.ts`.
+
 Before every screenshot the recorder waits for the network to go quiet (up to 4 s, ignoring streams), for fonts,
 then 500 ms. If a panel animates longer, add `await r.wait(600)` before the step.
 
@@ -119,11 +147,13 @@ then 500 ms. If a panel animates longer, add `await r.wait(600)` before the step
 5. **Clear the clutter first.** Close tours, tips and cookie banners before the first step (see the `clean()` and
    `quietTours()` helpers other agents wrote in `videos/3.1-*` and `videos/_m1-lib/`). Don't film English text if
    a pt-BR setting exists; report English you can't avoid to the coordinator.
-6. **One action per step.** "Clique em Publicar." is one click step. What happens next goes in the following
+6. **Show what you say.** Every sentence that names or describes something on screen points at it (`point`,
+   above). Never describe a screen with a still cursor.
+7. **One action per step.** "Clique em Publicar." is one click step. What happens next goes in the following
    `r.say`. The click lands at the end of its sentence, so a second sentence after it would play over the new screen.
-7. **Narration.** pt-BR, "você", 6 to 20 words a sentence. Name buttons exactly as the screen does. Don't read
+8. **Narration.** pt-BR, "você", 6 to 20 words a sentence. Name buttons exactly as the screen does. Don't read
    out every label; say why. No English unless it is on screen. 2 to 4 minutes per video.
-8. **Stable locators.** Prefer `getByRole(..., { name })`, `getByLabel`, `getByPlaceholder`. In the editor the site
+9. **Stable locators.** Prefer `getByRole(..., { name })`, `getByLabel`, `getByPlaceholder`. In the editor the site
    is in `p.frameLocator('main iframe')`.
 
 ## page.json

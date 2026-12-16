@@ -31,6 +31,9 @@ export interface CaptureStep {
   highlight?: Box & { on: 'before' | 'after' };
   /** Box to zoom towards (≈1.5×). */
   zoom?: Box;
+  /** Things the narration talks about: the cursor glides to each (with a yellow ring) as its phrase is spoken.
+   * Measured on the first shot. */
+  points?: { box: Box; phrase?: string }[];
   /** Scroll steps: the region that scrolled (viewport or a panel), the fixed bars at its top and bottom that
    * did not move, and the distance of each segment (one shot per segment), in CSS px. */
   scroll?: ScrollInfo;
@@ -107,7 +110,21 @@ export interface TimelineStep {
   highlightAt?: number;
   zoom?: { box: Box; inAt: number; outAt: number };
   scroll?: ScrollInfo & { startAt: number; length: number };
-  cursor: { from: Pt; to: Pt; moveStart: number; moveEnd: number; pressAt?: number; visible: boolean; appear?: boolean };
+  cursor: {
+    from: Pt;
+    to: Pt;
+    moveStart: number;
+    moveEnd: number;
+    pressAt?: number;
+    visible: boolean;
+    appear?: boolean;
+    /** Frame the cursor fades in (default moveStart). */
+    appearAt?: number;
+    /** Glides before the main move, in order (pointing at what the narration names). */
+    legs?: { to: Pt; start: number; end: number }[];
+  };
+  /** Yellow rings on the things pointed at, each from its arrival until the cursor moves on. */
+  marks?: { box: Box; from: number; to: number }[];
   audio?: { src: string; at: number; duration: number };
 }
 

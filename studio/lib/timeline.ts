@@ -1,6 +1,6 @@
 // Turns capture.json + narration.json into frame-exact Remotion props. Every timing decision lives here, so
 // the composition only draws.
-import type { Capture, Narration, Pt, TimelineProps, TimelineStep } from './types';
+import type { Box, Capture, Narration, NarrationClip, Pt, TimelineProps, TimelineStep } from './types';
 
 export const FPS = 30;
 const S = (sec: number) => Math.round(sec * FPS);
@@ -101,11 +101,59 @@ export function buildTimeline({ capture, narration, moduleNumber, moduleName, ne
       shotFade[1] = TIMING.shotFade;
     }
 
+    // Point at what the narration names: glide to each thing as its phrase is spoken, ring it, then move on.
+    const explicit = cs.kind !== 'scroll' && cs.points?.length ? cs.points : undefined;
+    const auto: { box: Box; phrase?: string }[] | undefined = !explicit && cs.kind === 'say' && cs.highlight && cs.highlight.width > 0 ? [{ box: cs.highlight }] : undefined;
+    const pts = explicit ?? auto;
+    if (pts) {
+      const startPos = cursor;
+      const mainStart = cs.kind === 'say' ? undefined : step.cursor.moveStart;
+      // latest arrival: before the main move to the click target, or near the end of the narration
+      const limit = mainStart !== undefined ? mainStart / FPS - 0.25 : lead + narr;
+      const arrivals = pointTimes(pts, cs.text, clip, narr, lead, limit, !!auto);
+      const legs: { to: Pt; start: number; end: number }[] = [];
+      const marks: { box: Box; from: number; to: number }[] = [];
+      let at = startPos;
+      let prevEnd = S(0.1);
+      pts.forEach((pt, i) => {
+        const to = { x: pt.box.x + pt.box.width / 2, y: pt.box.y + pt.box.height / 2 };
+        const end = Math.max(S(arrivals[i]), prevEnd + S(0.35));
+        const start = Math.max(prevEnd + 2, end - S(glide(at, to)));
+        legs.push({ to, start, end });
+        at = to;
+        prevEnd = end;
+      });
+      if (explicit) {
+        legs.forEach((leg, i) => {
+          const next = legs[i + 1]?.start ?? (mainStart !== undefined ? mainStart : undefined);
+          marks.push({ box: pts[i].box, from: leg.end - 3, to: next !== undefined ? next + 4 : -1 });
+        });
+      }
+      if (cs.kind === 'say') {
+        // hold the step until the last ring has been seen
+        dur = Math.max(dur, prevEnd / FPS + 0.9);
+        step.cursor = { from: startPos, to: at, moveStart: 0, moveEnd: 0, legs, visible: !touch };
+      } else {
+        step.cursor.legs = legs;
+        step.cursor.from = touch ? step.cursor.to : at;
+        if (step.cursor.moveEnd > step.cursor.moveStart || step.cursor.pressAt !== undefined) {
+          step.cursor.moveStart = Math.min(Math.max(step.cursor.moveStart, prevEnd + 3), Math.max(step.cursor.moveEnd - 6, prevEnd + 1));
+        }
+      }
+      if (!touch && !shown) {
+        step.cursor.appear = true;
+        step.cursor.appearAt = legs[0].start;
+        shown = true;
+      }
+      if (marks.length) step.marks = marks;
+    }
+
     if (cs.highlight) {
       step.highlight = cs.highlight;
       step.highlightAt = cs.highlight.on === 'after' ? shotAt[shots.length - 1] + S(0.25) : S(0.35);
     }
     step.duration = S(dur);
+    if (step.marks) for (const m of step.marks) if (m.to < 0) m.to = step.duration - S(0.3);
     if (cs.zoom && cs.zoom.width > 0) {
       const inAt = cs.kind === 'say' ? S(0.35) : S(0.15);
       const outAt = Math.max(inAt + S(1.2), step.duration - S(0.75));
@@ -115,6 +163,7 @@ export function buildTimeline({ capture, narration, moduleNumber, moduleName, ne
       step.cursor.appear = true;
       shown = true;
     }
+    if (shown && !touch) step.cursor.visible = true;
     if (step.cursor.to) cursor = step.cursor.to;
     steps.push(step);
     t += step.duration;
@@ -148,6 +197,37 @@ export function buildTimeline({ capture, narration, moduleNumber, moduleName, ne
     steps,
     outro,
   };
+}
+
+/** When (seconds from the step's start) the cursor should arrive at each point: just before its phrase is spoken
+ * (from the sentence timings), else spread evenly through the narration. Never after `limit`. */
+function pointTimes(pts: { phrase?: string }[], text: string, clip: NarrationClip | undefined, narr: number, lead: number, limit: number, auto: boolean): number[] {
+  const n = pts.length;
+  if (auto) return [lead + Math.min(0.6, narr * 0.2)];
+  const lower = text.toLowerCase();
+  const span = Math.max(0.6, limit - lead);
+  const out = pts.map((pt, i) => {
+    const even = lead + span * ((i + 0.5) / n) * 0.9;
+    if (!pt.phrase) return even;
+    const idx = lower.indexOf(pt.phrase.toLowerCase());
+    if (idx < 0) return even;
+    let spoken: number | undefined;
+    if (clip?.sentences?.length) {
+      let from = 0;
+      for (const sen of clip.sentences) {
+        const o = lower.indexOf(sen.text.toLowerCase(), from);
+        if (o < 0) continue;
+        from = o + sen.text.length;
+        if (idx >= o && idx < o + sen.text.length) {
+          spoken = sen.start + (sen.end - sen.start) * ((idx - o) / Math.max(1, sen.text.length));
+          break;
+        }
+      }
+    }
+    if (spoken === undefined) spoken = narr * (idx / Math.max(1, text.length));
+    return lead + Math.max(0.15, spoken - 0.2);
+  });
+  return out.map((t) => Math.min(t, limit));
 }
 
 function setMove(step: TimelineStep, from: Pt, to: Pt, pressAtSec: number, glideSec: number, touch: boolean, press: boolean) {

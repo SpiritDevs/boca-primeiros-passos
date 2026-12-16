@@ -37,7 +37,14 @@ export interface StepOpts {
   hold?: number;
   /** When the click lands, as a fraction of the narration (0–1, default 0.75). */
   at?: number;
+  /** Point at what the sentence talks about: the cursor glides to each thing (and rings it) as its phrase is
+   * spoken. Each entry is a locator on the current screen, or [locator, 'phrase from the sentence'] to time the
+   * arrival to that phrase (without a phrase they are spread evenly). On actions they all happen before the click.
+   * Use it whenever the narration names or describes something on screen. */
+  point?: PointSpec[];
 }
+
+export type PointSpec = Locator | [Locator, string];
 
 export interface ScrollOpts extends StepOpts {
   /** Scroll this panel instead of the page (default: the target's nearest scrollable parent, or the page). */
@@ -173,8 +180,27 @@ export class Rec {
       if (hl) step.highlight = { ...hl, on: 'before' };
       const z = isLocator(opts.zoom) ? await this.box(opts.zoom) : opts.zoom ? hl : undefined;
       if (z) step.zoom = z;
+      const pts = await this.points(text, opts);
+      if (pts) step.points = pts;
       return step;
     });
+  }
+
+  /** Measure `point` targets on the screen as it is now (before any action). */
+  private async points(text: string, opts: StepOpts) {
+    if (!opts.point?.length) return undefined;
+    const out: { box: Box; phrase?: string }[] = [];
+    for (const spec of opts.point) {
+      const [loc, phrase] = Array.isArray(spec) ? spec : [spec, undefined];
+      const box = await this.box(loc);
+      if (!box) {
+        process.stdout.write(`    ! point not visible on this screen, skipped${phrase ? ` ("${phrase}")` : ''}\n`);
+        continue;
+      }
+      if (phrase && !text.toLowerCase().includes(phrase.toLowerCase())) process.stdout.write(`    ! point phrase "${phrase}" is not in the sentence; it will be spread evenly\n`);
+      out.push(phrase ? { box, phrase } : { box });
+    }
+    return out.length ? out : undefined;
   }
 
   /** Click an element. Captures the screen before, where the cursor goes, and the screen after. */
@@ -206,6 +232,7 @@ export class Rec {
       await this.settle();
       const before = await this.capture();
       const target = await this.box(field);
+      const pts = await this.points(text, opts);
       const touch = VIEWPORTS[this.device].mobile;
       if (touch) await field.tap();
       else await field.click();
@@ -224,6 +251,7 @@ export class Rec {
       const step = this.base('type', text, opts, [before, ...frames, after]);
       step.target = target;
       step.press = true;
+      if (pts) step.points = pts;
       await this.decorate(step, opts, target);
       return step;
     });
@@ -334,10 +362,12 @@ export class Rec {
       await this.settle();
       const before = await this.capture();
       const target = opts.target ? await this.box(opts.target) : undefined;
+      const pts = await this.points(text, opts);
       await fn();
       await this.settle();
       const after = await this.capture();
       const step = this.base('act', text, opts, [before, after]);
+      if (pts) step.points = pts;
       if (target) {
         step.target = target;
         step.press = opts.press !== false;
@@ -370,6 +400,7 @@ export class Rec {
       const before = await this.capture();
       const box = await this.box(target);
       if (!box) throw new Error('target is not visible');
+      const pts = await this.points(text, opts);
       await run();
       await this.settle();
       const after = await this.capture();
@@ -377,6 +408,7 @@ export class Rec {
       step.target = box;
       step.press = kind !== 'hover';
       step.url = this.page.url();
+      if (pts) step.points = pts;
       await this.decorate(step, opts, box);
       return step;
     });

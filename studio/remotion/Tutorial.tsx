@@ -306,6 +306,7 @@ const Screen: React.FC<{ step: TimelineStep; L: Layout }> = ({ step, L }) => {
     <div style={{ position: 'absolute', left: 0, top: 0, width: W, height: H, transform, transformOrigin: '0 0' }}>
       {scrolling ? <ScrollView step={step} L={L} /> : <Shots step={step} W={W} H={H} />}
       <Highlight step={step} s={s} />
+      <Marks step={step} s={s} />
       <Pointer step={step} s={s} touch={L.split || step.cursor.visible === false} />
     </div>
   );
@@ -393,12 +394,57 @@ const Highlight: React.FC<{ step: TimelineStep; s: number }> = ({ step, s }) => 
   );
 };
 
+/** Rings on the things the narration points at, each while the cursor is on it. */
+const Marks: React.FC<{ step: TimelineStep; s: number }> = ({ step, s }) => {
+  const f = useCurrentFrame();
+  if (!step.marks?.length) return null;
+  return (
+    <>
+      {step.marks.map((m, i) => {
+        if (m.box.width <= 0 || f < m.from || f > m.to + 8) return null;
+        const o = interpolate(f, [m.from, m.from + 6, m.to, m.to + 8], [0, 1, 1, 0], clamp);
+        const sc = interpolate(f, [m.from, m.from + 10], [1.08, 1], { ...clamp, easing: ease });
+        const pad = 7;
+        return (
+          <div
+            key={i}
+            style={{
+              position: 'absolute',
+              left: m.box.x * s - pad,
+              top: m.box.y * s - pad,
+              width: m.box.width * s + pad * 2,
+              height: m.box.height * s + pad * 2,
+              borderRadius: 12,
+              border: `5px solid ${C.yellow}`,
+              boxShadow: '0 0 0 3px rgba(24,26,30,.55), 0 10px 30px rgba(24,26,30,.25)',
+              opacity: o,
+              transform: `scale(${sc})`,
+            }}
+          />
+        );
+      })}
+    </>
+  );
+};
+
 const Pointer: React.FC<{ step: TimelineStep; s: number; touch: boolean }> = ({ step, s, touch }) => {
   const f = useCurrentFrame();
   const c = step.cursor;
-  const t = c.moveEnd > c.moveStart ? interpolate(f, [c.moveStart, c.moveEnd], [0, 1], { ...clamp, easing: ease }) : 1;
-  const x = (c.from.x + (c.to.x - c.from.x) * t) * s;
-  const y = (c.from.y + (c.to.y - c.from.y) * t) * s;
+  // glide through the pointing legs first, then the main move to the click target
+  let p = c.from;
+  const legs = c.legs ?? [];
+  for (const leg of legs) {
+    if (f <= leg.start) break;
+    const k = interpolate(f, [leg.start, leg.end], [0, 1], { ...clamp, easing: ease });
+    p = { x: p.x + (leg.to.x - p.x) * k, y: p.y + (leg.to.y - p.y) * k };
+    if (k < 1) break;
+  }
+  if (c.moveEnd > c.moveStart) {
+    const k = interpolate(f, [c.moveStart, c.moveEnd], [0, 1], { ...clamp, easing: ease });
+    p = { x: p.x + (c.to.x - p.x) * k, y: p.y + (c.to.y - p.y) * k };
+  } else if (!legs.length) p = c.to;
+  const x = p.x * s;
+  const y = p.y * s;
   const press = c.pressAt;
   const ripple =
     press !== undefined && f >= press && f < press + 18 ? (
@@ -431,9 +477,10 @@ const Pointer: React.FC<{ step: TimelineStep; s: number; touch: boolean }> = ({ 
     press !== undefined ? interpolate(f, [press - 3, press, press + 5], [1, 0.82, 1], clamp) : 1;
 
   if (touch) {
-    if (press === undefined && c.moveEnd === 0) return null;
-    const start = c.moveStart;
-    const end = (press ?? c.moveEnd) + 16;
+    if (press === undefined && c.moveEnd === 0 && !legs.length) return null;
+    const start = legs.length ? legs[0].start : c.moveStart;
+    const lastLeg = legs.length ? legs[legs.length - 1].end : 0;
+    const end = (press ?? (c.moveEnd > c.moveStart ? c.moveEnd : lastLeg + 36)) + 16;
     const o = interpolate(f, [start, start + 6, end - 6, end], [0, 1, 1, 0], clamp);
     if (o <= 0 && !ripple) return null;
     const land = interpolate(f, [start, start + 8], [1.25, 1], { ...clamp, easing: ease });
@@ -459,7 +506,8 @@ const Pointer: React.FC<{ step: TimelineStep; s: number; touch: boolean }> = ({ 
     );
   }
   if (!c.visible) return null;
-  const appear = c.appear ? interpolate(f, [c.moveStart, c.moveStart + 8], [0, 1], clamp) : 1;
+  const appearFrom = c.appearAt ?? c.moveStart;
+  const appear = c.appear ? interpolate(f, [appearFrom, appearFrom + 8], [0, 1], clamp) : 1;
   return (
     <>
       {ripple}
