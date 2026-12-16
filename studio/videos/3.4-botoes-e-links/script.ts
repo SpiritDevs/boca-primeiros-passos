@@ -133,6 +133,6 @@ export default defineVideo({
       point: [[second, 'Tabela de medidas']],
     });
     // Put "Sobre nós" back as it was (off camera).
-    await resetPage(r, SOBRE);
+    await resetPage(r, SOBRE).catch((e) => console.warn(`! end reset of the page failed (put it back by hand): ${(e as Error).message}`));
   },
 });

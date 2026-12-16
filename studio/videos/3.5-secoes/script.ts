@@ -70,7 +70,7 @@ export default defineVideo({
       ],
     });
     await press(r, faqCat, 'Clique em Perguntas frequentes.');
-    const card = lib.getByRole('button', { name: /^Inserir Quote questions/ }).first();
+    const card = lib.getByRole('button', { name: /^Inserir (Perguntas sobre orçamento|Quote questions)/ }).first();
     await r.say('A primeira foi desenhada para a Boca: perguntas sobre como pedir orçamento. Cada seção já vem com um texto de exemplo.', {
       point: [[card, 'desenhada para a Boca']],
     });
@@ -189,6 +189,6 @@ export default defineVideo({
       point: [[header, 'O cabeçalho']],
     });
     // Put the page back as it was (off camera).
-    await resetPage(r, FAQ);
+    await resetPage(r, FAQ).catch((e) => console.warn(`! end reset of the page failed (put it back by hand): ${(e as Error).message}`));
   },
 });

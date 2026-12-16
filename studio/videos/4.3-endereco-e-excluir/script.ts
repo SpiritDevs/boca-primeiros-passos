@@ -77,7 +77,7 @@ export default defineVideo({
     await r.click(dlg.getByRole('button', { name: 'Alterar endereço' }), 'Clique em Alterar endereço.');
     await r.wait(600);
     await p.mouse.move(560, 28);
-    await r.say('Pronto. A aba Redirecionamentos conta os endereços antigos que agora levam para esta página. Um deles é o da versão em inglês do site.', {
+    await r.say('Pronto. A aba Redirecionamentos guarda os endereços antigos que agora levam para esta página. Um deles é o da versão em inglês do site.', {
       point: [[insp.getByRole('tab', { name: /Redirecionamentos/ }), 'aba Redirecionamentos']],
     });
     await r.say('E, como toda mudança de página, o endereço novo só vale depois de publicar.', {
@@ -93,7 +93,7 @@ export default defineVideo({
     await r.act(
       async () => {
         await publishOne.click();
-        await banner.getByRole('button', { name: /^Publicado/ }).first().waitFor({ timeout: 20_000 });
+        await banner.getByRole('button', { name: /^Publicado/ }).first().waitFor({ timeout: 60_000 });
         await p.waitForTimeout(1500);
         await p.keyboard.press('Escape');
         await p.waitForTimeout(500);
@@ -137,7 +137,7 @@ export default defineVideo({
         await clean(p);
         await p.mouse.move(560, 28);
       },
-      'Clique no botão preto, Excluir.',
+      'Clique no botão vermelho, Excluir.',
       { target: delBtn },
     );
     const menu = p.getByRole('button', { name: 'Opções de publicação' });
@@ -159,12 +159,15 @@ export default defineVideo({
     const onlyMine = await onlyOursPending(r);
     if (onlyMine) {
       const review = all.getByRole('button', { name: 'Revisar e publicar tudo' });
-      await r.click(review, 'Hoje só tem esta exclusão pendente. Clique em Revisar e publicar tudo.');
+      await r.click(review, 'Hoje só tem mudanças minhas na lista. Clique em Revisar e publicar tudo.');
       await r.wait(500);
       const rv = p.getByRole('dialog').filter({ hasText: 'Revise antes de ir ao ar' });
       const go = rv.getByRole('button', { name: /^Publicar/ });
-      await r.say('A lista mostra só a página removida. Pode publicar.', {
-        point: [[rv.getByText(/Removemos 1 página/), 'a página removida']],
+      await r.say('A lista mostra as configurações do site, que guardam os redirecionamentos, e a página removida. Pode publicar.', {
+        point: [
+          [rv.getByText(/configurações do site/).first(), 'as configurações do site'],
+          [rv.getByText(/Removemos 1 página/), 'a página removida'],
+        ],
       });
       await r.act(
         async () => {

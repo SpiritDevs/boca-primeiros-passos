@@ -1,0 +1,31 @@
+{
+  "resumo": "Como pôr fotos num produto pelo celular: tirar a foto na hora, mandar as que já estão no celular, escolher a foto principal e descrever cada foto para o Google e para quem não enxerga.",
+  "passos": [
+    "No celular, abra Comércio › Produtos e toque no produto.",
+    "Desça até Fotos e toque em Tirar uma foto. O celular abre a câmera: fotografe e confirme.",
+    "Para fotos que já estão no celular, toque em Adicionar fotos e escolha várias de uma vez.",
+    "A primeira foto é a Principal. Para trocar, toque nos três pontinhos de outra foto e em Definir como imagem principal (ou segure e arraste).",
+    "Toque na foto para abrir Descreva esta imagem e escreva o que aparece nela. Use Próxima para descrever as outras.",
+    "Toque fora da janela para fechar e toque em Salvar. As fotos vão ao ar na hora."
+  ],
+  "dicas": [
+    "Fundo liso e claro, boa luz e uma régua ao lado da peça: o cliente entende o tamanho sem perguntar.",
+    "A foto principal aparece na lista da loja e na busca. Escolha a que mostra a peça mais clara.",
+    "Na descrição da foto, diga o que aparece e a medida, como Duas arruelas lisas zincadas de 1/4 polegada.",
+    "Fotos do iPhone também funcionam. O painel deixa as fotos menores sozinho."
+  ],
+  "perguntas": [
+    {
+      "p": "Preciso de câmera profissional?",
+      "r": "Não. A câmera do celular resolve. O que faz diferença é fundo liso, boa luz e a peça inteira na foto."
+    },
+    {
+      "p": "Tirei uma foto ruim. Como apago?",
+      "r": "Toque nos três pontinhos da foto e em Remover. Depois toque em Salvar."
+    },
+    {
+      "p": "Para que serve a descrição da foto?",
+      "r": "Quem usa leitor de tela ouve essa descrição, e o Google usa o texto para mostrar a foto nas buscas de imagem."
+    }
+  ]
+}

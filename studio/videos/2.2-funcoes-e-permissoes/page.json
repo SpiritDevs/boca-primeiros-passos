@@ -1,0 +1,36 @@
+{
+  "resumo": "O que cada pessoa pode fazer no painel: a função em Boca (Proprietário, Administrador ou Membro) e, para um Membro, a função no site. Com o exemplo de um funcionário que muda o site, mas não publica.",
+  "passos": [
+    "Abra Usuários, na lateral da Visão geral. Cada linha mostra a função em Boca e, para um Membro, a função no site.",
+    "Clique na pessoa e abra Acesso, o ícone do escudo.",
+    "Em Função em Boca, escolha Administrador para os donos e Membro para a equipe da loja.",
+    "Em Projetos, clique na função ao lado de Boca dos Parafusos e escolha a função no site.",
+    "Para quem muda o site, mas não publica, escolha Colaborador e clique em Salvar. Vale na hora.",
+    "Para ver o que cada função faz, abra a aba Funções e clique numa delas. Cada chave é uma permissão.",
+    "Quem responde orçamentos precisa de Gerenciar pedidos e orçamentos, que vem com a função Gerente.",
+    "Para uma combinação diferente, crie a sua em Nova função em vez de mudar as funções prontas."
+  ],
+  "dicas": [
+    "Comece cada funcionário com menos acesso. Aumentar depois é rápido.",
+    "Colaborador é bom para quem está começando: ele prepara, vocês conferem e publicam.",
+    "Mudar uma função pronta muda o acesso de todo mundo que tem essa função. Prefira criar uma nova."
+  ],
+  "perguntas": [
+    {
+      "p": "Qual a diferença entre Administrador e Proprietário?",
+      "r": "Os dois abrem todos os sites e cuidam das pessoas e dos domínios. Só um Proprietário pode criar ou mudar outro Proprietário."
+    },
+    {
+      "p": "O funcionário diz que o botão Publicar está apagado. É defeito?",
+      "r": "Não. A função dele não tem permissão para publicar, como Colaborador. As mudanças ficam no rascunho e aparecem para vocês no Painel, em Aguardando publicação."
+    },
+    {
+      "p": "Qual função dou para quem só responde orçamentos?",
+      "r": "Gerente, que inclui Gerenciar pedidos e orçamentos. Se quiser que ele responda orçamentos, mas não publique o site, crie uma função nova em Funções › Nova função."
+    },
+    {
+      "p": "Mudei a função de alguém. Ele precisa sair e entrar de novo?",
+      "r": "Não. A mudança vale assim que você clica em Salvar."
+    }
+  ]
+}

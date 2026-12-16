@@ -140,7 +140,7 @@ export default defineVideo({
     await r.act(
       async () => {
         await publish.click();
-        await banner.getByRole('button', { name: /^Publicado/ }).first().waitFor({ timeout: 20_000 });
+        await banner.getByRole('button', { name: /^Publicado/ }).first().waitFor({ timeout: 60_000 });
         await p.waitForTimeout(1500);
         await clean(p);
         await p.mouse.move(560, 28);
