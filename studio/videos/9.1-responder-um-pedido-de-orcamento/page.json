@@ -1,0 +1,36 @@
+{
+  "resumo": "Quando um cliente pede orçamento pelo site, ele chega em Comércio › Orçamentos, na aba Precisa de resposta. Neste vídeo você responde o pedido da Ana Exemplo: lê o recado dela, dá o preço de cada peça com vírgula, oferece uma arruela a mais, escreve uma mensagem e manda pelo WhatsApp e por e-mail.",
+  "passos": [
+    "No painel, abra Comércio › Orçamentos. A aba Precisa de resposta mostra os pedidos que esperam por vocês.",
+    "Clique no orçamento para abrir. Desça até Versões e leia o recado do cliente.",
+    "Em Preço unitário, digite o preço de cada peça com vírgula, por exemplo 0,18. A linha e o total fazem a conta sozinhos.",
+    "Para oferecer algo a mais, clique em Adicionar linha, busque pelo nome ou pelo código e escolha o produto. Depois dê o preço.",
+    "Confira a data em Válido até: os preços ficam congelados até lá.",
+    "Escreva um recado curto em Mensagem para o cliente.",
+    "Para o WhatsApp, clique em Copiar mensagem do WhatsApp e depois em Abrir o WhatsApp no aviso que aparece. Cole e envie na conversa.",
+    "Para o e-mail, clique em Enviar por e-mail. O orçamento passa para a aba Com o cliente."
+  ],
+  "dicas": [
+    "Responda no mesmo dia, de preferência antes do almoço. E aproveite a resposta para oferecer o que falta: quem leva porca quase sempre precisa de arruela.",
+    "Leia o recado do cliente antes de dar preço. É lá que ele diz quando vai buscar e o que aceita no lugar.",
+    "Digite os preços como vocês escrevem no balcão, com vírgula: 0,18 ou 24,90."
+  ],
+  "perguntas": [
+    {
+      "p": "Preciso mandar pelo WhatsApp e por e-mail?",
+      "r": "Não. Use o que o cliente preferir. Copiar mensagem do WhatsApp não envia e-mail; Enviar por e-mail manda o orçamento para o e-mail dele. Muitos clientes gostam dos dois."
+    },
+    {
+      "p": "E se eu errar um preço depois de enviar?",
+      "r": "Abra o orçamento de novo, corrija e envie outra vez. O cliente recebe a versão nova, e a anterior fica guardada em Versões."
+    },
+    {
+      "p": "O que acontece quando passa a data de Válido até?",
+      "r": "O orçamento vence e o cliente não consegue mais aceitar aquele preço. Se ele ainda quiser, mande uma versão nova com outra data."
+    },
+    {
+      "p": "O cliente vê os preços no site?",
+      "r": "Só os do orçamento dele, pelo link que vai no e-mail e no WhatsApp. A loja continua mostrando Preço sob consulta para todo mundo."
+    }
+  ]
+}

@@ -34,12 +34,17 @@ export default defineVideo({
         [side.getByRole('button', { name: 'Início', exact: true }), 'página inicial'],
       ],
     });
-    await r.say('À esquerda, na aba Páginas, ficam todas as páginas do site. Primeiro as da navegação principal, que aparecem no menu. Depois, as sem link.', {
+    await r.say('À esquerda, na aba Páginas, ficam as páginas do site, organizadas em grupos.', {
       point: [
         [p.getByRole('tab', { name: 'Páginas' }), 'aba Páginas'],
-        [side.getByText('Navegação principal', { exact: true }), 'navegação principal'],
-        [frame.getByRole('link', { name: 'Parafusos', exact: true }).first(), 'aparecem no menu'],
-        [side.getByText('Sem link', { exact: true }), 'as sem link'],
+        [side.getByText('Navegação principal', { exact: true }), 'organizadas em grupos'],
+        [side.getByText('Sem link', { exact: true }), 'grupos'],
+      ],
+    });
+    await r.say('O menu de cima da Boca é o mega menu de Departamentos. Você muda ele em Editar mega menu.', {
+      point: [
+        [frame.getByRole('button', { name: /Departamentos/ }).or(frame.getByText('Departamentos', { exact: true })).first(), 'mega menu de Departamentos'],
+        [side.getByRole('button', { name: /Editar mega menu/ }).or(side.getByText('Editar mega menu')).first(), 'Editar mega menu'],
       ],
     });
     await press(r, side.getByRole('button', { name: 'Loja Itaipu', exact: true }), 'Para abrir uma página, é só clicar nela. Esta é a página da Loja Itaipu.');

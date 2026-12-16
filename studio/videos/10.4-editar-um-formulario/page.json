@@ -1,0 +1,32 @@
+{
+  "resumo": "Os campos, o botão e a mensagem de agradecimento do formulário de contato são mudados no editor, direto na página. Você clica no campo, muda à direita e vê o resultado na hora. O botão Testar deixa você preencher e enviar sem que nada seja salvo.",
+  "passos": [
+    "No editor, em Páginas, abra Contato e desça até o formulário.",
+    "Clique num campo (por exemplo, Telefone ou WhatsApp). À direita, mude o Rótulo ou escreva uma dica em Ajuda.",
+    "Use Obrigatório para o cliente só conseguir enviar se preencher. Os outros campos aparecem como Opcional.",
+    "Para acrescentar um campo, clique no campo que vem antes dele e depois no tipo, no painel da esquerda (por exemplo, Texto curto). Dê um nome em Rótulo.",
+    "Para tirar um campo, selecione-o e clique na lixeira. Se errar, use Desfazer.",
+    "No alto do painel, clique em Formulário. Mude o Texto do botão e escolha em Depois do envio o que o cliente vê: Agradecer, Uma página ou Um endereço da web.",
+    "Em Prévia na página, clique em Agradecimento para ver a mensagem. Depois clique em Testar, preencha e envie: nada é salvo nem enviado.",
+    "Quando estiver tudo certo, clique em Publicar página."
+  ],
+  "dicas": [
+    "Peça só o necessário: nome, WhatsApp e a lista de itens. Formulário curto é formulário preenchido.",
+    "Use Ajuda para dizer o formato que você quer, como 'com DDD' no telefone ou 'diga a medida e a quantidade' na mensagem.",
+    "O mesmo formulário aparece em vários lugares do site. Mudou aqui, muda em todos depois de publicar."
+  ],
+  "perguntas": [
+    {
+      "p": "Se eu tirar um campo, perco as mensagens que já chegaram com ele?",
+      "r": "Não. As mensagens antigas continuam em Formulários com todas as respostas. O campo só deixa de aparecer para quem preencher daqui para frente."
+    },
+    {
+      "p": "O Testar manda e-mail para a loja?",
+      "r": "Não. No Testar o formulário passa pelas mesmas verificações do site, mas nada é salvo e ninguém recebe e-mail. Para receber de verdade, publique e preencha no site."
+    },
+    {
+      "p": "Posso mandar o cliente para uma página depois de enviar?",
+      "r": "Pode. Em Depois do envio, escolha Uma página e o site leva o cliente para a página que você escolher, como a de ofertas."
+    }
+  ]
+}

@@ -69,7 +69,12 @@ export default defineVideo({
           [form.getByText('Opcional', { exact: true }).first(), 'mostram Opcional'],
         ],
       });
-      await r.click(label('Loja'), 'Agora vamos acrescentar um campo. Primeiro clique em Loja: o campo novo entra logo depois dele.');
+      await r.act(
+        () => label('Loja').evaluate((el) => el.scrollIntoView({ block: 'center' })),
+        'Agora vamos acrescentar um campo. Desça um pouco.',
+        { target: label('Loja'), press: false },
+      );
+      await r.click(label('Loja'), 'Clique em Loja: o campo novo entra logo depois dele.');
       await r.wait(600);
       const palette = p.locator('aside').first();
       await r.click(palette.getByRole('button', { name: 'Texto curto', exact: true }), 'Os tipos de campo ficam no painel da esquerda. Clique em Texto curto.', {

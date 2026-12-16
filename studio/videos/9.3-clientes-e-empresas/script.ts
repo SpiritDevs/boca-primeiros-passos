@@ -1,19 +1,10 @@
 // 9.3 Clientes e empresas. Comércio › Clientes: the list (made by orders), the columns, search by phone, the customer
 // sheet (summary, contact, addresses, orders, shortcuts), Empresas in one sentence (trade accounts, not used by Boca),
-// where CPF/CNPJ comes from (Pagamentos › "Pedir CPF ou CNPJ") and where it lands (the new-quote e-mail, from Mailpit),
+// where CPF/CNPJ comes from (Configurações › Checkout › "Documentos fiscais dos clientes") and where it shows (the quote),
 // and customer accounts in Complementos › Membros. Nothing is changed.
 // Data: Paulo Exemplo's order #1001, made off camera from quote Q-0002 (m9 notes).
 import { defineVideo } from '../../lib/rec';
-import { MAILPIT, morePrivacy, noTourCard, quietTours } from '../_m6-lib/helpers';
-
-/** The staff e-mail for quote Q-0002 (to contato@…), as Mailpit shows its HTML. */
-async function quoteMailUrl() {
-  const res = await fetch(`${MAILPIT}/search?query=${encodeURIComponent('subject:"Q-0002"')}`);
-  const j = (await res.json()) as { messages: { ID: string; Subject: string; To: { Address: string }[] }[] };
-  const m = j.messages.find((x) => x.Subject.startsWith('Novo pedido de orçamento') && x.To.some((t) => t.Address.startsWith('contato@')));
-  if (!m) throw new Error('No staff e-mail for Q-0002 in Mailpit');
-  return `${MAILPIT.replace('/api/v1', '')}/view/${m.ID}.html`;
-}
+import { morePrivacy, noTourCard, quietTours } from '../_m6-lib/helpers';
 
 export default defineVideo({
   id: '9.3',
@@ -26,7 +17,6 @@ export default defineVideo({
     const p = r.page;
     morePrivacy(r);
     await quietTours(r);
-    const mailUrl = await quoteMailUrl();
 
     await r.open('/store/commerce/orders');
     await noTourCard(r);
@@ -101,38 +91,42 @@ export default defineVideo({
       point: [[tabs.getByRole('link', { name: /^Empresas/ }), 'Empresas']],
     });
 
-    // CPF / CNPJ: the setting (Pagamentos › Modo de venda card) and where the number lands.
+    // CPF / CNPJ: the setting (Configurações › Checkout › Documentos fiscais dos clientes) and where it shows (the
+    // quote sheet). "Transformar em pedido" doesn't copy it to the order yet, so the customer sheet has none.
     await r.click(rail.getByRole('link', { name: 'Configurações', exact: true }), 'E o CPF ou o CNPJ? Quem pede é o carrinho do site. A regra fica em Configurações.');
     await r.wait(600);
-    const payTab = main.getByRole('link', { name: 'Pagamentos', exact: true });
-    const taxField = () => main.getByRole('combobox', { name: 'Pedir CPF ou CNPJ' });
+    const checkoutTab = main.getByRole('link', { name: 'Checkout', exact: true });
+    const taxList = main.getByRole('list', { name: 'Documentos fiscais dos clientes' });
+    const onQuotes = main.getByRole('combobox', { name: 'CPF ou CNPJ em orçamentos' });
     await r.act(
       async () => {
-        await payTab.click();
-        await taxField().waitFor();
+        await checkoutTab.click();
+        await taxList.waitFor();
         await p.waitForTimeout(400);
-        await taxField().evaluate((el) => el.scrollIntoView({ block: 'center', behavior: 'instant' as ScrollBehavior }));
+        await taxList.evaluate((el) => el.scrollIntoView({ block: 'end', behavior: 'instant' as ScrollBehavior }));
       },
-      'Na aba Pagamentos, desça até Pedir CPF ou CNPJ.',
-      { target: payTab },
+      'Na aba Checkout, desça até Documentos fiscais dos clientes.',
+      { target: checkoutTab },
     );
-    await r.say('Em Pedir CPF ou CNPJ, a Boca usa Opcional: o cliente preenche se quiser a nota no nome dele ou da empresa.', {
+    await r.say('Na linha CPF ou CNPJ, em Orçamentos, a Boca usa Opcional: o cliente preenche se quiser a nota no nome dele ou da empresa.', {
       point: [
-        [main.getByText('Pedir CPF ou CNPJ', { exact: true }), 'Pedir CPF ou CNPJ'],
-        [taxField(), 'Opcional'],
+        [taxList.getByText('CPF ou CNPJ', { exact: true }), 'CPF ou CNPJ'],
+        [main.getByText('Orçamentos', { exact: true }).last(), 'em Orçamentos'],
+        [onQuotes, 'Opcional'],
       ],
+      zoom: taxList,
     });
 
-    await r.open(mailUrl);
-    await r.say('O número chega no e-mail de aviso de cada pedido de orçamento. Este é o do Paulo.', {
-      point: [[p.getByText('Novo pedido de orçamento Q-0002', { exact: false }), 'e-mail de aviso']],
-    });
-    await r.say('Aqui está o CNPJ da construtora, junto com o WhatsApp e o endereço de entrega.', {
-      point: [
-        [p.getByText('11222333000181'), 'o CNPJ'],
-        [p.getByText('(21) 99999-0000'), 'o WhatsApp'],
-        [p.getByText(/^Rua Exemplo, 100/), 'endereço de entrega'],
-      ],
+    await r.click(rail.getByRole('link', { name: /^Orçamentos/ }), 'O número que o cliente digita aparece no orçamento dele. Abra Orçamentos.');
+    await r.wait(600);
+    await r.click(main.getByRole('navigation', { name: 'Seções' }).getByRole('link', { name: /^Fechados/ }), 'O do Paulo já virou pedido e foi pago, por isso está em Fechados.');
+    await r.wait(600);
+    await r.click(main.getByRole('button', { name: /^Q-\d+, Paulo Exemplo/ }), 'Abra o orçamento dele.');
+    await r.wait(800);
+    const qsheet = p.getByRole('dialog', { name: 'Orçamento' });
+    await r.say('No alto, ao lado do nome, está o CNPJ da construtora. É esse número que vai na nota.', {
+      point: [[qsheet.getByText(/CNPJ 11\.222\.333/), 'o CNPJ']],
+      zoom: qsheet.getByText(/CNPJ 11\.222\.333/),
     });
 
     // Customer accounts: Complementos › Membros.

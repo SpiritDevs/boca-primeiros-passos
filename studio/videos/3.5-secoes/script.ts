@@ -65,7 +65,7 @@ export default defineVideo({
       point: [
         [lib.getByRole('button', { name: /^Destaques \d+/ }), 'destaques'],
         [lib.getByRole('button', { name: /^Texto e mídia \d+/ }), 'textos'],
-        [lib.getByRole('button', { name: /^Formulários \d+/ }), 'formulários'],
+        [lib.getByRole('button', { name: /^Formulários \d+/ }).first(), 'formulários'],
         [faqCat, 'perguntas frequentes'],
       ],
     });
@@ -138,8 +138,8 @@ export default defineVideo({
     await r.say('Ela continua aqui no editor, apagadinha e marcada como Oculto. Para mostrar de novo, é só clicar em Mostrar. Bom para avisos que voltam, como horário de feriado.', {
       point: [
         [added.nth(1), 'apagadinha'],
-        [p.getByText('Oculto', { exact: true }).first(), 'Oculto'],
-        [p.getByRole('button', { name: 'Mostrar', exact: true }).first(), 'clicar em Mostrar'],
+        [p.getByRole('button', { name: 'Mostrar', exact: true }).last().locator('xpath=..'), 'Oculto'],
+        [p.getByRole('button', { name: 'Mostrar', exact: true }).last(), 'clicar em Mostrar'],
       ],
     });
     const del = p.getByRole('button', { name: 'Excluir', exact: true });

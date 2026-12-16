@@ -5,7 +5,7 @@
 // form is still English, see ENGLISH-SEEN.md).
 import { defineVideo } from '../../lib/rec';
 import { morePrivacy, quietTours } from '../_m1-lib/helpers';
-import { use } from '../_m12-lib/helpers';
+import { api, use } from '../_m12-lib/helpers';
 
 export default defineVideo({
   id: '12.2',
@@ -21,6 +21,17 @@ export default defineVideo({
     await r.context.addInitScript({
       content: `try { localStorage.setItem('ve:consent', JSON.stringify({ v: 'no', at: Date.now(), purposes: [] })); } catch (e) {}`,
     });
+
+    // Other agents publish while we film; the shop's "page updated" notice is still English. Not checking for new
+    // releases in this browser keeps it away (the page itself is unchanged).
+    await r.context.route('**/_ve/release-v2.json', (route) => route.abort());
+    // A test comment left open by an earlier take: resolve it (off camera).
+    const open = (await api(r, 'GET', '/admin/api/feedback/threads?status=open')) as { threads: { id: string; comments: { body?: string; text?: string }[] }[] };
+    for (const t of open.threads ?? []) {
+      if (JSON.stringify(t.comments).includes('horário de sábado das duas lojas')) {
+        await api(r, 'PATCH', `/admin/api/feedback/threads/${t.id}`, { status: 'resolved' });
+      }
+    }
 
     // Off camera: Ajuda remembers where it was left; leave it on Mensagens.
     await r.open('/store/feedback?help=messages');
@@ -144,12 +155,13 @@ export default defineVideo({
     use(r, { context: r.context, page: p });
     await r.open('/store/feedback');
     await p.getByRole('radio', { name: /^Resolvidos/ }).waitFor();
-    await r.say('No painel, em Feedback, ficam todos os comentários do site, abertos e resolvidos.', {
+    await r.say('No painel, em Feedback, ficam os comentários do site. Os abertos aparecem primeiro.', {
       point: [
         [p.getByRole('link', { name: 'Feedback', exact: true }).first(), 'em Feedback'],
-        [p.getByRole('radio', { name: /^Abertos/ }), 'abertos'],
-        [p.getByRole('radio', { name: /^Resolvidos/ }), 'resolvidos'],
+        [p.getByRole('radio', { name: /^Abertos/ }), 'Os abertos'],
       ],
     });
+    await r.click(p.getByRole('radio', { name: /^Resolvidos/ }), 'Em Resolvidos fica o que já foi feito, como o comentário de agora.');
+    await r.wait(600);
   },
 });

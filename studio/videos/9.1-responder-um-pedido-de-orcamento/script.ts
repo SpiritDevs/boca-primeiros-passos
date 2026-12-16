@@ -58,7 +58,7 @@ export default defineVideo({
     await r.click(row, 'Clique no orçamento para abrir.');
     await r.wait(800);
     const sheet = p.getByRole('dialog', { name: 'Orçamento' });
-    const lines = sheet.getByRole('listitem').filter({ has: sheet.getByRole('textbox', { name: /^Preço unitário de / }) });
+    const lines = sheet.getByRole('listitem').filter({ has: p.getByRole('textbox', { name: /^Preço unitário de / }) });
     await r.say(`No alto, quem pediu e por onde. Embaixo, as peças que a ${FIRST} quer, com as quantidades.`, {
       point: [
         [sheet.getByRole('heading', { name: /^Orçamento Q-/ }).last(), 'quem pediu'],
