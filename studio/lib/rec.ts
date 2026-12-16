@@ -113,7 +113,8 @@ export class Rec {
     rmSync(this.shotsDir, { recursive: true, force: true });
     mkdirSync(this.shotsDir, { recursive: true });
     const v = VIEWPORTS[this.device];
-    this.browser = await chromium.launch({ headless: !headed });
+    // --lang: native time/date inputs follow the browser's language (08:00, not 08:00 am)
+    this.browser = await chromium.launch({ headless: !headed, args: ['--lang=pt-BR'] });
     const signedIn = this.def.signedIn !== false;
     let storageState: string | undefined;
     if (signedIn) {
