@@ -138,6 +138,12 @@ export class Rec {
     });
     // tsx compiles functions passed to page.evaluate with a __name() helper the page does not have
     await this.context.addInitScript({ content: 'window.__name = window.__name || function (f) { return f; };' });
+    // The local builder runs Vite in dev mode: a code edit elsewhere would reload the editor mid-take. Keep Vite's
+    // reload socket silent in the recording browser (the editor's own live sync under /admin stays connected).
+    try {
+      const port = new URL(this.cfg.adminBase).port;
+      if (port) await this.context.routeWebSocket((u) => u.port === port && !u.pathname.startsWith('/admin'), () => {});
+    } catch { /* not a dev server */ }
     this.page = await this.context.newPage();
     this.page.setDefaultTimeout(15_000);
     this.context.on('request', (req) => {
