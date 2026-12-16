@@ -1,0 +1,12 @@
+{
+  "adminBase": "http://localhost:5191",
+  "siteBase": "http://localhost:4491",
+  "storageState": "/Users/coreybaines/wb-tut/auth/state.json",
+  "privacy": ["corey@spiritdevs.com"],
+  "envFile": "/Users/coreybaines/wb-tut/auth/env.json",
+  "tts": {
+    "voice": "pt-BR-ThalitaMultilingualNeural",
+    "rate": "+0%",
+    "bin": "/Users/coreybaines/wb-tut/venv/bin/edge-tts"
+  }
+}

@@ -1,0 +1,164 @@
+{
+  "title": "Primeiros passos no novo site da Boca",
+  "phaseA": ["0.1", "1.1", "1.2", "1.3", "2.1", "3.1", "3.2", "3.3", "3.5", "3.6", "3.7", "6.1", "6.2", "7.1", "7.2", "7.3", "8.1", "9.1", "10.1", "10.2"],
+  "modules": [
+    {
+      "number": "0",
+      "title": "Boas-vindas",
+      "intro": "Como o novo site funciona e como esta série está organizada.",
+      "videos": [{ "id": "0.1", "title": "Bem-vindos: como o novo site da Boca funciona" }]
+    },
+    {
+      "number": "1",
+      "title": "O painel",
+      "intro": "Entrar pela primeira vez e se achar no painel, no computador e no celular.",
+      "videos": [
+        { "id": "1.1", "title": "Seu primeiro acesso: aceitar o convite e entrar" },
+        { "id": "1.2", "title": "Conhecendo o painel" },
+        { "id": "1.3", "title": "O painel no celular" }
+      ]
+    },
+    {
+      "number": "2",
+      "title": "Pessoas e acessos",
+      "intro": "Quem entra no painel e o que cada pessoa pode fazer.",
+      "videos": [
+        { "id": "2.1", "title": "Convidar alguém da equipe" },
+        { "id": "2.2", "title": "Funções e permissões: quem pode fazer o quê" },
+        { "id": "2.3", "title": "Pausar ou remover o acesso de alguém" }
+      ]
+    },
+    {
+      "number": "3",
+      "title": "Editar o site",
+      "intro": "Textos, fotos, botões e seções, e como levar as mudanças para o site no ar.",
+      "videos": [
+        { "id": "3.1", "title": "Abrindo o editor e se orientando" },
+        { "id": "3.2", "title": "Mudar textos" },
+        { "id": "3.3", "title": "Trocar fotos e a biblioteca de arquivos" },
+        { "id": "3.4", "title": "Botões e links" },
+        { "id": "3.5", "title": "Seções: adicionar, mover, copiar, ocultar e excluir" },
+        { "id": "3.6", "title": "Publicar: do rascunho para o site no ar" },
+        { "id": "3.7", "title": "Errei, e agora? Histórico de versões" }
+      ]
+    },
+    {
+      "number": "4",
+      "title": "Páginas",
+      "intro": "Criar páginas, cuidar de como aparecem no Google e manter os dados da empresa em dia.",
+      "videos": [
+        { "id": "4.1", "title": "Criar uma página nova" },
+        { "id": "4.2", "title": "Página no Google: título, descrição e imagem" },
+        { "id": "4.3", "title": "Mudar o endereço, tirar do ar ou excluir uma página" },
+        { "id": "4.4", "title": "Dados da empresa: telefone, endereço, WhatsApp e horários" }
+      ]
+    },
+    {
+      "number": "5",
+      "title": "Menus",
+      "intro": "O menu principal, o rodapé e o mega menu de Departamentos.",
+      "videos": [
+        { "id": "5.1", "title": "O menu principal, o cabeçalho e o rodapé" },
+        { "id": "5.2", "title": "O mega menu de Departamentos" },
+        { "id": "5.3", "title": "Montar um submenu: categorias, produtos em destaque e banner" },
+        { "id": "5.4", "title": "Atalhos de categorias na página inicial" }
+      ]
+    },
+    {
+      "number": "6",
+      "title": "A loja: como funciona",
+      "intro": "O orçamento visto pelo cliente e as configurações da loja.",
+      "videos": [
+        { "id": "6.1", "title": "Como o cliente faz um orçamento" },
+        { "id": "6.2", "title": "Configurar a loja: modo de venda, WhatsApp e avisos" },
+        { "id": "6.3", "title": "Lojas e retirada: Itaipu e Piratininga" }
+      ]
+    },
+    {
+      "number": "7",
+      "title": "Produtos",
+      "intro": "Encontrar, criar e organizar produtos, inclusive os que têm várias medidas.",
+      "videos": [
+        { "id": "7.1", "title": "Encontrar e editar um produto" },
+        { "id": "7.2", "title": "Criar um produto simples" },
+        { "id": "7.3", "title": "Produto com medidas: a grade de tamanhos" },
+        { "id": "7.4", "title": "Fotos de produto que vendem" },
+        { "id": "7.5", "title": "Estoque e disponibilidade" },
+        { "id": "7.6", "title": "Muitos produtos de uma vez" },
+        { "id": "7.7", "title": "Organizar: marcas, etiquetas e status" },
+        { "id": "7.8", "title": "Mostrar produtos numa página" }
+      ]
+    },
+    {
+      "number": "8",
+      "title": "Categorias e coleções",
+      "intro": "Como os produtos se agrupam na loja e nos filtros.",
+      "videos": [
+        { "id": "8.1", "title": "Categorias e subcategorias" },
+        { "id": "8.2", "title": "Filtros das categorias" },
+        { "id": "8.3", "title": "Coleções manuais" },
+        { "id": "8.4", "title": "Coleções inteligentes" }
+      ]
+    },
+    {
+      "number": "9",
+      "title": "Orçamentos, pedidos e clientes",
+      "intro": "Responder pedidos de orçamento e acompanhar cada cliente.",
+      "videos": [
+        { "id": "9.1", "title": "Responder um pedido de orçamento" },
+        { "id": "9.2", "title": "Do orçamento ao pedido" },
+        { "id": "9.3", "title": "Clientes e empresas" },
+        { "id": "9.4", "title": "A tela Hoje e os relatórios da loja" }
+      ]
+    },
+    {
+      "number": "10",
+      "title": "Formulários (mensagens do site)",
+      "intro": "As mensagens que chegam pelo site e como responder a cada uma.",
+      "videos": [
+        { "id": "10.1", "title": "Onde chegam as mensagens do site" },
+        { "id": "10.2", "title": "Responder uma mensagem e marcar como concluída" },
+        { "id": "10.3", "title": "Quem recebe os avisos e a resposta automática" },
+        { "id": "10.4", "title": "Editar um formulário" },
+        { "id": "10.5", "title": "Spam e exportar para planilha" }
+      ]
+    },
+    {
+      "number": "11",
+      "title": "Outros recursos",
+      "intro": "Horários, pop-ups, a busca do site e os complementos.",
+      "videos": [
+        { "id": "11.1", "title": "Horário de funcionamento e o selo \"Aberto agora\"" },
+        { "id": "11.2", "title": "Pop-ups" },
+        { "id": "11.3", "title": "Busca do site: o que os clientes procuram" },
+        { "id": "11.4", "title": "Clientes com conta (Membros)" },
+        { "id": "11.5", "title": "Complementos para ativar depois" }
+      ]
+    },
+    {
+      "number": "12",
+      "title": "Cuidar do site",
+      "intro": "Acompanhar as visitas, pedir ajuda e evitar os erros mais comuns.",
+      "videos": [
+        { "id": "12.1", "title": "Como o site está indo: visitas e Google" },
+        { "id": "12.2", "title": "Pedir ajuda, comentar no site e solicitar serviços" },
+        { "id": "12.3", "title": "Boas práticas e o que evitar" }
+      ]
+    },
+    {
+      "number": "L",
+      "title": "Mais adiante",
+      "intro": "Vídeos para quando a Boca mostrar preços ou receber pagamentos pelo site.",
+      "videos": [
+        { "id": "L.1", "title": "Mostrar preços" },
+        { "id": "L.2", "title": "Descontos e campanhas" },
+        { "id": "L.3", "title": "Pagamentos (Pix e cartão) e checkout" },
+        { "id": "L.4", "title": "Frete e entregas" },
+        { "id": "L.5", "title": "Nota fiscal (NF-e)" },
+        { "id": "L.6", "title": "Pedidos: embalar, enviar, devolver e reembolsar" },
+        { "id": "L.7", "title": "A versão em inglês do site" },
+        { "id": "L.8", "title": "Domínio próprio bocadosparafusos.com.br" }
+      ]
+    }
+  ]
+}

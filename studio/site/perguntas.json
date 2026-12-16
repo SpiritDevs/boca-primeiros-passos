@@ -1,0 +1,97 @@
+[
+  {
+    "grupo": "Editar e publicar",
+    "perguntas": [
+      {
+        "p": "Mudei algo e não aparece no site.",
+        "r": "Falta publicar. As mudanças nas páginas e nos menus ficam guardadas no rascunho até você clicar em Publicar. No painel, o quadro Aguardando publicação mostra o que ainda não foi para o site. Depois de publicar, atualize a página no navegador.",
+        "videos": ["3.6"]
+      },
+      {
+        "p": "Mudei um produto e ele já apareceu no site. Isso é normal?",
+        "r": "É, sim. Produtos não passam pelo rascunho: vão para o site assim que você salva. Por isso, se for mexer em muitos produtos, confira com calma antes de salvar cada um. As páginas e os menus são diferentes e esperam você publicar.",
+        "videos": ["0.1", "7.1"]
+      },
+      {
+        "p": "Apaguei uma seção sem querer.",
+        "r": "Clique em Desfazer logo em seguida (no computador, também funciona Ctrl+Z, ou Cmd+Z no Mac). Se você já fechou o editor ou publicou, abra o Histórico de versões da página e use Restaurar no rascunho. Confira se ficou tudo certo e publique de novo.",
+        "videos": ["3.5", "3.7"]
+      },
+      {
+        "p": "Mudei várias coisas e me arrependi. Dá para voltar tudo?",
+        "r": "Dá. No Histórico de versões ficam todas as versões que você publicou. Restaurar no rascunho traz a versão escolhida de volta sem mexer no site no ar, e você só publica quando estiver tudo certo.",
+        "videos": ["3.7"]
+      },
+      {
+        "p": "Posso cuidar do site pelo celular?",
+        "r": "Pode. O painel e o editor funcionam no celular. As opções ficam na barra de baixo (Painel, Conteúdo, Editar, Feedback e Mais), e as janelas abrem de baixo para cima. No celular, toque duas vezes num texto para editar.",
+        "videos": ["1.3"]
+      }
+    ]
+  },
+  {
+    "grupo": "Acesso e senha",
+    "perguntas": [
+      {
+        "p": "Esqueci a senha.",
+        "r": "Na tela de entrada, clique em Esqueceu a senha? e digite o seu e-mail. Chega um link para criar uma senha nova. O link vale por uma hora. Se o e-mail não chegar, olhe a caixa de spam.",
+        "videos": ["1.1"]
+      },
+      {
+        "p": "O painel pede um código de 6 números. De onde ele vem?",
+        "r": "Ele chega no seu e-mail toda vez que você entra. Se marcar Confiar neste dispositivo por 30 dias, aquele aparelho não pede o código por 30 dias. Só marque no seu próprio celular ou computador, nunca num computador que outras pessoas usam.",
+        "videos": ["1.1"]
+      },
+      {
+        "p": "Posso emprestar o meu acesso para alguém da equipe?",
+        "r": "Não empreste. Convide a pessoa pelo painel, em Usuários › Convidar. Cada um entra com o seu e-mail, e dá para escolher o que cada pessoa pode fazer.",
+        "videos": ["2.1", "2.2"]
+      }
+    ]
+  },
+  {
+    "grupo": "Loja e orçamentos",
+    "perguntas": [
+      {
+        "p": "Por que os produtos aparecem sem preço?",
+        "r": "Porque a Boca trabalha com orçamento. O cliente escolhe os produtos e as medidas, envia a cotação, e vocês respondem com os preços. Quando a Boca quiser mostrar preços no site, isso se muda nas configurações da loja.",
+        "videos": ["6.1", "6.2"]
+      },
+      {
+        "p": "Como fico sabendo que chegou um pedido de orçamento?",
+        "r": "As pessoas escolhidas em Avisar estas pessoas sobre novos orçamentos recebem um e-mail. No painel, os pedidos novos aparecem em Precisa de resposta.",
+        "videos": ["6.2", "9.1"]
+      },
+      {
+        "p": "O cliente escolheu uma medida que não temos.",
+        "r": "Tire essa medida da grade do produto. Assim ela some do site e ninguém consegue pedir. Se ela só está em falta, marque como Sob encomenda em vez de tirar.",
+        "videos": ["7.3", "7.5"]
+      }
+    ]
+  },
+  {
+    "grupo": "Mensagens do site",
+    "perguntas": [
+      {
+        "p": "Onde chegam as mensagens do formulário de contato?",
+        "r": "No painel, em Complementos › Formulários › Envios. Uma cópia também chega por e-mail para quem está na lista de avisos do formulário.",
+        "videos": ["10.1", "10.3"]
+      },
+      {
+        "p": "Como o meu sócio sabe que eu já respondi uma mensagem?",
+        "r": "Depois de responder, marque a mensagem como Concluído e, se quiser, deixe uma nota para a equipe. Quem abrir a mensagem depois vê que ela já foi resolvida.",
+        "videos": ["10.2"]
+      }
+    ]
+  },
+  {
+    "grupo": "Ajuda",
+    "perguntas": [
+      {
+        "p": "Não achei a resposta aqui. Com quem eu falo?",
+        "r": "No painel, abra Ajuda. Lá estão a Central de ajuda e o Fale conosco. Se o problema for numa página do site, use Comentar na barra de revisão para mostrar exatamente onde está.",
+        "videos": ["12.2"]
+      }
+    ]
+  }
+]

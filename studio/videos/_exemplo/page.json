@@ -1,0 +1,20 @@
+{
+  "resumo": "Um passeio rápido pela loja do jeito que o cliente vê: a busca, o menu de departamentos e a lista de produtos.",
+  "passos": [
+    "Abra o site da Boca no navegador.",
+    "No alto da página, clique na busca e digite o que procura, por exemplo parafuso sextavado.",
+    "Para fechar a busca, aperte Esc no teclado.",
+    "No menu, clique num departamento, como Ferragens.",
+    "Role a página até a lista de produtos à venda."
+  ],
+  "dicas": [
+    "Abra o site no celular de vez em quando. É assim que a maioria dos clientes vê a loja.",
+    "Na busca, o cliente também pode digitar uma medida, como 4,2 x 32."
+  ],
+  "perguntas": [
+    {
+      "p": "O cliente precisa criar uma conta para pedir um orçamento?",
+      "r": "Não. Ele monta a lista e envia a cotação. A conta só serve para guardar listas e acompanhar os pedidos."
+    }
+  ]
+}
