@@ -135,20 +135,19 @@ async function film(r: Rec) {
       ],
     });
     const ready = s.getByText('Pronto para vender');
-    await r.say('O quadro Pronto para vender mostra o que ainda falta. Aqui faltam o preço das variantes, o que é normal numa loja de orçamento, e a descrição para buscas.', {
+    await r.say('O quadro Pronto para vender mostra o que ainda falta. Aqui só falta o preço das variantes, o que é normal numa loja de orçamento.', {
       point: [
         [ready, 'Pronto para vender'],
         [s.getByText(/variantes sem preço/).first(), 'o preço das variantes'],
-        [s.getByText('Descrição para buscas').first(), 'a descrição para buscas'],
       ],
     });
 
     await r.click(tab('Variantes'), 'Clique em Variantes.');
     await markInputs(p);
-    await r.say('Aqui ficam as medidas. Este parafuso tem duas opções, Comprimento e Espessura, e a grade de medidas mostra as 61 combinações.', {
+    await r.say('Aqui ficam as medidas. Este parafuso tem duas opções, Comprimento e Diâmetro, e a grade de medidas mostra as 61 combinações.', {
       point: [
         [s.locator('input[data-m7v="Comprimento"]'), 'Comprimento'],
-        [s.locator('input[data-m7v="Espessura"]'), 'Espessura'],
+        [s.locator('input[data-m7v="Diâmetro"]'), 'Diâmetro'],
         [s.getByText('Grade de medidas').last(), 'a grade de medidas'],
       ],
     });
@@ -160,18 +159,12 @@ async function film(r: Rec) {
     // A small edit
     await r.click(tab('Detalhes'), 'Volte para Detalhes. Vamos fazer uma mudança pequena.');
     const summary = s.getByLabel('Resumo curto');
-    await r.type(summary, 'Para MDF, MDP e aglomerado. Espessuras de 3 a 6 mm e comprimentos de 10 a 100 mm.', 'No Resumo curto, escreva uma frase que ajude o cliente a escolher. Ela aparece no cartão do produto e na busca.');
+    await r.type(summary, 'Para MDF, MDP e aglomerado. Diâmetros de 3 a 6 mm e comprimentos de 10 a 100 mm.', 'No Resumo curto, escreva uma frase que ajude o cliente a escolher. Ela aparece no cartão do produto e na busca.');
     const footer = s.getByText(/Não salvo/).first();
     await r.say('No rodapé aparece Não salvo. Até você salvar, nada muda no site. Se errou, o botão Descartar joga a mudança fora.', {
       point: [
         [footer, 'Não salvo'],
         [s.getByRole('button', { name: 'Descartar' }), 'Descartar'],
-      ],
-    });
-    await r.say('Repare no quadro: agora são 6 de 7. O resumo também serve de descrição para as buscas.', {
-      point: [
-        [s.getByText('6 de 7').first(), '6 de 7'],
-        [s.getByText('Descrição para buscas').first(), 'descrição para as buscas'],
       ],
     });
     const salvar = s.getByRole('button', { name: 'Salvar', exact: true });

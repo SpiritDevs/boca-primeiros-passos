@@ -29,10 +29,10 @@ async function film(r: Rec) {
   const gridTitle = p.getByText('Escolha as medidas e as quantidades').first();
   await r.scroll(gridTitle, 'Quase todo parafuso da Boca vem em várias medidas. Na loja, elas aparecem assim, numa grade.', { align: 0.24 });
   const grid = p.locator('table').filter({ hasText: 'Comprimento' }).first();
-  await r.say('O comprimento fica na horizontal, a espessura na vertical. O cliente toca numa medida e põe a quantidade.', {
+  await r.say('O comprimento fica na horizontal, o diâmetro na vertical. O cliente toca numa medida e põe a quantidade.', {
     point: [
       [grid.locator('thead th').nth(1), 'O comprimento'],
-      [grid.locator('tbody th').first(), 'a espessura'],
+      [grid.locator('tbody th').first(), 'o diâmetro'],
       [grid.locator('tbody td').first(), 'toca numa medida'],
     ],
   });

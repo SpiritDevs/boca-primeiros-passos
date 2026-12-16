@@ -1,8 +1,9 @@
 // 12.2 Pedir ajuda, comentar no site e solicitar serviços
 // Ajuda › Mensagens (left open there off camera: the Início tab's guides are English), a real question sent to the
 // team, then the review bar on the shop: a real comment (Só a equipe), seen in Comentários e chat and resolved, so
-// the shared site's open feedback count ends where it started. Solicitar trabalho is pointed at, not opened (its
-// form is still English, see ENGLISH-SEEN.md).
+// the shared site's open feedback count ends where it started. Last, Painel › Solicitar trabalho: only the top of the
+// sheet is filmed (lower down, the file box and the lead contact are still English, see ENGLISH-SEEN.md), and it is
+// cancelled, so nothing is sent.
 import { defineVideo } from '../../lib/rec';
 import { morePrivacy, quietTours } from '../_m1-lib/helpers';
 import { api, use } from '../_m12-lib/helpers';
@@ -163,5 +164,32 @@ export default defineVideo({
     });
     await r.click(p.getByRole('radio', { name: /^Resolvidos/ }), 'Em Resolvidos fica o que já foi feito, como o comentário de agora.');
     await r.wait(600);
+
+    // Solicitar trabalho no Painel: shown, then cancelled (nothing is sent).
+    await r.open('/store');
+    const pedir = p.getByRole('button', { name: 'Solicitar trabalho' });
+    await pedir.waitFor();
+    await r.click(pedir, 'Para um serviço maior, como uma página nova, vá ao Painel e clique em Solicitar trabalho.');
+    const pedido = p.getByRole('dialog').last();
+    await pedido.getByRole('radio', { name: 'Nova página' }).waitFor();
+    await r.wait(500);
+    await r.say('Escolha o tipo de trabalho: uma página nova, uma alteração de design, corrigir algo…', {
+      point: [
+        [pedido.getByRole('radio', { name: 'Nova página' }), 'uma página nova'],
+        [pedido.getByRole('radio', { name: 'Alteração de design' }), 'uma alteração de design'],
+        [pedido.getByRole('radio', { name: 'Corrigir algo' }), 'corrigir algo'],
+      ],
+    });
+    await r.say('Depois conte do que você precisa. Quanto mais detalhe, mais rápido sai.', {
+      point: [[pedido.getByText('Do que você precisa?', { exact: true }), 'do que você precisa']],
+    });
+    await r.say('Enviar solicitação manda o pedido para a nossa equipe, que responde em até um dia útil.', {
+      point: [
+        [pedido.getByRole('button', { name: 'Enviar solicitação' }), 'Enviar solicitação'],
+        [pedido.getByText(/A equipe costuma responder/), 'em até um dia útil'],
+      ],
+    });
+    await r.click(pedido.getByRole('button', { name: 'Cancelar', exact: true }), 'Aqui era só para mostrar. Clique em Cancelar.');
+    await r.wait(500);
   },
 });
