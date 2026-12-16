@@ -1,0 +1,596 @@
+{
+ "id": "p_sobre",
+ "kind": "page",
+ "title": "Sobre nós",
+ "slug": "sobre",
+ "template": "boca-dos-parafusos:about",
+ "nav": "unlinked",
+ "order": 22,
+ "parentId": null,
+ "sections": [
+  {
+   "id": "s_trust",
+   "type": "boca-dos-parafusos:trust-strip",
+   "preset": "strip",
+   "data": {
+    "layout": "strip",
+    "items": [
+     {
+      "_id": "tr1",
+      "icon": "bolt",
+      "title": "Retirada após confirmação",
+      "sub": "nas duas lojas"
+     },
+     {
+      "_id": "tr2",
+      "icon": "truck",
+      "title": "Entrega no mesmo dia",
+      "sub": "em toda Niterói"
+     },
+     {
+      "_id": "tr3",
+      "icon": "wa",
+      "title": "Atendimento no WhatsApp",
+      "sub": "resposta rápida"
+     },
+     {
+      "_id": "tr4",
+      "icon": "return",
+      "title": "Troca fácil",
+      "sub": "em até 7 dias"
+     }
+    ]
+   }
+  },
+  {
+   "id": "s_hero",
+   "type": "boca-oficina:page",
+   "preset": "default",
+   "data": {
+    "heading": "Sobre a Boca dos Parafusos",
+    "body": "Desde 1993 no balcão da Região Oceânica de Niterói, separando do parafuso avulso à lista inteira da obra."
+   }
+  },
+  {
+   "id": "s_story",
+   "type": "boca-dos-parafusos:split",
+   "preset": "default",
+   "data": {
+    "side": "left",
+    "eyebrow": "Nossa história",
+    "heading": "Balcão de bairro, estoque de obra",
+    "body": "<p>Desde 1993 a Boca dos Parafusos atende obra e reforma na Região Oceânica de Niterói, com milhares de gavetas de parafusos, porcas e arruelas separados por medida. Hoje são duas lojas, em Itaipu e em Piratininga, a 10 minutos uma da outra e com os mesmos preços.</p><p>O jeito continua o mesmo: você conta o que vai fazer e a equipe acha a peça certa — por unidade, por caixa ou por quilo.</p>",
+    "facts": [
+     {
+      "_id": "f1",
+      "value": "1993",
+      "label": "no balcão"
+     },
+     {
+      "_id": "f2",
+      "value": "2",
+      "label": "lojas em Niterói"
+     },
+     {
+      "_id": "f3",
+      "value": "3.000+",
+      "label": "itens no estoque"
+     }
+    ],
+    "link": {
+     "label": "Ver as lojas",
+     "href": "/lojas"
+    },
+    "image": {
+     "src": "/themes/boca-dos-parafusos/assets/worker.webp",
+     "alt": "Profissional trabalhando em uma obra",
+     "width": 800,
+     "height": 533
+    }
+   }
+  },
+  {
+   "id": "s_how",
+   "type": "boca-dos-parafusos:prose",
+   "preset": "default",
+   "data": {
+    "heading": "Como trabalhamos",
+    "meta": "",
+    "body": "<p>Atendimento de balcão desde 1993: a equipe conhece cada medida de parafuso e ajuda a escolher o item certo para a obra, sem empurrar o que você não precisa.</p><ul><li><strong>Por unidade, caixa ou quilo.</strong> Leve só a quantidade que o trabalho pede.</li><li><strong>Mesmo preço nas duas lojas.</strong> Itaipu e Piratininga trabalham com a mesma tabela.</li><li><strong>Lista pelo WhatsApp.</strong> Mande a foto da lista, a loja separa e avisa quando estiver pronta.</li><li><strong>Entrega no mesmo dia.</strong> Pedidos até 15h saem no mesmo dia para a região de Niterói.</li></ul>"
+   }
+  },
+  {
+   "id": "s_brands",
+   "type": "boca-dos-parafusos:brand-wall",
+   "preset": "default",
+   "data": {
+    "heading": "Marcas que você encontra nas lojas",
+    "items": [
+     {
+      "_id": "br1",
+      "name": "Ciser",
+      "link": {
+       "label": "Ciser",
+       "href": "/loja/busca?q=Ciser"
+      }
+     },
+     {
+      "_id": "br2",
+      "name": "Belenus",
+      "link": {
+       "label": "Belenus",
+       "href": "/loja/busca?q=Belenus"
+      }
+     },
+     {
+      "_id": "br3",
+      "name": "Fischer",
+      "link": {
+       "label": "Fischer",
+       "href": "/loja/busca?q=Fischer"
+      }
+     },
+     {
+      "_id": "br4",
+      "name": "Bosch",
+      "link": {
+       "label": "Bosch",
+       "href": "/loja/busca?q=Bosch"
+      }
+     },
+     {
+      "_id": "br5",
+      "name": "Vonder",
+      "link": {
+       "label": "Vonder",
+       "href": "/loja/busca?q=Vonder"
+      }
+     },
+     {
+      "_id": "br6",
+      "name": "Tramontina",
+      "link": {
+       "label": "Tramontina",
+       "href": "/loja/busca?q=Tramontina"
+      }
+     },
+     {
+      "_id": "br7",
+      "name": "Placo",
+      "link": {
+       "label": "Placo",
+       "href": "/loja/busca?q=Placo"
+      }
+     },
+     {
+      "_id": "br8",
+      "name": "Pial Legrand",
+      "link": {
+       "label": "Pial Legrand",
+       "href": "/loja/busca?q=Pial%20Legrand"
+      }
+     },
+     {
+      "_id": "br9",
+      "name": "3M",
+      "link": {
+       "label": "3M",
+       "href": "/loja/busca?q=3M"
+      }
+     },
+     {
+      "_id": "br10",
+      "name": "Tigre",
+      "link": {
+       "label": "Tigre",
+       "href": "/loja/busca?q=Tigre"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "s_stores",
+   "type": "boca-oficina:faq",
+   "preset": "default",
+   "data": {
+    "heading": "Nossas lojas na Região Oceânica",
+    "body": "Duas lojas a 10 minutos uma da outra, com os mesmos preços. Retire após nossa confirmação ou receba no mesmo dia.",
+    "primaryCta": {
+     "label": "Ver lojas no mapa",
+     "href": "/lojas"
+    },
+    "items": [
+     {
+      "_id": "itaipu",
+      "question": "Itaipu",
+      "answer": "<p>Av. Central Ewerton Xavier, 2423 · (21) 2709-6797</p>"
+     },
+     {
+      "_id": "piratininga",
+      "question": "Piratininga",
+      "answer": "<p>Estrada Francisco da Cruz Nunes, 96 · (21) 2608-6662</p>"
+     }
+    ]
+   }
+  },
+  {
+   "id": "s_cta",
+   "type": "boca-dos-parafusos:cta-band",
+   "preset": "dark",
+   "data": {
+    "tone": "dark",
+    "heading": "Obra grande? Faça uma cotação",
+    "text": "Para construtoras, condomínios e profissionais: lista completa com preço de quantidade, faturamento e entrega programada.",
+    "points": [],
+    "primary": {
+     "label": "Pedir cotação no WhatsApp",
+     "href": "https://wa.me/5521999487351?text=Ol%C3%A1!%20Vim%20do%20site%20e%20quero%20uma%20cota%C3%A7%C3%A3o%20para%20obra.",
+     "newTab": true
+    },
+    "secondary": {
+     "label": "Fale com a gente",
+     "href": "/contato"
+    }
+   }
+  }
+ ],
+ "seo": {
+  "title": "Sobre a Boca dos Parafusos | Niterói desde 1993",
+  "description": "A Boca dos Parafusos atende obra e reforma na Região Oceânica de Niterói desde 1993, com duas lojas, estoque de obra e atendimento de balcão."
+ },
+ "rev": 72,
+ "publishedRev": 72,
+ "createdAt": "2026-11-12T22:55:59.911Z",
+ "updatedAt": "2026-12-16T06:53:27.758Z",
+ "updatedBy": "corey",
+ "translations": {
+  "en-AU": {
+   "fields": {
+    "doc:title": {
+     "value": "About us",
+     "sourceHash": "ae0e6728727022c8",
+     "state": "edited"
+    },
+    "doc:seo.title": {
+     "value": "About Boca dos Parafusos | Niterói since 1993",
+     "sourceHash": "f96c93a763ace182",
+     "state": "edited"
+    },
+    "doc:seo.description": {
+     "value": "Boca dos Parafusos has supplied building and renovation projects in Niterói’s Região Oceânica since 1993, with two stores and personal service.",
+     "sourceHash": "61d418f02048f51f",
+     "state": "edited"
+    },
+    "sec:s_trust:items.tr1.title": {
+     "value": "Pickup once we confirm",
+     "sourceHash": "e110b1e704dff2c4",
+     "state": "edited"
+    },
+    "sec:s_trust:items.tr1.sub": {
+     "value": "at either store",
+     "sourceHash": "e2e300dba8927bc1",
+     "state": "edited"
+    },
+    "sec:s_trust:items.tr2.title": {
+     "value": "Same-day delivery",
+     "sourceHash": "07d89cf7f8d4117e",
+     "state": "edited"
+    },
+    "sec:s_trust:items.tr2.sub": {
+     "value": "across Niterói",
+     "sourceHash": "7f96b88bf4ec6606",
+     "state": "edited"
+    },
+    "sec:s_trust:items.tr3.title": {
+     "value": "WhatsApp support",
+     "sourceHash": "a1465b387f2bfa9f",
+     "state": "edited"
+    },
+    "sec:s_trust:items.tr3.sub": {
+     "value": "quick replies",
+     "sourceHash": "be2f325ba63c4f0f",
+     "state": "edited"
+    },
+    "sec:s_trust:items.tr4.title": {
+     "value": "Easy exchanges",
+     "sourceHash": "fc6306ec8331b6a2",
+     "state": "edited"
+    },
+    "sec:s_trust:items.tr4.sub": {
+     "value": "within 7 days",
+     "sourceHash": "98d4498fe2bc91e1",
+     "state": "edited"
+    },
+    "sec:s_hero:heading": {
+     "value": "About Boca dos Parafusos",
+     "sourceHash": "01e7137fd5f8823a",
+     "state": "edited"
+    },
+    "sec:s_hero:body": {
+     "value": "Serving Niterói’s Região Oceânica since 1993, from a single screw to a full materials list.",
+     "sourceHash": "fac7cf18b7b7900c",
+     "state": "edited"
+    },
+    "sec:s_story:eyebrow": {
+     "value": "Our story",
+     "sourceHash": "d176a0ae57cf8656",
+     "state": "edited"
+    },
+    "sec:s_story:heading": {
+     "value": "Local service, trade supplies",
+     "sourceHash": "5ed7230253d97584",
+     "state": "edited"
+    },
+    "sec:s_story:body": {
+     "value": "<p>Since 1993 we’ve supplied building and renovation projects in Niterói’s Região Oceânica, with thousands of drawers of screws, nuts and washers sorted by size. Today our stores in Itaipu and Piratininga are ten minutes apart and offer the same prices.</p><p>Our approach is the same. Tell us what you’re working on and we’ll find the right part, by the unit, box or kilo.</p>",
+     "sourceHash": "1c9ec42278b17351",
+     "state": "edited"
+    },
+    "sec:s_story:facts.f1.label": {
+     "value": "serving customers",
+     "sourceHash": "ccdafc233b957da8",
+     "state": "edited"
+    },
+    "sec:s_story:facts.f2.label": {
+     "value": "stores in Niterói",
+     "sourceHash": "3cd807104952d105",
+     "state": "edited"
+    },
+    "sec:s_story:facts.f3.label": {
+     "value": "items in stock",
+     "sourceHash": "94595668d4f63d6b",
+     "state": "edited"
+    },
+    "sec:s_story:link": {
+     "value": {
+      "label": "Find a store",
+      "href": "/lojas"
+     },
+     "sourceHash": "286a7eb2a27b9b19",
+     "state": "edited"
+    },
+    "sec:s_story:image": {
+     "value": {
+      "src": "/themes/boca-dos-parafusos/assets/worker.webp",
+      "alt": "A tradesperson on a building site",
+      "width": 800,
+      "height": 533
+     },
+     "sourceHash": "d55508934af35151",
+     "state": "edited"
+    },
+    "sec:s_how:heading": {
+     "value": "How we work",
+     "sourceHash": "f5828245d62f10c3",
+     "state": "edited"
+    },
+    "sec:s_how:body": {
+     "value": "<p>Our counter team has helped customers choose the right screw size and supplies since 1993. We only recommend what you need.</p><ul><li><strong>By the unit, box or kilo.</strong> Take just what your job needs.</li><li><strong>Same prices in both stores.</strong> Itaipu and Piratininga use one price list.</li><li><strong>Lists via WhatsApp.</strong> Send a photo and we’ll let you know when it’s ready.</li><li><strong>Same-day delivery.</strong> Orders by 3 pm leave the same day for Niterói.</li></ul>",
+     "sourceHash": "91f2755d061d798b",
+     "state": "edited"
+    },
+    "sec:s_brands:heading": {
+     "value": "Our brands",
+     "sourceHash": "7991dacc06a65678",
+     "state": "edited"
+    },
+    "sec:s_stores:heading": {
+     "value": "Our stores in the Região Oceânica",
+     "sourceHash": "9d5fad8e1157d8cc",
+     "state": "edited"
+    },
+    "sec:s_stores:body": {
+     "value": "Two stores ten minutes apart with the same prices. Pick up once we confirm, or get same-day delivery.",
+     "sourceHash": "3abcf20123e21e36",
+     "state": "edited"
+    },
+    "sec:s_stores:primaryCta": {
+     "value": {
+      "label": "See stores on the map",
+      "href": "/lojas"
+     },
+     "sourceHash": "8bc0718211f9991e",
+     "state": "edited"
+    },
+    "sec:s_cta:heading": {
+     "value": "Big project? Request a quote",
+     "sourceHash": "979758e0761e2525",
+     "state": "edited"
+    },
+    "sec:s_cta:text": {
+     "value": "For builders, strata managers and tradespeople, we offer bulk pricing, invoicing and scheduled delivery on your full list.",
+     "sourceHash": "e3db132bed7e9029",
+     "state": "edited"
+    },
+    "sec:s_cta:primary": {
+     "value": {
+      "label": "Request a quote on WhatsApp",
+      "href": "https://wa.me/5521999487351?text=Ol%C3%A1!%20Vim%20do%20site%20e%20quero%20uma%20cota%C3%A7%C3%A3o%20para%20obra.",
+      "newTab": true
+     },
+     "sourceHash": "e27508ffd4f5f246",
+     "state": "edited"
+    },
+    "sec:s_cta:secondary": {
+     "value": {
+      "label": "Contact us",
+      "href": "/contato"
+     },
+     "sourceHash": "4afee06fc7f2a1a8",
+     "state": "edited"
+    },
+    "doc:slug": {
+     "sourceHash": "7e92929d36085710",
+     "value": "about",
+     "state": "edited"
+    },
+    "sec:s_story:facts.f3.value": {
+     "sourceHash": "5e1352851839014c",
+     "value": "3,000+",
+     "state": "edited"
+    },
+    "sec:s_story:facts.f1.value": {
+     "value": "1993",
+     "state": "edited",
+     "sourceHash": "58bd7775d034c386"
+    },
+    "sec:s_story:facts.f2.value": {
+     "value": "2",
+     "state": "edited",
+     "sourceHash": "6878311b751ffeb7"
+    },
+    "sec:s_brands:items.br1.name": {
+     "value": "Ciser",
+     "state": "edited",
+     "sourceHash": "8b70c1cae0508455"
+    },
+    "sec:s_brands:items.br1.link": {
+     "value": {
+      "href": "/loja/busca?q=Ciser",
+      "label": "Ciser"
+     },
+     "state": "edited",
+     "sourceHash": "5d5805c877ad6678"
+    },
+    "sec:s_brands:items.br2.name": {
+     "value": "Belenus",
+     "state": "edited",
+     "sourceHash": "06cc51a5156f93b8"
+    },
+    "sec:s_brands:items.br2.link": {
+     "value": {
+      "href": "/loja/busca?q=Belenus",
+      "label": "Belenus"
+     },
+     "state": "edited",
+     "sourceHash": "3ab9b95936225bdd"
+    },
+    "sec:s_brands:items.br3.name": {
+     "value": "Fischer",
+     "state": "edited",
+     "sourceHash": "0539274c2974da8f"
+    },
+    "sec:s_brands:items.br3.link": {
+     "value": {
+      "href": "/loja/busca?q=Fischer",
+      "label": "Fischer"
+     },
+     "state": "edited",
+     "sourceHash": "13c2a30ac6ead285"
+    },
+    "sec:s_brands:items.br4.name": {
+     "value": "Bosch",
+     "state": "edited",
+     "sourceHash": "ad955622819c59b1"
+    },
+    "sec:s_brands:items.br4.link": {
+     "value": {
+      "href": "/loja/busca?q=Bosch",
+      "label": "Bosch"
+     },
+     "state": "edited",
+     "sourceHash": "6ae77ad1bbcbdbc9"
+    },
+    "sec:s_brands:items.br5.name": {
+     "value": "Vonder",
+     "state": "edited",
+     "sourceHash": "c83f391c58b6d78f"
+    },
+    "sec:s_brands:items.br5.link": {
+     "value": {
+      "href": "/loja/busca?q=Vonder",
+      "label": "Vonder"
+     },
+     "state": "edited",
+     "sourceHash": "f3344c445536ac4d"
+    },
+    "sec:s_brands:items.br6.name": {
+     "value": "Tramontina",
+     "state": "edited",
+     "sourceHash": "18b8115ec32b777d"
+    },
+    "sec:s_brands:items.br6.link": {
+     "value": {
+      "href": "/loja/busca?q=Tramontina",
+      "label": "Tramontina"
+     },
+     "state": "edited",
+     "sourceHash": "78880d7f2849fe7c"
+    },
+    "sec:s_brands:items.br7.name": {
+     "value": "Placo",
+     "state": "edited",
+     "sourceHash": "29bf894a6468662d"
+    },
+    "sec:s_brands:items.br7.link": {
+     "value": {
+      "href": "/loja/busca?q=Placo",
+      "label": "Placo"
+     },
+     "state": "edited",
+     "sourceHash": "da91849d211fb5db"
+    },
+    "sec:s_brands:items.br8.name": {
+     "value": "Pial Legrand",
+     "state": "edited",
+     "sourceHash": "d8ebdc05f8660f8b"
+    },
+    "sec:s_brands:items.br8.link": {
+     "value": {
+      "href": "/loja/busca?q=Pial%20Legrand",
+      "label": "Pial Legrand"
+     },
+     "state": "edited",
+     "sourceHash": "5feb47417c8c0aad"
+    },
+    "sec:s_brands:items.br9.name": {
+     "value": "3M",
+     "state": "edited",
+     "sourceHash": "5ab9cbdc15b52653"
+    },
+    "sec:s_brands:items.br9.link": {
+     "value": {
+      "href": "/loja/busca?q=3M",
+      "label": "3M"
+     },
+     "state": "edited",
+     "sourceHash": "662ba6f0f229855c"
+    },
+    "sec:s_brands:items.br10.name": {
+     "value": "Tigre",
+     "state": "edited",
+     "sourceHash": "bf52e525fb75bd2e"
+    },
+    "sec:s_brands:items.br10.link": {
+     "value": {
+      "href": "/loja/busca?q=Tigre",
+      "label": "Tigre"
+     },
+     "state": "edited",
+     "sourceHash": "5a9cbc2e652b52cc"
+    },
+    "sec:s_stores:items.itaipu.question": {
+     "value": "Itaipu",
+     "state": "edited",
+     "sourceHash": "4244f61051406ddb"
+    },
+    "sec:s_stores:items.itaipu.answer": {
+     "value": "<p>Av. Central Ewerton Xavier, 2423 · (21) 2709-6797</p>",
+     "state": "edited",
+     "sourceHash": "c11f097a8a22eacb"
+    },
+    "sec:s_stores:items.piratininga.question": {
+     "value": "Piratininga",
+     "state": "edited",
+     "sourceHash": "b33fe8f1a5d7aeda"
+    },
+    "sec:s_stores:items.piratininga.answer": {
+     "value": "<p>Estrada Francisco da Cruz Nunes, 96 · (21) 2608-6662</p>",
+     "state": "edited",
+     "sourceHash": "deebce770e009a8e"
+    }
+   }
+  }
+ }
+}

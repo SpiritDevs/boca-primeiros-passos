@@ -1,0 +1,22 @@
+{
+  "resumo": "Como mudar um texto do site direto na página, destacar uma palavra com a barra de formatação e voltar atrás com \"Desfazer\". O exemplo é a página \"Sobre nós\".",
+  "passos": [
+    "No editor, abra a página na aba \"Páginas\" (no exemplo, \"Sobre nós\").",
+    "Clique no texto que você quer mudar. Ele ganha uma moldura e a barra de formatação aparece logo acima.",
+    "Digite o texto novo. No celular, toque uma vez para escolher a seção e toque de novo no texto.",
+    "Para destacar um trecho, selecione as palavras e clique em \"Negrito\". A barra também tem \"Itálico\", listas e \"Link\".",
+    "Não existe botão de salvar: o editor guarda cada mudança sozinho e mostra \"Salvo\" no alto.",
+    "Se errar, clique em \"Desfazer\" (a seta para trás, no alto, à esquerda). \"Refazer\" fica ao lado.",
+    "Aperte Esc ou clique fora do texto quando terminar. A mudança fica no rascunho até você publicar."
+  ],
+  "dicas": [
+    "Escreva como o cliente fala no balcão: \"parafuso sextavado\", \"bucha 8\". São essas as palavras que ele digita no Google.",
+    "Use o negrito com moderação, só no que o cliente não pode perder, como horários ou um aviso de feriado.",
+    "Frases curtas leem melhor no celular. Se o parágrafo ficou com mais de quatro linhas na tela do telefone, divida."
+  ],
+  "perguntas": [
+    { "p": "Mudei o texto e o site não mudou. Por quê?", "r": "Porque a mudança fica no rascunho. Ela só aparece para os clientes depois que você clica em \"Publicar\"." },
+    { "p": "Apaguei um texto sem querer. Dá para recuperar?", "r": "Dá. Clique em \"Desfazer\" no alto do editor (ou aperte ⌘Z no Mac, Ctrl+Z no Windows) até o texto voltar. Se já fechou o editor, use o \"Histórico de versões\"." },
+    { "p": "Posso colar um texto que escrevi no WhatsApp ou no Word?", "r": "Pode. Cole normalmente e confira a formatação depois. Se vier com tamanho ou cor estranhos, selecione e ajuste pela barra de formatação." }
+  ]
+}

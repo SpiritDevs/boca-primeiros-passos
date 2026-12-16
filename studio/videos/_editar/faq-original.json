@@ -1,0 +1,341 @@
+{
+ "id": "p_faq",
+ "kind": "page",
+ "title": "Perguntas frequentes",
+ "slug": "faq",
+ "template": "boca-dos-parafusos:faq",
+ "nav": "unlinked",
+ "order": 24,
+ "parentId": null,
+ "sections": [
+  {
+   "id": "s_trust",
+   "type": "boca-dos-parafusos:trust-strip",
+   "preset": "strip",
+   "data": {
+    "layout": "strip",
+    "items": [
+     {
+      "_id": "tr1",
+      "icon": "bolt",
+      "title": "Retirada após confirmação",
+      "sub": "nas duas lojas"
+     },
+     {
+      "_id": "tr2",
+      "icon": "truck",
+      "title": "Entrega no mesmo dia",
+      "sub": "em toda Niterói"
+     },
+     {
+      "_id": "tr3",
+      "icon": "wa",
+      "title": "Atendimento no WhatsApp",
+      "sub": "resposta rápida"
+     },
+     {
+      "_id": "tr4",
+      "icon": "return",
+      "title": "Troca fácil",
+      "sub": "em até 7 dias"
+     }
+    ]
+   }
+  },
+  {
+   "id": "s_hero",
+   "type": "boca-oficina:page",
+   "preset": "default",
+   "data": {
+    "heading": "Perguntas frequentes",
+    "body": "Retirada, entrega, trocas e pagamento. Não achou a resposta? Pergunte no WhatsApp."
+   }
+  },
+  {
+   "id": "s_faq",
+   "type": "boca-dos-parafusos:faq",
+   "preset": "default",
+   "data": {
+    "_anchor": "perguntas",
+    "heading": "Dúvidas mais comuns",
+    "text": "Não achou o que procurava? A equipe do balcão responde no WhatsApp em poucos minutos no horário de funcionamento.",
+    "link": {
+     "label": "Perguntar no WhatsApp",
+     "href": "https://wa.me/5521999487351?text=Ol%C3%A1!%20Vim%20do%20site%20e%20gostaria%20de%20atendimento.",
+     "newTab": true
+    },
+    "items": [
+     {
+      "_id": "q1",
+      "question": "Como funciona a retirada na loja?",
+      "answer": "<p>Monte o carrinho, escolha “Retirar na loja” e envie pelo WhatsApp. A equipe separa os itens e avisa quando estiver pronto. Aguarde essa confirmação antes de ir à loja. Depois, é só passar no balcão e pagar.</p>"
+     },
+     {
+      "_id": "q2",
+      "question": "Vocês entregam no mesmo dia?",
+      "answer": "<p>Sim, em toda a região de Niterói. Pedidos confirmados até as 15h saem no mesmo dia; depois disso, no dia útil seguinte. O frete é combinado no orçamento, conforme o bairro e o volume.</p>"
+     },
+     {
+      "_id": "q3",
+      "question": "O estoque do site é o da loja?",
+      "answer": "<p>É a quantidade na loja escolhida em “Sua loja”. Ela é atualizada ao longo do dia; para quantidades grandes, a equipe confirma no WhatsApp antes de separar.</p>"
+     },
+     {
+      "_id": "q4",
+      "question": "Dá para comprar parafuso por unidade?",
+      "answer": "<p>Dá. A maioria dos parafusos, porcas e arruelas é vendida por unidade, por caixa com 100 ou por quilo — leve só o que a obra precisa.</p>"
+     },
+     {
+      "_id": "q5",
+      "question": "Quais são as formas de pagamento?",
+      "answer": "<p>Pix, dinheiro e cartões de débito e crédito nas lojas. Na entrega, Pix ou cartão na maquininha. Para obras e empresas, fale com a gente sobre faturamento.</p>"
+     },
+     {
+      "_id": "q6",
+      "question": "Posso trocar se sobrar ou não servir?",
+      "answer": "<p>Pode. Itens sem uso e na embalagem original podem ser trocados em até 7 dias em qualquer uma das duas lojas, com o cupom da compra.</p>"
+     }
+    ]
+   }
+  },
+  {
+   "id": "s_cta",
+   "type": "boca-dos-parafusos:cta-band",
+   "preset": "whatsapp",
+   "data": {
+    "tone": "soft",
+    "heading": "Mande a lista da obra no WhatsApp",
+    "text": "Foto da lista, áudio ou planilha: o balcão separa, passa o orçamento e avisa quando estiver pronto para retirar ou sair para entrega.",
+    "points": [
+     {
+      "_id": "pt1",
+      "text": "Orçamento em minutos"
+     },
+     {
+      "_id": "pt2",
+      "text": "Retirada após confirmação"
+     },
+     {
+      "_id": "pt3",
+      "text": "Entrega no mesmo dia"
+     }
+    ],
+    "primary": {
+     "label": "Chamar no WhatsApp",
+     "href": "https://wa.me/5521999487351?text=Ol%C3%A1!%20Vim%20do%20site%20e%20quero%20mandar%20a%20lista%20da%20obra.",
+     "newTab": true
+    },
+    "secondary": {
+     "label": "Ver as lojas",
+     "href": "/lojas"
+    }
+   }
+  }
+ ],
+ "seo": {
+  "title": "Perguntas frequentes | Boca dos Parafusos",
+  "description": "Retirada na loja, entrega no mesmo dia, venda por unidade ou quilo, trocas e pagamento: as respostas do balcão da Boca dos Parafusos."
+ },
+ "rev": 48,
+ "publishedRev": 48,
+ "createdAt": "2026-11-12T22:55:59.911Z",
+ "updatedAt": "2026-12-16T06:53:27.778Z",
+ "updatedBy": "corey",
+ "translations": {
+  "en-AU": {
+   "fields": {
+    "doc:title": {
+     "value": "FAQ",
+     "sourceHash": "f624ee5775746c3a",
+     "state": "edited"
+    },
+    "doc:seo.title": {
+     "value": "FAQs | Boca dos Parafusos",
+     "sourceHash": "eeba8b69e216f93e",
+     "state": "edited"
+    },
+    "doc:seo.description": {
+     "value": "Answers about store pickup, same-day delivery, buying by the unit or kilo, exchanges and payments.",
+     "sourceHash": "280629a9cf3dfcd4",
+     "state": "edited"
+    },
+    "sec:s_trust:items.tr1.title": {
+     "value": "Pickup once we confirm",
+     "sourceHash": "e110b1e704dff2c4",
+     "state": "edited"
+    },
+    "sec:s_trust:items.tr1.sub": {
+     "value": "at either store",
+     "sourceHash": "e2e300dba8927bc1",
+     "state": "edited"
+    },
+    "sec:s_trust:items.tr2.title": {
+     "value": "Same-day delivery",
+     "sourceHash": "07d89cf7f8d4117e",
+     "state": "edited"
+    },
+    "sec:s_trust:items.tr2.sub": {
+     "value": "across Niterói",
+     "sourceHash": "7f96b88bf4ec6606",
+     "state": "edited"
+    },
+    "sec:s_trust:items.tr3.title": {
+     "value": "WhatsApp support",
+     "sourceHash": "a1465b387f2bfa9f",
+     "state": "edited"
+    },
+    "sec:s_trust:items.tr3.sub": {
+     "value": "quick replies",
+     "sourceHash": "be2f325ba63c4f0f",
+     "state": "edited"
+    },
+    "sec:s_trust:items.tr4.title": {
+     "value": "Easy exchanges",
+     "sourceHash": "fc6306ec8331b6a2",
+     "state": "edited"
+    },
+    "sec:s_trust:items.tr4.sub": {
+     "value": "within 7 days",
+     "sourceHash": "98d4498fe2bc91e1",
+     "state": "edited"
+    },
+    "sec:s_hero:heading": {
+     "value": "FAQ",
+     "sourceHash": "f624ee5775746c3a",
+     "state": "edited"
+    },
+    "sec:s_hero:body": {
+     "value": "Pickup, delivery, exchanges and payment. Still have questions? Ask us on WhatsApp.",
+     "sourceHash": "9d0233f17fb0a49e",
+     "state": "edited"
+    },
+    "sec:s_faq:heading": {
+     "value": "Common questions",
+     "sourceHash": "82c1937694bd3bc3",
+     "state": "edited"
+    },
+    "sec:s_faq:text": {
+     "value": "Can’t find what you need? Our team replies within minutes on WhatsApp during opening hours.",
+     "sourceHash": "07907bf193935b41",
+     "state": "edited"
+    },
+    "sec:s_faq:link": {
+     "value": {
+      "label": "Ask us on WhatsApp",
+      "href": "https://wa.me/5521999487351?text=Ol%C3%A1!%20Vim%20do%20site%20e%20gostaria%20de%20atendimento.",
+      "newTab": true
+     },
+     "sourceHash": "524b88656c4a6d3a",
+     "state": "edited"
+    },
+    "sec:s_faq:items.q1.question": {
+     "value": "How does store pickup work?",
+     "sourceHash": "6f30edb2617d9bdd",
+     "state": "edited"
+    },
+    "sec:s_faq:items.q1.answer": {
+     "value": "<p>Fill your cart, choose store pickup and send it via WhatsApp. Our team will let you know when it’s ready. Wait for that message before you come in, then pay at the counter.</p>",
+     "sourceHash": "4af75e5ab7f16e55",
+     "state": "edited"
+    },
+    "sec:s_faq:items.q2.question": {
+     "value": "Do you deliver on the same day?",
+     "sourceHash": "446a99a88b550053",
+     "state": "edited"
+    },
+    "sec:s_faq:items.q2.answer": {
+     "value": "<p>Yes, throughout Niterói. Orders confirmed by 3 pm leave the same day, otherwise the next working day. Delivery charges depend on the suburb and order size and are agreed when we quote.</p>",
+     "sourceHash": "923d23f30ed3b321",
+     "state": "edited"
+    },
+    "sec:s_faq:items.q3.question": {
+     "value": "Does the website show store stock?",
+     "sourceHash": "141f21c0ef47bae7",
+     "state": "edited"
+    },
+    "sec:s_faq:items.q3.answer": {
+     "value": "<p>It shows stock at your selected store, updated throughout the day. We confirm large quantities via WhatsApp before packing.</p>",
+     "sourceHash": "7589cae08418a243",
+     "state": "edited"
+    },
+    "sec:s_faq:items.q4.question": {
+     "value": "Can I buy individual screws?",
+     "sourceHash": "0063bc765f74cf17",
+     "state": "edited"
+    },
+    "sec:s_faq:items.q4.answer": {
+     "value": "<p>Yes. Most screws, nuts and washers are sold individually, in boxes of 100 or by the kilo. Buy just what you need.</p>",
+     "sourceHash": "97745c344cc4eff0",
+     "state": "edited"
+    },
+    "sec:s_faq:items.q5.question": {
+     "value": "How can I pay?",
+     "sourceHash": "5799563ea8fafe74",
+     "state": "edited"
+    },
+    "sec:s_faq:items.q5.answer": {
+     "value": "<p>Pay in store with Pix, cash, debit or credit. Pay on delivery with Pix or card. Ask about invoicing for projects and businesses.</p>",
+     "sourceHash": "33d72ceb59001598",
+     "state": "edited"
+    },
+    "sec:s_faq:items.q6.question": {
+     "value": "Can I exchange leftovers or items that don’t fit?",
+     "sourceHash": "b4bda273588e36b7",
+     "state": "edited"
+    },
+    "sec:s_faq:items.q6.answer": {
+     "value": "<p>Yes. Bring unused items in their original packaging and your receipt to either store within 7 days.</p>",
+     "sourceHash": "5e88b642eae0cde0",
+     "state": "edited"
+    },
+    "sec:s_cta:heading": {
+     "value": "Send your materials list on WhatsApp",
+     "sourceHash": "66ce1e727230e227",
+     "state": "edited"
+    },
+    "sec:s_cta:text": {
+     "value": "Send a photo, voice note or spreadsheet. We’ll quote, pack your items and let you know when they’re ready for pickup or delivery.",
+     "sourceHash": "ec7604fc27755ea7",
+     "state": "edited"
+    },
+    "sec:s_cta:points.pt1.text": {
+     "value": "Get a quote in minutes",
+     "sourceHash": "28968d87aef9ba4c",
+     "state": "edited"
+    },
+    "sec:s_cta:points.pt2.text": {
+     "value": "Pickup once we confirm",
+     "sourceHash": "e110b1e704dff2c4",
+     "state": "edited"
+    },
+    "sec:s_cta:points.pt3.text": {
+     "value": "Same-day delivery",
+     "sourceHash": "07d89cf7f8d4117e",
+     "state": "edited"
+    },
+    "sec:s_cta:primary": {
+     "value": {
+      "label": "Chat on WhatsApp",
+      "href": "https://wa.me/5521999487351?text=Ol%C3%A1!%20Vim%20do%20site%20e%20quero%20mandar%20a%20lista%20da%20obra.",
+      "newTab": true
+     },
+     "sourceHash": "e9957412a54ef822",
+     "state": "edited"
+    },
+    "sec:s_cta:secondary": {
+     "value": {
+      "label": "Find a store",
+      "href": "/lojas"
+     },
+     "sourceHash": "286a7eb2a27b9b19",
+     "state": "edited"
+    },
+    "doc:slug": {
+     "value": "faq",
+     "state": "edited",
+     "sourceHash": "165cd2750d42a833"
+    }
+   }
+  }
+ }
+}

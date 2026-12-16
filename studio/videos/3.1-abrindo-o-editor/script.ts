@@ -1,42 +1,6 @@
 // 3.1 Abrindo o editor e se orientando. Home page only, no edits.
-import type { Locator, Page } from 'playwright';
-import { defineVideo, type Rec } from '../../lib/rec';
-
-/** Close onboarding tours and one-time tips ("Agora não", "Entendi") so they don't cover the screen. */
-async function clean(p: Page) {
-  for (let i = 0; i < 3; i++) {
-    let hit = false;
-    for (const name of ['Agora não', 'Entendi']) {
-      const b = p.getByRole('button', { name, exact: true }).first();
-      if (await b.isVisible().catch(() => false)) {
-        await b.click().catch(() => {});
-        hit = true;
-        await p.waitForTimeout(400);
-      }
-    }
-    if (!hit) break;
-  }
-}
-
-/** Park the real mouse on an empty part of the top bar so no hover tooltip or outline shows. */
-async function rest(p: Page) {
-  await p.mouse.move(560, 28);
-  await p.waitForTimeout(300);
-}
-
-/** Click with the cursor on the target, then close any tip it opened, before the after-shot. */
-async function press(r: Rec, target: Locator, text: string, opts: Parameters<Rec['act']>[2] = {}) {
-  return r.act(
-    async () => {
-      await target.click();
-      await r.page.waitForTimeout(900);
-      await clean(r.page);
-      await rest(r.page);
-    },
-    text,
-    { target, ...opts },
-  );
-}
+import { defineVideo } from '../../lib/rec';
+import { clean, press, rest } from '../_editar/lib';
 
 export default defineVideo({
   id: '3.1',
@@ -49,80 +13,141 @@ export default defineVideo({
     const p = r.page;
     await r.open('/store');
     await clean(p);
-    const side = p.getByRole('complementary').first();
+    await rest(p, 700, 400);
     const editar = p.getByRole('link', { name: /Editar site/ }).first();
-    await r.say('Marcelo, Roberta: este é o Painel do site. Para mudar textos, fotos e páginas, vocês usam o editor.', { highlight: editar });
+    await r.say('Marcelo, Roberta: este é o Painel do site. Para mudar textos, fotos e páginas, vocês usam o editor.', {
+      point: [
+        [p.getByRole('link', { name: 'Painel', exact: true }).first(), 'Painel do site'],
+        [editar, 'o editor'],
+      ],
+    });
     await press(r, editar, 'Clique em Editar site, aqui no alto da barra lateral.');
     await p.getByRole('tab', { name: 'Páginas' }).waitFor();
     await clean(p);
+    await rest(p);
+    const side = p.getByRole('complementary').first();
     const frame = p.frameLocator('main iframe');
-    await frame.locator('header, section').first().waitFor();
+    await frame.locator('section').first().waitFor();
     await r.say('Este é o editor. No meio está o site, do jeito que o cliente vê. Ele abre na página inicial.', {
-      highlight: p.locator('main').first(),
+      point: [
+        [frame.locator('section').first(), 'No meio está o site'],
+        [side.getByRole('button', { name: 'Início', exact: true }), 'página inicial'],
+      ],
     });
-
-    const nav = p.getByRole('complementary').first();
-    await r.say('À esquerda fica a barra lateral. Na aba Páginas estão todas as páginas do site: as da navegação principal, que aparecem no menu, e as sem link.', {
-      highlight: nav,
+    await r.say('À esquerda, na aba Páginas, ficam todas as páginas do site. Primeiro as da navegação principal, que aparecem no menu. Depois, as sem link.', {
+      point: [
+        [p.getByRole('tab', { name: 'Páginas' }), 'aba Páginas'],
+        [side.getByText('Navegação principal', { exact: true }), 'navegação principal'],
+        [frame.getByRole('link', { name: 'Parafusos', exact: true }).first(), 'aparecem no menu'],
+        [side.getByText('Sem link', { exact: true }), 'as sem link'],
+      ],
     });
-    const itaipu = nav.getByRole('button', { name: 'Loja Itaipu', exact: true });
-    await press(r, itaipu, 'Para abrir uma página, é só clicar nela. Esta é a página da Loja Itaipu.');
-    await press(r, nav.getByRole('button', { name: 'Início', exact: true }), 'Para voltar, clique em Início.');
+    await press(r, side.getByRole('button', { name: 'Loja Itaipu', exact: true }), 'Para abrir uma página, é só clicar nela. Esta é a página da Loja Itaipu.');
+    await press(r, side.getByRole('button', { name: 'Início', exact: true }), 'Para voltar, clique em Início.');
 
-    await press(r, p.getByRole('tab', { name: 'Coleções' }), 'A aba Coleções guarda listas que se repetem no site. A Boca ainda não usa: os produtos ficam na loja, no Comércio.');
+    // The other tabs
+    await r.say('Do lado de Páginas ficam outras três abas: Coleções, Estilos e Arquivos.', {
+      point: [
+        [p.getByRole('tab', { name: 'Coleções' }), 'Coleções'],
+        [p.getByRole('tab', { name: 'Estilos' }), 'Estilos'],
+        [p.getByRole('tab', { name: 'Arquivos' }), 'Arquivos'],
+      ],
+    });
+    await press(r, p.getByRole('tab', { name: 'Coleções' }), 'Clique em Coleções.');
+    await r.say('Coleções guarda listas que se repetem no site, como lugares, ofertas ou pessoas. A Boca ainda não usa: os produtos ficam na loja.', {
+      point: [[side.getByRole('button', { name: /^Nova coleção/ }).last(), 'listas que se repetem']],
+    });
     await r.say('Estilos tem as cores e as letras do site. Uma mudança ali vale para todas as páginas, então o melhor é deixar como está.', {
       highlight: p.getByRole('tab', { name: 'Estilos' }),
-      zoom: side,
     });
-    await press(r, p.getByRole('tab', { name: 'Arquivos' }), 'Em Arquivos ficam as fotos e os documentos do site. Dá para arrastar uma foto direto para a página.');
-    await press(r, p.getByRole('tab', { name: 'Páginas' }), 'Agora, de volta às Páginas.');
+    await press(r, p.getByRole('tab', { name: 'Arquivos' }), 'Agora, Arquivos.');
+    await r.say('Aqui ficam as fotos e os documentos do site. Dá para arrastar uma foto daqui direto para a página.', {
+      point: [
+        [side.getByRole('button', { name: /\.(webp|png|jpe?g)$/ }).first(), 'as fotos'],
+        [frame.locator('section').nth(1), 'direto para a página'],
+      ],
+    });
+    await press(r, p.getByRole('tab', { name: 'Páginas' }), 'E de volta às Páginas.');
 
-    // The inspector: select a section, open its settings.
-    const shortcuts = frame.locator('[data-ve-section="s_aisles"] .bo-title');
-    await press(r, shortcuts, 'Clique numa parte da página para selecioná-la. Aparece uma moldura azul e, no canto, as ferramentas daquela seção.', {
-      at: 0.4,
+    // Selecting a section and its settings
+    const title = frame.locator('[data-ve-section="s_aisles"] .bo-title');
+    await press(r, title, 'Clique numa parte da página para selecioná-la.', { at: 0.5 });
+    const section = frame.locator('[data-ve-section="s_aisles"]');
+    await r.say('Aparece uma moldura azul em volta da seção e, no canto, as ferramentas dela: mover, duplicar, ocultar e excluir.', {
+      point: [
+        [section, 'moldura azul'],
+        [p.getByRole('button', { name: 'Arraste para mover' }), 'mover'],
+        [p.getByRole('button', { name: 'Duplicar' }), 'duplicar'],
+        [p.getByRole('button', { name: 'Ocultar do site' }), 'ocultar'],
+        [p.getByRole('button', { name: 'Excluir' }), 'excluir'],
+      ],
     });
-    await press(r, p.getByRole('button', { name: 'Configurações da seção' }), 'O último botão abre as configurações da seção.');
+    await press(r, p.getByRole('button', { name: 'Configurações da seção' }), 'O último botão, Configurações da seção, abre um painel à direita.');
     const insp = p.getByRole('complementary', { name: 'Inspetor' });
-    await r.say('Este painel à direita mostra as configurações da seção. Na aba Conteúdo ficam os textos e os links. Na aba Design, as cores e o espaçamento.', {
-      highlight: insp,
+    await r.say('Na aba Conteúdo ficam os textos e os links da seção. Na aba Design, as cores e o espaçamento.', {
+      point: [
+        [insp.getByRole('tab', { name: 'Conteúdo' }), 'aba Conteúdo'],
+        [insp.getByRole('textbox').first(), 'os textos'],
+        [insp.getByRole('tab', { name: 'Design' }), 'aba Design'],
+      ],
     });
-    await r.act(async () => {
-      await p.keyboard.press('Escape');
-      await p.waitForTimeout(500);
-      await p.keyboard.press('Escape');
-      await clean(p);
-      await rest(p);
-    }, 'Para fechar, aperte Esc ou clique no X.');
+    await r.act(
+      async () => {
+        await p.keyboard.press('Escape');
+        await p.waitForTimeout(500);
+        await p.keyboard.press('Escape');
+        await clean(p);
+        await rest(p);
+      },
+      'Para fechar, aperte Esc ou clique no X.',
+      { target: insp.getByRole('button', { name: /^Fechar/ }), press: false },
+    );
 
     // Devices
-    const devices = p.getByRole('radiogroup', { name: 'Dispositivo' });
-    await r.say('No alto ficam três botões: Computador, Tablet e Celular. Eles mostram a página em cada tamanho de tela.', { highlight: devices, zoom: true });
+    await r.say('No alto ficam três botões: Computador, Tablet e Celular. Eles mostram a página em cada tamanho de tela.', {
+      point: [
+        [p.getByRole('radio', { name: 'Computador' }), 'Computador'],
+        [p.getByRole('radio', { name: 'Tablet' }), 'Tablet'],
+        [p.getByRole('radio', { name: 'Celular' }), 'Celular'],
+      ],
+    });
     await press(r, p.getByRole('radio', { name: 'Celular' }), 'Clique em Celular para ver o site como no telefone do cliente.');
-    await r.say('A página se ajusta sozinha à tela menor. O menu vira esta barra embaixo.', { hold: 0.5 });
+    await r.say('A página se ajusta sozinha à tela menor: as fotos e os textos se reorganizam.', {
+      point: [[frame.locator('section').first(), 'as fotos e os textos']],
+    });
     await press(r, p.getByRole('radio', { name: 'Tablet' }), 'Este é o Tablet.');
     await press(r, p.getByRole('radio', { name: 'Computador' }), 'E Computador volta ao tamanho normal.');
 
     // Prévia
-    await press(r, p.getByRole('button', { name: /Prévia/ }), 'O botão Prévia esconde as ferramentas do editor. Assim você navega pelo site como um visitante, clicando nos links.');
-    await r.act(async () => {
-      await p.keyboard.press('Escape');
-      await p.waitForTimeout(800);
-      await clean(p);
-      await rest(p);
-    }, 'Para sair da prévia, aperte Esc.');
+    await press(r, p.getByRole('button', { name: /^Prévia/ }), 'O botão Prévia esconde as ferramentas do editor.');
+    const exit = p.getByRole('button', { name: /Sair da prévia/ });
+    await r.say('Assim você navega pelo site como um visitante, e pode clicar nos links à vontade.', {
+      point: [[p.frameLocator('iframe[title="Draft preview"]').getByRole('link', { name: 'Parafusos', exact: true }).first(), 'clicar nos links']],
+    });
+    await r.act(
+      async () => {
+        await p.keyboard.press('Escape');
+        await p.waitForTimeout(800);
+        await clean(p);
+        await rest(p);
+      },
+      'Para sair, aperte Esc ou clique em Sair da prévia.',
+      { target: exit, press: false },
+    );
 
     const banner = p.getByRole('banner').first();
-    await r.say('No meio da barra de cima aparece o estado da página. Não existe botão de salvar: o editor guarda tudo sozinho, enquanto você trabalha.', {
-      highlight: banner.getByRole('img', { name: 'Salvo' }).locator('..'),
-      zoom: true,
+    await r.say('No meio da barra de cima aparece o estado da página. E não existe botão de salvar: o editor guarda tudo sozinho, enquanto você trabalha.', {
+      point: [
+        [banner.getByRole('button', { name: /Publicado|alteraç/ }).first(), 'estado da página'],
+        [banner.getByRole('img', { name: 'Salvo' }), 'guarda tudo sozinho'],
+      ],
     });
     await r.act(
       async () => {
         await p.getByRole('button', { name: 'Voltar ao painel' }).click();
         await p.getByRole('link', { name: /Editar site/ }).first().waitFor();
         await clean(p);
-        await rest(p);
+        await rest(p, 700, 400);
       },
       'Para sair do editor, clique na seta Voltar ao painel. No próximo vídeo, a gente muda um texto de verdade.',
       { target: p.getByRole('button', { name: 'Voltar ao painel' }) },

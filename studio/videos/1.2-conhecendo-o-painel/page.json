@@ -1,0 +1,32 @@
+{
+  "resumo": "Um passeio pelo painel: a Visão geral da organização, o tour de boas-vindas e as partes do Painel do site que vocês vão usar todo dia.",
+  "passos": [
+    "Entre no painel. A primeira tela é a Visão geral, com os sites da Boca e os números de todos eles.",
+    "Na primeira vez, clique em Faça um tour comigo e siga com Próximo. O tour aponta cada parte da tela.",
+    "Clique no cartão Boca dos Parafusos para abrir o Painel do site. O tour continua ali.",
+    "Para parar o tour, clique em Pular tour e confirme. Ele fica guardado na Ajuda, no menu da sua conta.",
+    "No Painel, use Primeiros passos para aprender as primeiras tarefas com o botão Mostrar.",
+    "Aguardando publicação mostra o que foi mudado no editor e ainda não está no site.",
+    "Ações rápidas tem os atalhos: Editar site, Enviar fotos, Convidar um usuário e Ver site no ar.",
+    "Complementos, na lateral, leva à loja, aos formulários e ao horário de funcionamento. O sininho abre a Caixa de entrada."
+  ],
+  "dicas": [
+    "Perdeu-se? Clique no nome do site, no alto à esquerda, e volte para o Painel.",
+    "O número no sininho mostra quantos avisos você ainda não leu, como pedidos de orçamento novos.",
+    "Dá para refazer o tour quando quiser: menu da sua conta › Ajuda."
+  ],
+  "perguntas": [
+    {
+      "p": "Qual a diferença entre Visão geral e Painel?",
+      "r": "A Visão geral é da organização Boca: sites, pessoas, domínios e faturamento. O Painel é do site Boca dos Parafusos: o que mudou, as visitas e os complementos."
+    },
+    {
+      "p": "Fechei o tour sem querer. Como vejo de novo?",
+      "r": "Clique no seu nome, embaixo à esquerda, e abra Ajuda. O tour está lá."
+    },
+    {
+      "p": "Onde vejo os pedidos de orçamento que chegaram?",
+      "r": "O sininho avisa quando chega um. Para ver e responder, abra Complementos › Comércio › Orçamentos."
+    }
+  ]
+}

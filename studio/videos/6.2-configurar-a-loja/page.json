@@ -1,0 +1,31 @@
+{
+  "resumo": "As regras da loja ficam em Comércio › Configurações. Aqui você vê por que o site mostra Consultar preço, o modo de venda Orçamento, quanto tempo um orçamento vale, para qual WhatsApp o cliente é mandado, quem recebe o aviso de cada pedido e o nome que aparece nos e-mails da loja.",
+  "passos": [
+    "No painel, abra Complementos › Comércio › Configurações. A aba Geral mostra nome, contato, endereço, moeda e país (para mudar, use Configurações › Dados da empresa).",
+    "Confira Ocultar preços dos clientes: ligado, o site mostra Consultar preço em todos os produtos.",
+    "Em Modo de venda, a Boca usa Orçamento. Comprar vende direto com pagamento no site; Ambos deixa o cliente escolher.",
+    "Abra a aba Pagamentos e vá ao quadro Modo de venda: Os orçamentos valem por (dias), Número de WhatsApp para orçamentos (com 55 e DDD, sem espaços) e Avisar estas pessoas sobre novos orçamentos (e-mails separados por vírgula).",
+    "Em Pedir CPF ou CNPJ, escolha Não pedir, Opcional ou Obrigatório.",
+    "Depois de mudar algo, clique em Salvar alterações. Para desistir, clique em Descartar. Vale na hora, sem publicar o site.",
+    "Na aba E-mails, confira Nome do remetente (em branco, usa Boca dos Parafusos) e Respostas vão para."
+  ],
+  "dicas": [
+    "Ponha nos avisos o e-mail que alguém abre todo dia, no celular. Orçamento respondido na mesma manhã costuma virar venda.",
+    "O número de WhatsApp vai só com números: 55, o DDD e o celular, por exemplo 5521999990000.",
+    "Configuração da loja não precisa de Publicar: vale assim que você clica em Salvar alterações."
+  ],
+  "perguntas": [
+    {
+      "p": "Se eu desligar Ocultar preços dos clientes, o site passa a vender?",
+      "r": "Os preços passam a aparecer, e o modo de venda e as opções de cada produto voltam a valer. Antes disso, confira se todos os produtos têm preço. Enquanto a Boca trabalha com orçamento, deixe ligado."
+    },
+    {
+      "p": "Quem recebe o aviso quando chega um pedido de orçamento?",
+      "r": "Os e-mails escritos em Avisar estas pessoas sobre novos orçamentos. Quem cuida de pedidos no painel também vê o aviso na caixa de entrada, no sininho."
+    },
+    {
+      "p": "O que acontece quando o orçamento vence?",
+      "r": "O preço fica congelado só até a data de validade. Três dias antes, o cliente recebe o e-mail Orçamento vencendo. Depois disso, ele pode pedir para renovar."
+    }
+  ]
+}

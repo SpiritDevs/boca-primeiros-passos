@@ -1,0 +1,31 @@
+{
+  "resumo": "As duas lojas, Itaipu e Piratininga, ficam em Comércio › Configurações › Locais. Cada uma tem endereço, telefone, horário e as regras de retirada: se o cliente pode buscar ali, em quanto tempo o pedido fica pronto e o recado que ele recebe.",
+  "passos": [
+    "No painel, abra Comércio › Configurações e clique na aba Locais.",
+    "Confira a lista: Loja Itaipu e Loja Piratininga, com as etiquetas Envia pedidos online e Retirada · pronto em 1 h. As setas mudam a ordem; os pedidos do site tentam primeiro a loja de cima.",
+    "Clique numa loja para abrir os detalhes: nome, rua, CEP e telefone.",
+    "Em Horário de funcionamento, ligue ou desligue cada dia e acerte a abertura e o fechamento.",
+    "Em Retirada na loja, deixe Os clientes podem retirar aqui ligado para a loja aparecer no carrinho.",
+    "Ajuste Pronto em (o prazo para separar o pedido) e escreva as Instruções para quem vai buscar.",
+    "Clique em Salvar local. Para desistir, feche o painel sem salvar."
+  ],
+  "dicas": [
+    "Escreva nas Instruções onde fica o balcão de retirada e o que trazer, como o número do pedido.",
+    "Mudou o horário da loja? Confira as duas lojas e o Horário de retirada, que pode ser Igual ao horário de funcionamento.",
+    "Uma terceira loja ou um depósito entram em Adicionar local."
+  ],
+  "perguntas": [
+    {
+      "p": "Preciso publicar o site depois de mudar uma loja?",
+      "r": "Não. Entra no ar ao salvar: assim que você clica em Salvar local, o carrinho e as páginas já usam a informação nova."
+    },
+    {
+      "p": "Como faço para uma loja parar de aceitar retirada por uns dias?",
+      "r": "Abra a loja em Locais, desligue Os clientes podem retirar aqui e clique em Salvar local. Ela some da escolha do carrinho até você ligar de novo."
+    },
+    {
+      "p": "O cliente fica sabendo quando o pedido está pronto?",
+      "r": "Sim. Quando a equipe marca o pedido como Pronto para retirada, ele recebe o e-mail de pedido pronto, com as Instruções da loja."
+    }
+  ]
+}

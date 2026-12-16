@@ -1,0 +1,31 @@
+{
+  "resumo": "Como dar acesso ao painel para alguém da loja: o convite em Usuários, a função certa para cada pessoa e o link pelo WhatsApp.",
+  "passos": [
+    "No painel, abra Usuários, na lateral da Visão geral.",
+    "Clique em Convidar e digite o e-mail e o nome da pessoa.",
+    "Em Função em Boca, deixe Membro para funcionários. Administrador vê tudo, até pessoas e domínios.",
+    "Em Projetos, escolha a função no site. Colaborador prepara mudanças e manda fotos, mas não publica. Editor muda e publica.",
+    "Clique em Criar convite. O convite vai por e-mail e vale por 7 dias.",
+    "Para mandar pelo WhatsApp, clique em Copiar e cole o link numa conversa com a pessoa.",
+    "Enquanto ela não aceita, aparece como Convidado. Nos três pontinhos dá para Reenviar ou Cancelar convite."
+  ],
+  "dicas": [
+    "Mande o link numa conversa só com a pessoa, nunca num grupo. O link funciona uma vez.",
+    "Para quem trabalha no balcão, comece com Colaborador. Vocês conferem e publicam.",
+    "Cada pessoa com o próprio convite: assim dá para tirar o acesso de uma sem mexer nas outras."
+  ],
+  "perguntas": [
+    {
+      "p": "A pessoa disse que o e-mail não chegou.",
+      "r": "Peça para olhar o spam. Se não estiver lá, use Copiar link de convite na lista e mande pelo WhatsApp, ou Reenviar nos três pontinhos."
+    },
+    {
+      "p": "Qual função escolho para um funcionário?",
+      "r": "Membro em Boca e, no site, Colaborador se vocês querem conferir antes de publicar, ou Editor se ele pode publicar sozinho."
+    },
+    {
+      "p": "Convidei com o e-mail errado. E agora?",
+      "r": "Nos três pontinhos do convite, clique em Cancelar convite e faça um convite novo com o e-mail certo."
+    }
+  ]
+}

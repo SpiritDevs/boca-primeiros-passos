@@ -1,0 +1,23 @@
+{
+  "resumo": "Tudo o que você muda numa página fica no rascunho até você publicar. Este vídeo mostra como saber o que está pendente, a diferença entre \"Só esta página\" e \"Tudo o que está pendente\", e o que entra no ar sem precisar de \"Publicar\".",
+  "passos": [
+    "No editor, veja os sinais de mudança pendente: o ponto laranja ao lado da página e o aviso de alteração não publicada no alto.",
+    "Clique na setinha ao lado do botão \"Publicar página\" para abrir as opções.",
+    "\"Só esta página\" publica só a página aberta. \"Tudo o que está pendente\" publica todas as mudanças do site, inclusive as de outras pessoas.",
+    "Antes de publicar tudo, clique em \"Ver o que está incluído\" e confira a lista.",
+    "Os avisos sobre a versão em inglês nunca impedem a publicação.",
+    "Com \"Só esta página\" marcada, clique em \"Publicar esta página\". O ponto laranja some e a página aparece como publicada.",
+    "Abra o site no ar para conferir a mudança.",
+    "Páginas, menus, cabeçalho e rodapé esperam o \"Publicar\". Produtos e configurações da loja entram no ar assim que você salva."
+  ],
+  "dicas": [
+    "Publique quando a mudança estiver completa, não a cada palavra.",
+    "Depois de publicar, abra o site no celular para conferir como o cliente vê.",
+    "Se mais alguém da equipe está mexendo no site, prefira \"Só esta página\". Assim você não publica o trabalho do outro pela metade."
+  ],
+  "perguntas": [
+    { "p": "Mudei e não aparece no site. O que faltou?", "r": "Faltou publicar. Abra a página no editor e clique em \"Publicar página\". Produtos e configurações da loja são a exceção: eles entram no ar quando você salva." },
+    { "p": "Mudei um produto e já apareceu no site. Está certo?", "r": "Está. Produtos, preços e configurações da loja não precisam de \"Publicar\": entram no ar assim que você salva." },
+    { "p": "Publiquei sem querer. Dá para voltar?", "r": "Dá. Use o \"Histórico de versões\" da página para voltar a versão anterior, como mostra o próximo vídeo." }
+  ]
+}

@@ -1,0 +1,206 @@
+WEBVTT
+
+1
+00:00:03.550 --> 00:00:10.037
+Marcelo, Roberta: as categorias ficam em
+Comércio, Produtos, na aba Categorias.
+
+2
+00:00:10.650 --> 00:00:12.815
+Cada linha é uma categoria.
+
+3
+00:00:12.825 --> 00:00:16.100
+O número ao lado diz
+quantos produtos ela tem.
+
+4
+00:00:16.717 --> 00:00:19.407
+As recuadas são subcategorias.
+
+5
+00:00:19.417 --> 00:00:22.982
+Parafuso Chipboard fica
+dentro de Parafusos.
+
+6
+00:00:22.992 --> 00:00:25.654
+A setinha abre e fecha o grupo.
+
+7
+00:00:26.250 --> 00:00:30.565
+Oculta quer dizer que a categoria
+existe, mas não aparece no site.
+
+8
+00:00:30.575 --> 00:00:33.975
+Chumbadores, por exemplo, está oculta.
+
+9
+00:00:34.583 --> 00:00:36.448
+Vamos criar uma de exemplo.
+
+10
+00:00:36.458 --> 00:00:38.595
+Clique em Nova categoria.
+
+11
+00:00:39.183 --> 00:00:42.148
+Em Nome, escreva como o cliente procura.
+
+12
+00:00:42.158 --> 00:00:45.470
+Por exemplo, Parafuso Autobrocante.
+
+13
+00:00:46.083 --> 00:00:48.548
+O Endereço acompanha o nome sozinho.
+
+14
+00:00:48.558 --> 00:00:51.683
+É o link da página da categoria no site.
+
+15
+00:00:52.283 --> 00:00:55.385
+Em Dentro de, você escolhe onde ela fica.
+
+16
+00:00:55.395 --> 00:00:56.683
+Clique aqui.
+
+17
+00:00:57.283 --> 00:00:59.110
+Escolha Parafusos.
+
+18
+00:00:59.120 --> 00:01:01.908
+Assim ela vira uma subcategoria.
+
+19
+00:01:02.483 --> 00:01:08.035
+Repare no caminho logo abaixo: Loja,
+Parafusos, Parafuso Autobrocante.
+
+20
+00:01:08.045 --> 00:01:10.483
+É assim que o cliente vê no site.
+
+21
+00:01:11.083 --> 00:01:13.223
+No alto fica a visibilidade.
+
+22
+00:01:13.233 --> 00:01:14.883
+Clique em Visível.
+
+23
+00:01:15.483 --> 00:01:18.410
+Escolha Oculto enquanto
+prepara a categoria.
+
+24
+00:01:18.420 --> 00:01:21.195
+Ninguém vê no site até você mostrar.
+
+25
+00:01:21.817 --> 00:01:23.894
+Agora clique em Adicionar.
+
+26
+00:01:23.904 --> 00:01:28.154
+Repare: entra no ar ao
+salvar, sem publicar o site.
+
+27
+00:01:28.750 --> 00:01:33.575
+Pronto: ela apareceu dentro de
+Parafusos, com a etiqueta Oculta.
+
+28
+00:01:34.183 --> 00:01:37.958
+Para mudar de lugar, use
+o menu dos três pontinhos.
+
+29
+00:01:38.550 --> 00:01:41.377
+Mover para fora tira da categoria-mãe.
+
+30
+00:01:41.387 --> 00:01:44.027
+Mover para dentro põe sob a de cima.
+
+31
+00:01:44.037 --> 00:01:47.500
+E Escolha uma posição
+leva para qualquer lugar.
+
+32
+00:01:48.117 --> 00:01:50.029
+Feche o menu com Esc.
+
+33
+00:01:50.750 --> 00:01:54.857
+No computador, também dá para
+arrastar pela alça: para a direita,
+
+34
+00:01:54.867 --> 00:01:57.587
+entra na de cima; para a esquerda, sai.
+
+35
+00:01:58.183 --> 00:02:01.160
+Para mostrar ou excluir, abra a categoria.
+
+36
+00:02:01.170 --> 00:02:02.658
+Clique no nome.
+
+37
+00:02:03.283 --> 00:02:07.608
+Quando ela estiver pronta, é aqui
+que você troca Oculto por Visível.
+
+38
+00:02:08.217 --> 00:02:11.307
+Esta foi só de exemplo,
+então vamos excluir.
+
+39
+00:02:11.317 --> 00:02:13.604
+Clique nos três pontinhos.
+
+40
+00:02:14.217 --> 00:02:16.392
+E em Excluir categoria.
+
+41
+00:02:16.983 --> 00:02:22.808
+O aviso explica: os produtos continuam
+nas outras categorias, e dá para desfazer.
+
+42
+00:02:23.383 --> 00:02:24.970
+Clique em Excluir.
+
+43
+00:02:26.017 --> 00:02:28.844
+Pronto, a árvore voltou como estava.
+
+44
+00:02:28.854 --> 00:02:32.967
+Se excluir sem querer, clique
+em Desfazer logo em seguida.
+
+45
+00:02:34.483 --> 00:02:38.358
+Dica: Dê às categorias o nome
+que o cliente fala no balcão,
+
+46
+00:02:38.368 --> 00:02:42.110
+como Parafuso Autobrocante,
+e não o código do fornecedor.
+
+47
+00:02:42.120 --> 00:02:44.508
+É isso que ele digita na busca.

@@ -1,0 +1,30 @@
+{
+  "resumo": "O site separa sozinho as mensagens suspeitas na aba Spam. Confira de vez em quando: se um cliente de verdade caiu lá, clique em Não é spam. E para levar as mensagens para uma planilha, escolha o formulário nos filtros e clique em Exportar CSV.",
+  "passos": [
+    "Em Complementos › Formulários, abra a aba Spam. Cada mensagem mostra o motivo (por exemplo, Links demais).",
+    "Propaganda pode ficar lá: o spam é apagado sozinho depois de 30 dias.",
+    "Se for um cliente de verdade, abra a mensagem e clique em Não é spam. Ela volta para Envios como Nova e os avisos por e-mail saem.",
+    "Para a planilha, volte para Envios, abra os filtros, escolha um Formulário (por exemplo, Contato) e clique no ícone Exportar CSV.",
+    "Abra o arquivo no Excel ou no Google Planilhas.",
+    "Para ver quanto tempo as mensagens ficam guardadas, abra a aba Formulários, clique no formulário e desça até Retenção de envios › Manter envios."
+  ],
+  "dicas": [
+    "Olhe o Spam uma vez por semana. Cliente que cola vários links de produtos às vezes cai lá.",
+    "A planilha sai de um formulário por vez. Exporte o Contato e os das lojas separadamente.",
+    "Quer guardar o histórico por mais de 12 meses? Exporte a planilha antes ou mude o prazo em Manter envios."
+  ],
+  "perguntas": [
+    {
+      "p": "O cliente fica sabendo que a mensagem dele foi para o spam?",
+      "r": "Não. Para ele, a mensagem foi enviada normalmente. Por isso vale conferir a aba Spam de vez em quando."
+    },
+    {
+      "p": "Posso mandar uma mensagem para o spam?",
+      "r": "Pode. Abra a mensagem, clique no botão ⋯ e escolha Mover para Spam."
+    },
+    {
+      "p": "A planilha tem as notas da equipe?",
+      "r": "Tem. Cada linha traz as respostas do cliente, a data, o estado da mensagem e as notas."
+    }
+  ]
+}

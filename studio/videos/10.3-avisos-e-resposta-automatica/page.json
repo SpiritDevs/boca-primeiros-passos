@@ -1,0 +1,30 @@
+{
+  "resumo": "Cada formulário escolhe quem recebe o aviso por e-mail quando chega uma mensagem. Assim, a loja de Itaipu recebe as mensagens da página de Itaipu, e Piratininga as de Piratininga. No Contato, você também pode ligar uma resposta automática para o cliente.",
+  "passos": [
+    "Em Complementos › Formulários, abra a aba Formulários e clique no formulário (por exemplo, Fale com a loja de Itaipu).",
+    "Desça até E-mails. Em Mandar envios por e-mail para, digite o e-mail de quem atende aquela loja e aperte Enter. Dá para colocar mais de um.",
+    "Clique em Salvar. Vale na hora, sem publicar o site.",
+    "Faça o mesmo no formulário da outra loja.",
+    "No Contato, veja Não incluir as respostas nos e-mails: ligado, o aviso só diz que chegou mensagem e traz o botão Abrir em Formulários.",
+    "Para a resposta automática, ligue Enviar uma resposta para a pessoa, confira Enviar para: E-mail, escreva o Assunto e a Mensagem e clique em Salvar."
+  ],
+  "dicas": [
+    "Com Mandar envios por e-mail para vazio, o aviso vai para os Proprietários e Administradores da Boca.",
+    "Se você desligar Não incluir as respostas nos e-mails, o aviso traz a mensagem inteira, e responder esse e-mail vai direto para o cliente.",
+    "A resposta automática só funciona em formulários que pedem e-mail. Os das lojas pedem só telefone ou WhatsApp."
+  ],
+  "perguntas": [
+    {
+      "p": "Posso mandar o aviso para o WhatsApp em vez do e-mail?",
+      "r": "Não. O aviso sai por e-mail. Mas você vê as mensagens novas a qualquer hora no painel, também pelo celular."
+    },
+    {
+      "p": "A resposta automática sai toda vez que alguém manda mensagem?",
+      "r": "Sai uma vez por mensagem, logo depois do envio, para o e-mail que o cliente digitou. Se a mesma pessoa mandar várias seguidas, o site segura algumas para não encher a caixa dela."
+    },
+    {
+      "p": "Preciso publicar o site depois de mudar quem recebe?",
+      "r": "Não. Essas configurações valem assim que você clica em Salvar."
+    }
+  ]
+}

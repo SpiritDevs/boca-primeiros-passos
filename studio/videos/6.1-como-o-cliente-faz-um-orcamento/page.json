@@ -1,0 +1,36 @@
+{
+  "resumo": "O caminho do cliente no celular: achar o produto, escolher as medidas e as quantidades na grade, pôr no carrinho e mandar o pedido de orçamento, para retirar na loja ou receber em casa. No fim, as listas, onde o cliente guarda o que compra sempre.",
+  "passos": [
+    "No site, toque em Buscar produtos ou medidas (ou em Categorias, na barra de baixo) e digite o nome do produto, por exemplo chipboard.",
+    "Abra o produto. No lugar do preço aparece Consultar preço: o preço vem no orçamento.",
+    "Desça até Escolha as medidas e as quantidades e toque numa espessura, por exemplo 3,5 mm.",
+    "Digite a quantidade em cada comprimento que quiser. Os quadros riscados são medidas que não existem.",
+    "Role até o fim da grade e toque em Adicionar ao orçamento. Depois, toque em Ver carrinho.",
+    "No carrinho, preencha Nome, WhatsApp e E-mail. CPF ou CNPJ é opcional.",
+    "Em Como deseja receber?, escolha Entrega (com CEP e endereço) ou Retirar na loja e a loja: Itaipu ou Piratininga.",
+    "Se quiser, escreva um recado em Observações gerais e toque em Enviar orçamento. Aparece o número do orçamento e um link, que também chega por e-mail."
+  ],
+  "dicas": [
+    "Na grade dá para pedir várias medidas de uma vez: é só digitar a quantidade em cada uma antes de tocar em Adicionar ao orçamento.",
+    "Peça para o cliente escrever na observação quando vai buscar. Assim a Boca separa o pedido antes e ele não espera no balcão.",
+    "Quem prefere conversar pode tocar em Pedir no WhatsApp. O pedido chega ao painel do mesmo jeito, com as medidas já escritas."
+  ],
+  "perguntas": [
+    {
+      "p": "Por que o cliente não vê o preço?",
+      "r": "Porque a loja está no modo Orçamento, com os preços ocultos. O cliente pede, a Boca confere o estoque e manda os preços no orçamento. O vídeo 6.2 mostra onde fica essa configuração."
+    },
+    {
+      "p": "O cliente precisa criar uma conta para pedir orçamento?",
+      "r": "Não. Ele só preenche nome, WhatsApp e e-mail no carrinho. O link do orçamento chega no e-mail dele."
+    },
+    {
+      "p": "O que acontece quando o cliente toca em Pedir no WhatsApp?",
+      "r": "O pedido fica registrado no painel, em Orçamentos, e o WhatsApp do celular dele abre com uma mensagem pronta para o número da Boca, com o link do orçamento."
+    },
+    {
+      "p": "Onde ficam as listas do cliente?",
+      "r": "Em Listas, na barra de baixo do site. O que ele salva no coração fica guardado naquele celular, para pedir de novo depois."
+    }
+  ]
+}

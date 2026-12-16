@@ -1,0 +1,31 @@
+{
+  "resumo": "O painel no celular: a barra de abas, os menus que sobem de baixo, uma alteração rápida e como receber os avisos no iPhone.",
+  "passos": [
+    "Abra o painel no navegador do celular e entre com e-mail, senha e código.",
+    "Use a barra de abas, embaixo: Painel, Conteúdo, Editar site, Feedback e Mais.",
+    "Toque em Mais para ver o resto: Pessoas, Formulários, Comércio, Configurações. Para fechar, toque fora da folha ou arraste para baixo.",
+    "Toque na sua conta, no alto à direita, depois em Seus dados e em Perfil.",
+    "Mude o que precisar, por exemplo o Telefone, e toque em Salvar alterações.",
+    "No iPhone, abra o painel no Safari, toque em Compartilhar e em Adicionar à Tela de Início.",
+    "Abra o painel pelo ícone novo, toque na sua conta, em Notificações, e permita os avisos."
+  ],
+  "dicas": [
+    "Com o painel na tela de início, o aviso de um orçamento novo chega no celular mesmo com o painel fechado.",
+    "No celular, quase tudo abre numa folha que sobe de baixo. Arraste para baixo para fechar.",
+    "Para mudanças grandes no site, prefira o computador. No celular, ajustes rápidos e responder orçamentos."
+  ],
+  "perguntas": [
+    {
+      "p": "Preciso instalar algum aplicativo?",
+      "r": "Não. O painel abre no navegador do celular. No iPhone, adicionar à Tela de Início é só para receber os avisos."
+    },
+    {
+      "p": "Não aparecem notificações no meu iPhone. O que fazer?",
+      "r": "Confira se você abriu o painel pelo ícone da Tela de Início, e não pelo Safari, e se permitiu os avisos em Notificações, no menu da sua conta."
+    },
+    {
+      "p": "O painel no celular faz tudo o que faz no computador?",
+      "r": "Faz, com as telas arrumadas para o celular. Para editar muitas páginas de uma vez, o computador é mais confortável."
+    }
+  ]
+}

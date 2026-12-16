@@ -1,0 +1,31 @@
+{
+  "resumo": "Abra a mensagem, responda o cliente pelo e-mail ou pelo WhatsApp, deixe uma nota para a equipe dizendo o que combinou e marque como concluída. Dá para fazer tudo pelo celular.",
+  "passos": [
+    "Em Complementos › Formulários › Envios, toque na mensagem para abrir.",
+    "Leia o pedido em Respostas. O cliente pode ter deixado WhatsApp e e-mail.",
+    "Toque em Responder para abrir o seu aplicativo de e-mail, já com o endereço do cliente e o assunto preenchidos. Se preferir, responda pelo WhatsApp no número que ele deixou.",
+    "Desça até Notas, escreva o que combinou com o cliente e toque em Adicionar observação. Só a equipe vê a nota.",
+    "Toque em Marcar como concluído. A etiqueta muda para Concluído (o botão Não concluído desfaz).",
+    "No botão ⋯ estão Copiar respostas, Marcar como novo, Mover para Spam e Excluir.",
+    "Toque na estrela para separar mensagens importantes. Depois, em Filtros › Estado, escolha Só com estrela."
+  ],
+  "dicas": [
+    "Na nota, escreva a medida, a quantidade e o prazo combinados. Se o cliente ligar, qualquer um da equipe sabe o que foi prometido.",
+    "O botão Responder só aparece quando o cliente deixou um e-mail. Os formulários das lojas pedem só telefone ou WhatsApp: responda por lá.",
+    "Copiar respostas é prático para colar o pedido inteiro numa conversa de WhatsApp ou num orçamento."
+  ],
+  "perguntas": [
+    {
+      "p": "O cliente vê as notas que eu escrevo?",
+      "r": "Não. As notas aparecem só para quem entra no painel da Boca."
+    },
+    {
+      "p": "Dá para responder sem sair do painel?",
+      "r": "Não. O Responder abre o seu próprio e-mail, e a resposta sai do seu endereço, como qualquer e-mail. Por isso vale anotar depois o que foi combinado."
+    },
+    {
+      "p": "Marquei como concluída por engano. E agora?",
+      "r": "Abra a mensagem e toque em Não concluído, ou use ⋯ › Marcar como novo."
+    }
+  ]
+}

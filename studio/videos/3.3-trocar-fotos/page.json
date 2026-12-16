@@ -1,0 +1,23 @@
+{
+  "resumo": "Como trocar uma foto do site: o painel \"Foto\" com o ponto focal e o texto alternativo, o botão \"Substituir\", como enviar uma foto nova e onde ficam todas as fotos, em \"Conteúdo\", na Biblioteca.",
+  "passos": [
+    "No editor, clique na foto que você quer mudar. Abre o painel \"Foto\".",
+    "Clique na parte mais importante da foto para marcar o ponto focal. Ela fica à vista quando o site corta a foto em telas menores.",
+    "Em \"Texto alternativo\", descreva a foto em poucas palavras, sem começar com \"foto de\".",
+    "Para trocar, clique em \"Substituir\". Escolha uma foto que já está no site (filtros \"Todos\", \"Envios\" e \"Tema\") ou clique em \"Enviar\" para mandar uma nova.",
+    "A foto nova entra no lugar da antiga. Confira o texto alternativo, que começa com o nome do arquivo.",
+    "Feche o painel. A mudança fica no rascunho até você publicar.",
+    "No painel do site, em \"Conteúdo\", fica a Biblioteca com todas as fotos e documentos. Clique numa foto para ver o tamanho e onde ela é usada.",
+    "Para mandar várias fotos de uma vez, use \"Enviar arquivos\"."
+  ],
+  "dicas": [
+    "Foto de produto boa é simples: fundo liso, luz do dia e uma régua ou trena do lado, para o cliente entender o tamanho.",
+    "Dê nomes claros aos arquivos antes de enviar, como \"parafuso-sextavado-m8.jpg\". Fica mais fácil achar na Biblioteca.",
+    "Uma foto em uso não pode ser excluída. Troque a foto na página primeiro e depois exclua a antiga, se quiser."
+  ],
+  "perguntas": [
+    { "p": "Posso tirar a foto com o celular e mandar direto?", "r": "Pode. No celular, ao clicar em \"Enviar\", você escolhe entre a galeria e a câmera." },
+    { "p": "A foto ficou cortada no celular. O que eu faço?", "r": "Abra o painel \"Foto\" e clique na parte mais importante da imagem para marcar o ponto focal. O corte passa a manter esse ponto à vista." },
+    { "p": "Para que serve o texto alternativo?", "r": "O Google lê esse texto para entender a foto, e quem usa leitor de tela escuta essa descrição. Escreva o que aparece na foto, em poucas palavras." }
+  ]
+}

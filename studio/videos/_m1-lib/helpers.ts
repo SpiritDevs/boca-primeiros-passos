@@ -19,7 +19,7 @@ export async function morePrivacy(r: Rec, ctx = r.context) {
  * off, and nothing it saves about tours reaches the server. `mode: 'welcome-done'` keeps "Primeiros passos" and the
  * place tours but marks the welcome dialogs as seen.
  */
-export async function quietTours(r: Rec, mode: 'off' | 'welcome-done' = 'off') {
+export async function quietTours(r: Rec, mode: 'off' | 'welcome-done' | 'fresh' = 'off') {
   await r.context.addInitScript(() => {
     try {
       for (const k of Object.keys(localStorage)) if (k.startsWith('ve:tours')) localStorage.removeItem(k);
@@ -32,6 +32,12 @@ export async function quietTours(r: Rec, mode: 'off' | 'welcome-done' = 'off') {
     const res = await route.fetch();
     const j = await res.json().catch(() => null);
     if (!j || !j.tours) return route.fulfill({ response: res });
+    if (mode === 'fresh') {
+      // As a brand-new account sees it (this browser only; the shared account is untouched).
+      j.tours = { since: j.tours.since, tours: {}, tips: [], steps: [], news: j.tours.news ?? [], greeted: [], gs: {} };
+      j.inviters = [{ orgId: ORG, by: null, team: true }];
+      return route.fulfill({ response: res, json: j });
+    }
     if (mode === 'off') j.tours.off = true;
     else {
       j.tours.greeted = [...new Set([...(j.tours.greeted ?? []), ORG])];

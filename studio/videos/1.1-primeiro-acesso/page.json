@@ -1,0 +1,34 @@
+{
+  "resumo": "Como uma pessoa da equipe recebe o convite, cria a senha, confirma o código do e-mail e entra no painel. E como entrar de novo outro dia e escolher o idioma do painel.",
+  "passos": [
+    "Alguém da equipe faz o convite em Usuários › Convidar. O convite chega por e-mail e o link também pode ir pelo WhatsApp. Ele vale por 7 dias e só funciona uma vez.",
+    "Abra o link. Na página Participe de Boca dos Parafusos, confira Seu nome e crie a senha em Escolha uma senha (pelo menos 10 caracteres). Clique em Continuar.",
+    "Abra o e-mail, veja o código de 6 dígitos e digite na tela Verifique seu e-mail. O painel abre sozinho.",
+    "Para entrar outro dia: na tela Entrar, digite o e-mail, clique em Continuar, digite a senha e clique em Entrar.",
+    "Digite o novo código que chega por e-mail. No seu próprio celular ou computador, marque Confiar neste dispositivo por 30 dias.",
+    "Para trocar o idioma: clique no seu nome, embaixo à esquerda, depois em Seus dados › Perfil › Idioma do painel."
+  ],
+  "dicas": [
+    "Nunca marque Confiar neste dispositivo num computador da loja que outras pessoas usam.",
+    "Esqueceu a senha? Na tela da senha, clique em Esqueceu a senha? e siga o e-mail.",
+    "Cada funcionário deve ter o próprio convite. Assim, se alguém sair da loja, vocês tiram só o acesso dessa pessoa."
+  ],
+  "perguntas": [
+    {
+      "p": "O link do convite não funciona mais. E agora?",
+      "r": "O convite vale por 7 dias e só uma vez. Peça para quem convidou mandar um convite novo em Usuários."
+    },
+    {
+      "p": "O código não chegou no e-mail.",
+      "r": "Olhe a caixa de spam e as promoções. Depois de 30 segundos aparece a opção para reenviar o código."
+    },
+    {
+      "p": "Preciso digitar o código toda vez?",
+      "r": "Não, se você marcar Confiar neste dispositivo por 30 dias no seu próprio aparelho. Depois de um mês ele pede de novo."
+    },
+    {
+      "p": "Mudar o idioma do painel muda o site?",
+      "r": "Não. O idioma do painel é só seu. O site continua em português para os clientes."
+    }
+  ]
+}
