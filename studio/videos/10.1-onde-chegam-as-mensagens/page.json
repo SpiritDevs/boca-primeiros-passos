@@ -1,0 +1,31 @@
+{
+  "resumo": "Toda mensagem que um cliente manda pelos formulários do site (Contato, loja de Itaipu e loja de Piratininga) chega no painel, em Complementos › Formulários › Envios. Aqui você vê o que é novo, lê cada mensagem e acha qualquer uma pelos filtros ou pela busca.",
+  "passos": [
+    "No painel, no menu da esquerda, clique em Complementos › Formulários. O número ao lado mostra quantas mensagens novas chegaram.",
+    "A aba Envios lista todas as mensagens: quem mandou, por qual formulário, o começo do texto e a página de onde veio.",
+    "A bolinha azul e a etiqueta Novo marcam o que ninguém da equipe abriu ainda.",
+    "Clique numa mensagem para ler tudo em Respostas. Ao abrir, ela passa de Novo para Visto.",
+    "Para separar as mensagens, clique no ícone de filtros e escolha um Formulário (por exemplo, Fale com a loja de Itaipu) ou um Estado (Novo, Visto, Concluído).",
+    "Para voltar a ver tudo, abra o mesmo filtro e escolha Todos os formulários.",
+    "Na busca, digite um nome, um e-mail ou uma palavra da mensagem, como inox."
+  ],
+  "dicas": [
+    "Abra os Formulários toda manhã, antes de abrir a loja. Orçamento respondido cedo vira venda.",
+    "Se cada um cuida de uma loja, use o filtro Formulário para ver só as mensagens da sua loja.",
+    "A busca acha palavras dentro da mensagem: procure por uma medida (3/8, 4,2 x 45) ou pelo nome do produto."
+  ],
+  "perguntas": [
+    {
+      "p": "O cliente recebe alguma resposta quando manda a mensagem?",
+      "r": "Ele vê na hora um aviso de que a mensagem chegou. A resposta de verdade é sua: por WhatsApp, telefone ou e-mail. O próximo vídeo mostra como."
+    },
+    {
+      "p": "Se eu abrir uma mensagem sem querer, ela some?",
+      "r": "Não. Ela só muda de Novo para Visto. Continua na lista, e você pode marcá-la como nova de novo no menu ⋯ da mensagem."
+    },
+    {
+      "p": "As mensagens do WhatsApp aparecem aqui?",
+      "r": "Não. Aqui chegam só as mensagens dos formulários do site. O WhatsApp continua no celular da loja."
+    }
+  ]
+}

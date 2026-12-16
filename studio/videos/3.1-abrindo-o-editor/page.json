@@ -1,0 +1,23 @@
+{
+  "resumo": "Um passeio pelo editor, sem mudar nada: onde ficam as páginas, as coleções, os estilos e os arquivos, como abrir as configurações de uma seção, como ver o site no celular e como usar a Prévia.",
+  "passos": [
+    "No Painel do site, clique em \"Editar site\". O editor abre na página inicial.",
+    "Na barra lateral, a aba \"Páginas\" lista todas as páginas. Clique numa página para abri-la e em \"Início\" para voltar.",
+    "As abas \"Coleções\", \"Estilos\" e \"Arquivos\" ficam ao lado de \"Páginas\". Em \"Arquivos\" estão as fotos e os documentos do site.",
+    "Clique numa parte da página para selecionar a seção. Aparecem uma moldura azul e as ferramentas da seção.",
+    "O último botão das ferramentas, \"Configurações da seção\", abre o painel da direita, com as abas \"Conteúdo\" e \"Design\". Aperte Esc para fechar.",
+    "No alto, os botões \"Computador\", \"Tablet\" e \"Celular\" mostram a página em cada tamanho de tela.",
+    "\"Prévia\" esconde as ferramentas para você navegar como um visitante. Aperte Esc para sair.",
+    "Não existe botão de salvar: o editor guarda tudo sozinho. Para sair, clique em \"Voltar ao painel\"."
+  ],
+  "dicas": [
+    "Antes de publicar, olhe a página no modo \"Celular\". A maioria dos clientes vê o site pelo telefone.",
+    "Na dúvida, use a \"Prévia\": ali dá para clicar nos links sem mudar nada por engano.",
+    "\"Estilos\" muda as cores e as letras de todas as páginas de uma vez. Se quiser mexer ali, fale antes com a equipe da Webbuildr."
+  ],
+  "perguntas": [
+    { "p": "Se eu clicar em alguma coisa no editor, o site muda na hora?", "r": "Não. Clicar só seleciona. E mesmo quando você muda um texto, a mudança fica num rascunho até você clicar em \"Publicar\"." },
+    { "p": "Preciso salvar antes de sair do editor?", "r": "Não. O editor salva sozinho enquanto você trabalha. No alto aparece \"Salvo\" quando está tudo guardado." },
+    { "p": "Consigo usar o editor no celular?", "r": "Consegue. No celular, as páginas ficam no botão de menu do editor e as configurações abrem numa folha que sobe da parte de baixo da tela." }
+  ]
+}

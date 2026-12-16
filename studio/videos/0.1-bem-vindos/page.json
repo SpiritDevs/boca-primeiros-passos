@@ -1,0 +1,31 @@
+{
+  "resumo": "Um passeio rápido pelo novo site da Boca: o site que o cliente vê, o painel onde vocês cuidam dele, a diferença entre rascunho e publicado, e como esta série está organizada.",
+  "passos": [
+    "Abra o site da Boca. É assim que o cliente vê: busca, escolha da loja, carrinho de orçamento e as categorias.",
+    "Entre no painel com seu e-mail e senha. Ele é a parte de trás do site e só a equipe vê.",
+    "No painel, Editar site abre o editor, onde vocês mudam textos, fotos e páginas.",
+    "Em Complementos ficam a loja (Comércio), os formulários, o horário de funcionamento e outros recursos.",
+    "No editor, tudo fica salvo sozinho como rascunho. O cliente só vê a mudança depois que vocês clicam em Publicar.",
+    "Produtos são diferentes: mudou e salvou, já está no site, sem precisar publicar.",
+    "Siga os vídeos na ordem: painel e pessoas, editar o site, páginas e menus, loja, produtos, orçamentos e mensagens."
+  ],
+  "dicas": [
+    "Mexa sem medo no editor. Enquanto vocês não publicam, nada muda para o cliente.",
+    "Antes de salvar um produto, confira a medida no nome, por exemplo M8 x 40. Produto salvo aparece na hora.",
+    "Abaixo de cada vídeo tem os passos por escrito. Dá para seguir pelo celular enquanto mexe no computador."
+  ],
+  "perguntas": [
+    {
+      "p": "Mudei um texto e não aparece no site. O que houve?",
+      "r": "Mudanças em páginas, menus, cabeçalho e rodapé ficam como rascunho até vocês clicarem em Publicar no editor."
+    },
+    {
+      "p": "Mudei um produto e ele já apareceu no site. Isso é normal?",
+      "r": "Sim. Produtos e configurações da loja vão para o ar assim que vocês salvam, sem precisar publicar."
+    },
+    {
+      "p": "O cliente consegue ver o painel?",
+      "r": "Não. O painel só abre para quem foi convidado e entra com e-mail, senha e o código que chega por e-mail."
+    }
+  ]
+}
