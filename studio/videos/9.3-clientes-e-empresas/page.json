@@ -1,0 +1,35 @@
+{
+  "resumo": "Em Comércio › Clientes fica cada pessoa que já fez um pedido com a Boca, com os pedidos, o quanto gastou, o contato e o endereço. Neste vídeo você busca um cliente pelo telefone, abre a ficha dele, vê de onde vem o CPF ou CNPJ e onde ficam as contas de cliente.",
+  "passos": [
+    "No painel, abra Comércio › Clientes. A aba Pessoas lista quem já fez pedido.",
+    "Na busca, digite o telefone, o nome ou o e-mail do cliente.",
+    "Clique no nome para abrir a ficha: resumo de pedidos e gastos, Contato, Endereços e Pedidos.",
+    "Use os atalhos do rodapé da ficha: E-mail, Ligar ou Novo pedido.",
+    "Para decidir se o carrinho pede CPF ou CNPJ, abra Comércio › Configurações › Pagamentos e escolha em Pedir CPF ou CNPJ.",
+    "O CPF ou CNPJ que o cliente digitar chega no e-mail de aviso de cada pedido de orçamento.",
+    "As contas de cliente ficam em Complementos › Membros, onde você também pode convidar alguém."
+  ],
+  "dicas": [
+    "Quando um cliente ligar, busque pelo telefone. Em segundos você vê o que ele já comprou e o endereço da obra, sem perguntar tudo de novo.",
+    "Peça o CNPJ às construtoras e marcenarias que compram sempre. Fica no e-mail do orçamento, pronto para a nota.",
+    "Convidado não é problema: o cliente pode pedir sem conta. A conta só ajuda quem compra sempre a ver os pedidos e as listas."
+  ],
+  "perguntas": [
+    {
+      "p": "Por que um cliente que pediu orçamento não aparece em Clientes?",
+      "r": "A lista mostra quem já tem pedido. O pedido de orçamento fica em Orçamentos; quando vocês transformam o orçamento em pedido, o cliente entra em Clientes."
+    },
+    {
+      "p": "Onde vejo o CPF ou CNPJ do cliente?",
+      "r": "No e-mail de aviso que chega a cada pedido de orçamento, na linha CPF ou CNPJ. O carrinho só pede o número se Pedir CPF ou CNPJ não estiver em Não pedir."
+    },
+    {
+      "p": "O que é a aba Empresas?",
+      "r": "É para empresas que compram a prazo, com uma conta aprovada pela loja. A Boca ainda não usa; por isso a aba está vazia."
+    },
+    {
+      "p": "Qual a diferença entre Convidado e Membro?",
+      "r": "Convidado pediu sem criar conta. Membro tem conta no site, entra com o e-mail e vê os próprios pedidos e listas."
+    }
+  ]
+}

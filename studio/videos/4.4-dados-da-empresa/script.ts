@@ -20,16 +20,18 @@ export default defineVideo({
     await quietTours(r);
     const before = await state(r);
     const snap = (s: any) => JSON.stringify(KEYS.map((k) => (k === 'name' ? s.site.name : s.site.settings[k])));
-    await r.open('/store');
+    await r.open('/store/settings');
     await clean(p);
-    await p.mouse.move(700, 400);
+    await p.mouse.move(700, 760);
     const rail = p.getByRole('navigation', { name: 'Administrador' });
 
-    const cog = p.locator('a[href="/store/settings"]').last();
-    await r.say('Marcelo, Roberta: telefone, endereço, WhatsApp e horários. Neste vídeo vocês vão ver onde cada um fica.');
-    await r.click(cog, 'Comece pela engrenagem, aqui embaixo. Ela abre as Configurações.');
-    await r.wait(500);
-    await clean(p);
+    const cog = p.getByRole('button', { name: 'Configurações do site' });
+    await r.say('Marcelo, Roberta: telefone, endereço, WhatsApp e horários. Neste vídeo vocês vão ver onde cada um fica.', {
+      point: [[p.getByRole('heading', { name: 'Configurações', level: 1 }), 'onde cada um fica']],
+    });
+    await r.say('Tudo começa nas Configurações, que abrem pela engrenagem, aqui embaixo.', {
+      point: [[cog, 'engrenagem']],
+    });
     const card = p.getByRole('button', { name: /Dados da empresa/ }).first();
     await r.say('Na parte Site, o primeiro item é Dados da empresa: nome, telefone, endereço e e-mail.', {
       point: [

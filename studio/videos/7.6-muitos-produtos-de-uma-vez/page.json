@@ -1,0 +1,32 @@
+{
+  "resumo": "Como cadastrar vários produtos de uma vez com uma planilha (Importar e exportar), conferir tudo na simulação antes de importar e ajustar muitas medidas juntas no Editor em massa.",
+  "passos": [
+    "Em Comércio › Produtos, clique em Importar e exportar.",
+    "Em Exportar, baixe os produtos no formato Nosso e use o arquivo como modelo. Na planilha, faça uma linha para cada medida que existe.",
+    "Em Importar produtos, escolha Nosso em O arquivo vem de e clique em Escolha um arquivo CSV.",
+    "Confira em Associar colunas para onde vai cada coluna do arquivo.",
+    "Clique em Conferir com uma simulação e veja quantos produtos são novos, quantos mudam e se há erros. Nada muda antes disso.",
+    "Clique em Importar e depois em Ver os produtos.",
+    "Para ajustar muitas medidas, marque os produtos na lista, clique em Abrir no editor em massa, digite nas casas e clique em Salvar."
+  ],
+  "dicas": [
+    "Antes de importar uma planilha grande, exporte os produtos e guarde o arquivo como cópia de segurança.",
+    "Uma linha por medida que existe: medida que a Boca não tem não entra na planilha e fica em Combinações ausentes.",
+    "Os nomes das colunas do arquivo ficam em inglês, que é o padrão da planilha. O painel associa cada uma sozinho.",
+    "Importe como rascunho (Status draft) para conferir os produtos antes de colocar no ar."
+  ],
+  "perguntas": [
+    {
+      "p": "E se eu importar um produto que já existe?",
+      "r": "A planilha é associada aos produtos pelo endereço e depois pelo SKU. Um produto que já existe é atualizado, e a simulação mostra isso em Atualizações antes de você importar."
+    },
+    {
+      "p": "Errei a importação. Dá para voltar?",
+      "r": "Dá. Cada importação fica no histórico dos produtos e pode ser desfeita. Por isso vale conferir a simulação e guardar uma exportação antes."
+    },
+    {
+      "p": "Para que serve o custo no Editor em massa?",
+      "r": "É quanto a Boca paga pela peça. Só a equipe vê. Ajuda a calcular a margem quando vocês respondem um orçamento."
+    }
+  ]
+}

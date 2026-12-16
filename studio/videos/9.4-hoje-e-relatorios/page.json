@@ -1,0 +1,31 @@
+{
+  "resumo": "A tela Hoje é o resumo do dia da loja: o que está esperando por vocês, as vendas de hoje e os últimos pedidos. Os Relatórios mostram um período maior, com as vendas por canal e os produtos que mais saem. Como a loja acabou de abrir, os números ainda são poucos e crescem conforme os orçamentos viram pedidos.",
+  "passos": [
+    "No painel, abra Comércio › Hoje.",
+    "Olhe o quadro A fazer e clique numa linha para ir direto aos pedidos para embalar ou aos orçamentos esperando resposta.",
+    "Confira no alto as vendas de hoje, os pedidos e o pedido médio, e embaixo os últimos pedidos.",
+    "Para ver só uma loja, escolha Loja Itaipu ou Loja Piratininga em Todos os locais. Para outro dia, use a lista ao lado.",
+    "Para um período maior, abra Comércio › Relatórios e clique em Vendas.",
+    "Clique no período (30 dias) para trocar por Hoje, 7 dias, Mês passado ou 12 meses.",
+    "Use Exportar para baixar as tabelas em planilha ou PDF."
+  ],
+  "dicas": [
+    "Abra o Hoje toda manhã. Orçamento respondido antes do almoço tem muito mais chance de virar pedido.",
+    "No fim do mês, exporte o relatório de Vendas do Mês passado e mande para o contador.",
+    "Olhe Produtos principais antes de fazer as compras com o fornecedor: as medidas que mais saem não podem faltar."
+  ],
+  "perguntas": [
+    {
+      "p": "Por que quase tudo aparece zerado?",
+      "r": "Os relatórios contam pedidos. Um pedido de orçamento só entra nos números quando vocês o transformam em pedido. Com a loja recém-aberta, isso ainda é pouco."
+    },
+    {
+      "p": "Dá para ver só a Loja Piratininga?",
+      "r": "Dá. Na tela Hoje, troque Todos os locais por Loja Piratininga. Os números e os últimos pedidos passam a ser só dessa loja."
+    },
+    {
+      "p": "Como mando as vendas do mês para o contador?",
+      "r": "Em Relatórios › Vendas, escolha Mês passado no período e clique em Exportar. Dá para baixar as tabelas em planilha (CSV) ou salvar em PDF."
+    }
+  ]
+}

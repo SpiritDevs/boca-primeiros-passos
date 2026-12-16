@@ -1,0 +1,21 @@
+{
+  "resumo": "O que tem no cabeçalho e no rodapé do site da Boca, e onde mudar cada coisa: os atalhos do alto ficam em \"Editar links do cabeçalho\", os links do rodapé se mudam clicando neles, e o menu Departamentos tem um editor próprio.",
+  "passos": [
+    "No editor, repare no cabeçalho: busca, escolha da loja, carrinho de orçamento, menu Departamentos, atalhos e \"Fale pelo WhatsApp\". Ele é igual em todas as páginas.",
+    "Clique num atalho (por exemplo, Ferramentas elétricas) e depois em \"Editar\".",
+    "No painel \"Editar links do cabeçalho\", escolha o atalho à esquerda e mude o nome e o \"Destino\" à direita.",
+    "Para mudar a ordem, arraste pela alça de pontinhos. Para criar um atalho, use \"Adicionar link\" ou \"Copiar um departamento\".",
+    "Clique em \"Concluído\" e publique o site para os atalhos mudarem no ar.",
+    "Role até o rodapé e clique num link para trocar o nome ou o destino dele."
+  ],
+  "dicas": [
+    "Use os atalhos para o que mais sai no balcão. Se parafuso sextavado é o campeão de pedidos, ele merece um atalho.",
+    "Poucos atalhos funcionam melhor. Num celular, cinco já é bastante.",
+    "No site da Boca, a ordem das páginas na aba Páginas não muda o menu. O cliente navega pelos atalhos, pelo mega menu e pelo rodapé."
+  ],
+  "perguntas": [
+    { "p": "Mudei um atalho e o site continua igual. Por quê?", "r": "Mudanças em menus, cabeçalho e rodapé só aparecem no site depois de publicar. Use a setinha de publicar e confira o que está incluído." },
+    { "p": "Criei uma página nova. Como coloco no menu?", "r": "Abra \"Editar links do cabeçalho\", clique em \"Adicionar link\" e escolha a página em \"Destino\". Ou coloque o link no rodapé ou no mega menu." },
+    { "p": "Se eu mudar o cabeçalho numa página, muda nas outras?", "r": "Muda. O cabeçalho e o rodapé são os mesmos em todas as páginas do site." }
+  ]
+}

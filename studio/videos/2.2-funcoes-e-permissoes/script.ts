@@ -99,7 +99,7 @@ export default defineVideo({
     await r.say('Ele abre as páginas e muda textos e fotos como qualquer um.', {
       point: [
         [fp.getByRole('button', { name: 'Início', exact: true }), 'as páginas'],
-        [canvas.getByRole('heading', { level: 1 }).first(), 'textos e fotos'],
+        [canvas.getByText(/Parafusos\s*na medida/).filter({ visible: true }).first(), 'textos e fotos'],
       ],
     });
     await r.hover(fp.getByRole('button', { name: 'Publicar' }), 'Mas o botão Publicar está apagado, com um cadeado. Passe o mouse em cima.');

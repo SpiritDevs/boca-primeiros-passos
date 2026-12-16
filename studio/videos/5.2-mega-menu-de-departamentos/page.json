@@ -1,0 +1,22 @@
+{
+  "resumo": "O mega menu é a lista que abre no botão Departamentos, com os dez departamentos da Boca em dois grupos. Este vídeo mostra como abrir o editor dele, organizar a lista, mudar a ordem tocando na alça e desfazer.",
+  "passos": [
+    "No editor, na aba \"Páginas\", clique em \"Editar mega menu\".",
+    "Clique em \"Organizar menu\" para ver a lista de departamentos e o submenu de cada um.",
+    "Os departamentos ficam em dois grupos: \"Fixação\" e \"Ferramentas e materiais\". O ícone de corrente marca um link direto, sem submenu.",
+    "Para mudar a ordem, toque na alça de pontinhos do departamento e escolha a posição em \"Escolha uma posição\". No computador, também dá para arrastar pela alça.",
+    "Se mudou sem querer, clique em \"Desfazer\", no alto do painel.",
+    "Use \"Prévia\" para ver o menu como o cliente vê, no computador ou no celular.",
+    "Feche o painel e publique o site para o menu novo aparecer no ar."
+  ],
+  "dicas": [
+    "Ponha no alto de cada grupo o que o cliente mais procura. Na Boca, parafuso vem antes de tudo.",
+    "No celular, arrastar com o dedo é difícil. Toque na alça e escolha a posição pelo número.",
+    "Antes de publicar, abra a \"Prévia\" no celular: é ali que a maioria dos clientes usa o menu."
+  ],
+  "perguntas": [
+    { "p": "Mudei a ordem e o site continua igual. Por quê?", "r": "Mudanças no mega menu só aparecem no site depois de publicar. Publique e confira no celular." },
+    { "p": "O que é um link direto?", "r": "É um departamento que leva direto para uma página, sem abrir submenu. Ele aparece com o ícone de corrente na lista." },
+    { "p": "Dá para criar um departamento novo?", "r": "Dá. No fim da lista, clique em \"Adicionar departamento\". O próximo vídeo mostra como montar o submenu dele." }
+  ]
+}

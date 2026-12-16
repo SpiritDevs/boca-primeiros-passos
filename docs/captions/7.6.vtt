@@ -1,0 +1,210 @@
+WEBVTT
+
+1
+00:00:03.550 --> 00:00:07.215
+Cadastrar um produto de cada
+vez cansa quando são muitos.
+
+2
+00:00:07.225 --> 00:00:12.700
+Para isso existe Importar e exportar: uma
+planilha com vários produtos de uma vez.
+
+3
+00:00:13.317 --> 00:00:15.629
+Clique em Importar e exportar.
+
+4
+00:00:16.250 --> 00:00:18.152
+À direita fica Exportar.
+
+5
+00:00:18.162 --> 00:00:23.100
+Baixe os produtos no formato Nosso e use
+o arquivo como modelo para a planilha.
+
+6
+00:00:23.683 --> 00:00:27.710
+Na planilha, a regra é uma linha
+para cada medida que existe.
+
+7
+00:00:27.720 --> 00:00:31.433
+Medida que a Boca não tem,
+simplesmente não entra.
+
+8
+00:00:31.983 --> 00:00:36.020
+À esquerda, em O arquivo
+vem de, escolha Nosso.
+
+9
+00:00:36.617 --> 00:00:40.257
+Clique em Escolha um arquivo
+CSV e escolha a planilha.
+
+10
+00:00:40.267 --> 00:00:42.892
+Esta tem três produtos novos.
+
+11
+00:00:43.517 --> 00:00:47.194
+O painel leu o arquivo e
+associou cada coluna sozinho.
+
+12
+00:00:47.204 --> 00:00:51.554
+Os nomes das colunas ficam em
+inglês: é o padrão da planilha.
+
+13
+00:00:52.150 --> 00:00:55.215
+Desça e clique em Conferir
+com uma simulação.
+
+14
+00:00:55.225 --> 00:00:57.500
+Até aqui, nada mudou.
+
+15
+00:00:58.117 --> 00:01:02.088
+A simulação mostra o que vai
+acontecer: três produtos novos,
+
+16
+00:01:02.098 --> 00:01:04.604
+nenhuma atualização e nenhum erro.
+
+17
+00:01:05.217 --> 00:01:08.532
+Cada produto mostra a linha
+do arquivo onde começa.
+
+18
+00:01:08.542 --> 00:01:12.942
+Se uma linha tivesse problema,
+ela apareceria aqui, com o motivo.
+
+19
+00:01:13.550 --> 00:01:14.640
+Tudo certo?
+
+20
+00:01:14.650 --> 00:01:16.275
+Clique em Importar.
+
+21
+00:01:16.883 --> 00:01:18.735
+Pronto: importado.
+
+22
+00:01:18.745 --> 00:01:23.458
+Cada importação fica no histórico
+dos produtos, então dá para desfazer.
+
+23
+00:01:24.050 --> 00:01:26.000
+Clique em Ver os produtos.
+
+24
+00:01:26.683 --> 00:01:31.248
+Os três estão na lista, como Rascunho,
+porque a planilha pedia rascunho.
+
+25
+00:01:31.258 --> 00:01:34.245
+Ninguém vê na loja até vocês publicarem.
+
+26
+00:01:34.850 --> 00:01:37.275
+Abra o parafuso Allen.
+
+27
+00:01:37.883 --> 00:01:39.708
+Clique em Variantes.
+
+28
+00:01:40.517 --> 00:01:46.932
+Ele tinha três linhas na planilha:
+M5 por 10, M5 por 16 e M6 por 10.
+
+29
+00:01:46.942 --> 00:01:52.142
+O M6 por 16 não estava, então
+ficou em Combinações ausentes.
+
+30
+00:01:52.750 --> 00:01:54.175
+Feche a ficha.
+
+31
+00:01:55.383 --> 00:01:59.845
+Para mexer em muitas medidas de uma
+vez, marque os produtos na lista.
+
+32
+00:02:00.450 --> 00:02:04.000
+Na barra de baixo, clique
+em Abrir no editor em massa.
+
+33
+00:02:04.583 --> 00:02:10.735
+É uma tabela com todas as medidas: o SKU,
+o preço, o custo e o estoque de cada loja.
+
+34
+00:02:10.745 --> 00:02:13.195
+Funciona como uma planilha.
+
+35
+00:02:13.783 --> 00:02:15.923
+Clique numa casa e digite.
+
+36
+00:02:15.933 --> 00:02:18.960
+Por exemplo, o custo da porca M4.
+
+37
+00:02:18.970 --> 00:02:21.158
+O custo só a equipe vê.
+
+38
+00:02:21.750 --> 00:02:24.687
+E aperte Enter para passar para a próxima.
+
+39
+00:02:25.283 --> 00:02:29.058
+As casas alteradas ficam
+amarelas até você salvar.
+
+40
+00:02:29.650 --> 00:02:31.200
+Clique em Salvar.
+
+41
+00:02:32.283 --> 00:02:32.773
+Pronto.
+
+42
+00:02:32.783 --> 00:02:35.569
+Planilha para cadastrar muitos de uma vez,
+
+43
+00:02:35.579 --> 00:02:38.498
+editor em massa para
+ajustar muitas medidas.
+
+44
+00:02:38.508 --> 00:02:41.683
+E sempre confira a
+simulação antes de importar.
+
+45
+00:02:43.183 --> 00:02:48.548
+Dica: Antes de importar uma planilha grande,
+exporte os produtos e guarde o arquivo.
+
+46
+00:02:48.558 --> 00:02:52.745
+Se algo sair errado, vocês têm
+uma cópia de como tudo estava.

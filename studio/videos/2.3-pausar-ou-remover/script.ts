@@ -110,9 +110,10 @@ export default defineVideo({
     });
     await r.click(bia.getByRole('button', { name: 'Opções de convite' }), 'Clique nos três pontinhos do convite.');
     await r.click(p.getByRole('menuitem', { name: 'Cancelar convite' }), 'E em Cancelar convite.');
-    const cancela = p.getByRole('alertdialog').or(p.getByRole('dialog', { name: /Cancelar este convite/ })).last();
-    await r.click(cancela.getByRole('button', { name: 'Cancelar convite' }), 'Confirme. O link que ela recebeu para de funcionar.');
     await bia.waitFor({ state: 'detached' });
+    await r.say('Pronto. O convite sumiu da lista, e o link que ela recebeu não funciona mais.', {
+      point: [[p.getByText(/pessoas em Boca/).first(), 'sumiu da lista']],
+    });
 
     // Você e o último Administrador
     await r.click(row('equipe.boca@').getByRole('button').first(), 'E a sua própria conta? Clique no seu nome.');

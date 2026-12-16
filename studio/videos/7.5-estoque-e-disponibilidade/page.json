@@ -1,0 +1,30 @@
+{
+  "resumo": "O que a loja mostra sobre o estoque hoje: Consultar disponibilidade, Não fabricado, e como ocultar uma medida que acabou por um tempo sem apagar nada.",
+  "passos": [
+    "Na loja, a grade de medidas mostra Consultar disponibilidade nas medidas que existem e Não fabricado nas que não existem.",
+    "No painel, abra o produto e clique na aba Estoque: ela mostra que o estoque não é contado para este produto.",
+    "Na aba Variantes, as casas vazias da grade são as medidas que não existem. Elas ficam em Combinações ausentes.",
+    "Para tirar uma medida da loja por um tempo, marque a medida na lista de variantes e clique em Ocultar ou mostrar. Ela ganha a etiqueta oculta.",
+    "Clique em Salvar. Na loja, a medida aparece riscada e o cliente não consegue pedir.",
+    "Quando a medida voltar, marque de novo, clique em Ocultar ou mostrar e salve."
+  ],
+  "dicas": [
+    "Oculte em vez de apagar: a medida guarda o código, as fotos e tudo o que você preencheu.",
+    "Como o site não conta o estoque, confirme a disponibilidade na resposta do orçamento.",
+    "Se um dia quiserem mostrar Em estoque e Poucas unidades, peça para a equipe da Webbuildr ligar a contagem do estoque."
+  ],
+  "perguntas": [
+    {
+      "p": "O cliente vê quantas peças tem na loja?",
+      "r": "Hoje não. O site da Boca não conta o estoque, então mostra Consultar disponibilidade e vocês confirmam no orçamento."
+    },
+    {
+      "p": "Qual a diferença entre ocultar e remover uma medida?",
+      "r": "Ocultar tira a medida da loja por um tempo e guarda tudo. Remover apaga a variante; ela vai para Combinações ausentes e precisa ser preenchida de novo se voltar."
+    },
+    {
+      "p": "Dá para mostrar Em estoque e Poucas unidades?",
+      "r": "Dá, quando a contagem do estoque estiver ligada. Aí vocês lançam as quantidades de cada loja, Itaipu e Piratininga, e a loja mostra sozinha."
+    }
+  ]
+}

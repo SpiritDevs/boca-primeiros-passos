@@ -1,0 +1,21 @@
+{
+  "resumo": "A seção \"Compre por categoria\" da página inicial tem atalhos para as categorias da loja. Este vídeo mostra como abrir o painel dos atalhos, mudar a ordem tocando na alça e escolher o layout. Mudar um atalho não muda a categoria da loja.",
+  "passos": [
+    "No editor, na página Início, clique no título \"Compre por categoria\" para selecionar a seção.",
+    "Na barra da seção, clique em \"Editar\".",
+    "Na lista \"Itens\", veja cada atalho com a foto, o nome e quantos produtos a categoria tem.",
+    "Para mudar a ordem, arraste pela alça ou toque nela e escolha a posição em \"Escolha uma posição\".",
+    "À direita, em \"Layout\", escolha o \"Estilo da imagem\", \"Carrossel\" ou \"Grade\" e os \"Itens por linha\" no computador e no celular.",
+    "Clique em \"Concluído\" e publique a página para os atalhos mudarem no site."
+  ],
+  "dicas": [
+    "Deixe na frente as categorias que mais vendem no balcão. No celular aparecem três de cada vez, então as primeiras contam mais.",
+    "Mudar o nome ou a foto de um atalho muda só o atalho. Para mudar a categoria da loja, use Comércio › Produtos › Categorias.",
+    "\"Adicionar itens\" põe uma categoria nova nos atalhos. Use para destacar uma linha nova de produtos."
+  ],
+  "perguntas": [
+    { "p": "Troquei a foto do atalho. A categoria da loja mudou também?", "r": "Não. O painel dos atalhos muda só o atalho da página inicial. A categoria da loja continua igual." },
+    { "p": "O que é o link personalizado que aparece em Máquinas?", "r": "É um atalho que leva para uma página escolhida, em vez de uma categoria da loja. Por isso ele não mostra quantos produtos tem." },
+    { "p": "Mudei a ordem e o site não mudou. O que faltou?", "r": "Faltou publicar a página Início. Mudanças nos atalhos esperam o \"Publicar\", como qualquer mudança de página." }
+  ]
+}

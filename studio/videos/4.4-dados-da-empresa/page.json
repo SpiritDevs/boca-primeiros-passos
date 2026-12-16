@@ -1,0 +1,22 @@
+{
+  "resumo": "Onde ficam o telefone, o endereço, o WhatsApp e os horários da Boca: em \"Dados da empresa\", nas configurações da loja e nas páginas de cada loja. Saber onde cada um fica evita que o cliente ligue para um número antigo.",
+  "passos": [
+    "Clique na engrenagem, no canto de baixo do painel, para abrir as \"Configurações\".",
+    "Em \"Site\", abra \"Dados da empresa\": \"Nome do site\", \"Endereço\", \"Link de como chegar\", \"Telefone\", \"Telefone (para ligar com um toque)\", \"E-mail\" e \"Slogan\".",
+    "As mudanças se salvam sozinhas e entram no ar quando você publica.",
+    "Em \"Comércio\" › \"Configurações\" › \"Geral\", o quadro \"Loja\" repete esses dados. Para mudar, mude em \"Dados da empresa\".",
+    "O número de WhatsApp dos orçamentos fica em \"Comércio\" › \"Configurações\" › \"Pagamentos\" (vídeo 6.2).",
+    "O horário de retirada de cada loja fica em \"Comércio\" › \"Configurações\" › \"Locais\" (vídeo 6.3).",
+    "No editor, as páginas \"Loja Itaipu\" e \"Loja Piratininga\" têm o próprio cartão com endereço, horário, telefone e WhatsApp, e a seção \"Horário de funcionamento\". Mude clicando nos textos."
+  ],
+  "dicas": [
+    "Mudou um telefone ou um horário? Faça a ronda no mesmo dia: \"Dados da empresa\", a página de cada loja (cartão e seção de horário) e os \"Locais\" do Comércio.",
+    "No \"Telefone (para ligar com um toque)\", use só números com DDD. É ele que faz o celular do cliente discar sozinho.",
+    "Feriado ou horário de fim de ano? Avise na seção \"Horário de funcionamento\" das duas lojas, na linha de observação."
+  ],
+  "perguntas": [
+    { "p": "Mudei o telefone em Dados da empresa e a página da loja continua com o antigo. Por quê?", "r": "Porque o cartão da página da loja tem o próprio texto. Abra a página da loja no editor, clique no telefone e troque. Depois publique a página." },
+    { "p": "Onde troco o número de WhatsApp?", "r": "O número que recebe os orçamentos fica em Comércio › Configurações › Pagamentos. O botão \"Fale pelo WhatsApp\" do alto do site é um link do cabeçalho, e o das páginas das lojas fica no cartão de cada loja." },
+    { "p": "Para que serve o Link de como chegar?", "r": "É o link do Google Maps que abre o caminho até a loja. Copie o link da Boca no Google Maps e cole nesse campo." }
+  ]
+}
