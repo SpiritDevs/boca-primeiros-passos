@@ -2,7 +2,7 @@
 // created as a draft; description; No site › Publicado › Salvar (live without Publicar); then the shop page.
 // The product stays for 7.3/7.4 and is deleted at the end of module 7.
 import { defineVideo, type Rec } from '../../lib/rec';
-import { hideStrayEnglish, noTour, productsNamed, quietTours, sheet, storeOps } from '../_m7-lib/helpers';
+import { noTour, productsNamed, quietTours, sheet, storeOps } from '../_m7-lib/helpers';
 
 export const ARRUELA = 'Arruela lisa zincada 1/4" (pacote c/ 100)';
 
@@ -15,7 +15,6 @@ export default defineVideo({
   tip: 'Escreva o nome do jeito que o cliente pede no balcão: o que é, o acabamento, a medida e a embalagem. Assim ele acha o produto na busca do site e no Google.',
   async run(r) {
     await quietTours(r);
-    await hideStrayEnglish(r, ['Add', 'GST 10%']);
     // A clean start: no copy of this example product left from an earlier take.
     for (const old of await productsNamed(r, ARRUELA)) await storeOps(r, [{ op: 'product.delete', productId: old.id }]);
     await film(r);

@@ -25,6 +25,14 @@ async function restoreMenu(r: Rec) {
     await ops(r, [{ op: 'section.set', docId: 'globals', sectionId: 's_header', path: 'departments', value: want }]);
 }
 
+/** The local builder is a Vite dev server, and other people edit its files while we film: each change reloads the
+ * editor and closes the mega menu mid-take. Keep Vite's reload socket (ws://host/?token=…) open but silent in this
+ * browser only. The editor's own live sync (/admin/ws…) is untouched. */
+export async function noDevReloads(r: Rec) {
+  const port = new URL(r.cfg.adminBase).port;
+  await r.context.routeWebSocket((u) => u.port === port && !u.pathname.startsWith('/admin'), () => {});
+}
+
 export default defineVideo({
   id: '5.3',
   slug: 'montar-um-submenu',
@@ -36,6 +44,7 @@ export default defineVideo({
     const p = r.page;
     await morePrivacy(r);
     await quietTours(r);
+    await noDevReloads(r);
     await restoreMenu(r);
     await r.open('/store/edit');
     await clean(p);
@@ -65,7 +74,20 @@ export default defineVideo({
         [dep('Ferragens'), 'clica em Ferragens'],
       ],
     });
-    await r.click(dep('Ferragens'), 'Clique em Ferragens.');
+    // Selecting a department also opens its "Editar departamento" sheet, whose photo field is still labelled in
+    // English ("Product photo"); this video doesn't need it, so it is closed in the same step.
+    await r.act(
+      async () => {
+        await dep('Ferragens').click();
+        const sheet = p.getByRole('complementary', { name: 'Editar departamento' });
+        await sheet.waitFor();
+        await sheet.getByRole('button', { name: 'Fechar detalhes' }).click();
+        await sheet.waitFor({ state: 'hidden' });
+        await p.waitForTimeout(400);
+      },
+      'Clique em Ferragens.',
+      { target: dep('Ferragens') },
+    );
     await r.wait(600);
     const reg = d.getByRole('region', { name: 'Ferragens' });
     await r.say('Do lado aparece Monte seu submenu. Enquanto ele estiver vazio, Ferragens continua levando direto para a página.', {
@@ -138,12 +160,9 @@ export default defineVideo({
     const pick = p.getByRole('dialog', { name: 'Escolher produtos' });
     await pick.waitFor();
     await r.wait(600);
-    await r.click(
-      pick.getByRole('button', { name: /^Coleções/ }),
-      'Dá para marcar produto por produto. Mas é mais prático usar uma coleção. Clique em Coleções.',
-    );
+    await r.click(pick.getByRole('button', { name: /^Coleções/ }), 'Clique em Coleções.');
     await r.wait(600);
-    await r.say('Ligados a uma coleção, os destaques se atualizam sozinhos quando a coleção muda.', {
+    await r.say('Dá para marcar produto por produto, mas com uma coleção é mais prático: os destaques se atualizam sozinhos quando a coleção muda.', {
       point: [[pick.getByText(/atualizar estes produtos automaticamente/), 'se atualizam sozinhos']],
     });
     await r.click(pick.getByRole('button', { name: /^Ferragens \d+ em estoque/ }), 'Escolha Ferragens.');

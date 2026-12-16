@@ -2,7 +2,7 @@
 // disponibilidade"; "Não fabricado" for sizes that aren't made; hiding a size for a while with "Ocultar ou mostrar"
 // (filmed on the real Parafuso Chipboard and shown again before the end).
 import { defineVideo, type Rec } from '../../lib/rec';
-import { api, hideStrayEnglish, noTour, quietTours, sheet, storeOps } from '../_m7-lib/helpers';
+import { api, noTour, quietTours, sheet, storeOps } from '../_m7-lib/helpers';
 
 const CHIP = 'prod_88c2c9779eef';
 const SIZE = '10 mm × 3 mm';
@@ -16,7 +16,6 @@ export default defineVideo({
   tip: 'Acabou uma medida e o fornecedor demora? Oculte a medida em vez de apagar. Quando o pacote chegar, é só mostrar de novo, e o produto continua igualzinho.',
   async run(r) {
     await quietTours(r);
-    await hideStrayEnglish(r, ['GST 10%']);
     await unhideAll(r);
     try {
       await film(r);

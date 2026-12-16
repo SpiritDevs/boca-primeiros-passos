@@ -1,0 +1,32 @@
+{
+  "resumo": "Um pop-up é uma janela que abre por cima do site, boa para avisar de um horário diferente ou de uma promoção. Você escolhe quando ele abre, quantas vezes a mesma pessoa vê e até que dia ele aparece.",
+  "passos": [
+    "No editor, em Páginas, desça até Pop-ups e clique no mais (Novo pop-up).",
+    "Escolha o desenho: Oferta (imagem e texto), Aviso (só texto) ou Cartaz (só uma imagem). Troque os textos de exemplo clicando neles no pop-up.",
+    "Na lista, abra os três pontinhos do pop-up e escolha Configurações do pop-up. A aba Aparece em abre.",
+    "Em Nome, escreva um nome para a equipe achar depois.",
+    "Ligue Abrir em todas as páginas. Se aparecer a pergunta sobre o aviso de cookies, clique em Adicionar o aviso.",
+    "Em Abre, escolha quando ele aparece (por exemplo, Após alguns segundos). Em Frequência, escolha Uma vez por visita.",
+    "Em Até, coloque o último dia do aviso ou da promoção.",
+    "Clique em Publicar pop-up. Para tirar antes da data, use os três pontinhos › Excluir pop-up: ele sai do site quando você publicar tudo."
+  ],
+  "dicas": [
+    "Coloque sempre uma data em Até. No dia seguinte o pop-up para de abrir sozinho, mesmo que ninguém lembre.",
+    "Ao sair só funciona no computador. No celular, use Após alguns segundos ou Ao rolar a página.",
+    "Um pop-up de cada vez. Dois avisos seguidos fazem o cliente fechar tudo sem ler."
+  ],
+  "perguntas": [
+    {
+      "p": "Por que apareceu um aviso de cookies no site?",
+      "r": "Para lembrar quem já viu o pop-up, o site precisa da permissão do cliente. Só a frequência Toda vez dispensa o aviso. Quem recusar os cookies não vê o pop-up abrir sozinho, mas o resto do site funciona igual."
+    },
+    {
+      "p": "O pop-up aparece no celular?",
+      "r": "Aparece, como uma janela que sobe da parte de baixo da tela. Só a opção Ao sair não funciona no celular, porque o celular não avisa quando a pessoa vai sair."
+    },
+    {
+      "p": "Posso fazer o pop-up abrir só numa página, como a de Ofertas?",
+      "r": "Pode. Nas configurações da página, na aba Pop-up, escolha qual pop-up abre ali. Também dá para abrir o pop-up por um botão: em Leva a, escolha Pop-up."
+    }
+  ]
+}

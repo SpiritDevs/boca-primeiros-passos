@@ -1,0 +1,31 @@
+{
+  "resumo": "Na loja, cada categoria tem filtros do lado esquerdo, como Comprimento e Diâmetro, que saem das opções dos produtos. Neste vídeo você vê como o cliente usa os filtros, por que os nomes das opções precisam ser sempre iguais e como escolher quais filtros aparecem em cada categoria.",
+  "passos": [
+    "Na loja, abra uma categoria (por exemplo, Parafusos) e veja os filtros do lado esquerdo.",
+    "Marque uma medida, como 10 mm: a lista mostra só os produtos com essa medida. Para voltar, toque no X ou em Limpar tudo.",
+    "No painel, abra Comércio › Produtos › Categorias e clique na categoria.",
+    "Desça até Filtros. Vazio quer dizer que a loja mostra todos os filtros que os produtos têm.",
+    "Para escolher, clique em Adicionar um filtro e marque os que quer, na ordem em que devem aparecer.",
+    "Arraste um filtro para mudar a ordem.",
+    "Clique em Salvar. A mudança entra no ar na hora, sem publicar o site. Para desistir, clique em Cancelar."
+  ],
+  "dicas": [
+    "Use sempre os mesmos nomes de opção: Comprimento, Diâmetro, Embalagem. Um nome diferente vira um filtro a mais, e o cliente não acha a medida.",
+    "Ponha primeiro o filtro que o cliente mais usa. Em parafusos, quase sempre é o comprimento.",
+    "Escreva as medidas do mesmo jeito em todos os produtos, como 10 mm. Assim elas caem juntas no filtro."
+  ],
+  "perguntas": [
+    {
+      "p": "Por que aparece um filtro com nome estranho, como Medida ou Faixa?",
+      "r": "Porque algum produto usa esse nome de opção. Abra o produto e troque o nome da opção pelo que os outros usam, como Comprimento ou Diâmetro. Ou escolha na categoria só os filtros que você quer mostrar."
+    },
+    {
+      "p": "Preciso publicar o site depois de mudar os filtros?",
+      "r": "Não. Os filtros da categoria entram no ar assim que você clica em Salvar."
+    },
+    {
+      "p": "Posso ter filtros diferentes em cada categoria?",
+      "r": "Pode. Cada categoria tem a sua lista em Filtros. Em Buchas, por exemplo, Diâmetro e Embalagem podem vir primeiro."
+    }
+  ]
+}

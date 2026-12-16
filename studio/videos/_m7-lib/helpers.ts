@@ -31,42 +31,6 @@ export async function css(r: Rec, rules: string) {
   });
 }
 
-/**
- * Hides (visibility: hidden, so nothing moves) elements whose own text is one of these leftover English hints.
- * Each is logged in wb-tut/ENGLISH-SEEN.md; the builder fix is for the coordinator, this keeps it off the video.
- */
-export async function hideStrayEnglish(r: Rec, extra: (string | RegExp)[] = []) {
-  const list: (string | RegExp)[] = [
-    'the first is the main picture',
-    'Prices',
-    'Write',
-    /^\d+ new$/,
-    /^\d+ selected$/,
-    /^\d+ products?$/,
-    ...extra,
-  ];
-  const src = list.map((x) => (typeof x === 'string' ? { s: x } : { re: x.source, f: x.flags }));
-  await r.context.addInitScript({
-    content: `(() => {
-      const pats = ${JSON.stringify(src)}.map((p) => p.s !== undefined ? ((t) => t === p.s) : ((re) => (t) => re.test(t))(new RegExp(p.re, p.f)));
-      const own = (el) => { let t = ''; for (const n of el.childNodes) if (n.nodeType === 3) t += n.nodeValue; return t.trim(); };
-      const scan = () => {
-        if (!document.body) return;
-        const all = document.body.querySelectorAll('*');
-        for (const el of all) {
-          if (el.children.length > 2) continue;
-          const t = own(el) || (el.children.length === 0 ? '' : (el.textContent || '').trim());
-          if (t && t.length < 60 && pats.some((m) => m(t))) el.style.setProperty('visibility', 'hidden', 'important');
-        }
-      };
-      let queued = false;
-      const kick = () => { if (queued) return; queued = true; requestAnimationFrame(() => { queued = false; scan(); }); };
-      const start = () => { scan(); new MutationObserver(kick).observe(document.body, { childList: true, subtree: true, characterData: true }); };
-      if (document.body) start(); else document.addEventListener('DOMContentLoaded', start);
-    })();`,
-  });
-}
-
 /** Closes a tour card ("Agora não") if one shows anyway. */
 export async function noTour(p: Page) {
   const later = p.getByRole('button', { name: 'Agora não' });

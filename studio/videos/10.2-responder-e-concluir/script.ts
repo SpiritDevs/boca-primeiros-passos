@@ -41,12 +41,16 @@ export default defineVideo({
       point: [[sheet.getByText('(21) 99999-0001', { exact: true }), 'o número que ela deixou']],
     });
     const note = sheet.getByPlaceholder('Adicione uma nota visível só para a equipe');
-    await r.scroll(note, 'Para isso, desça até Notas.', { align: 0.45 });
+    // High enough that "Adicionar observação" stays above the sheet's sticky Responder bar once the note grows.
+    await r.scroll(note, 'Para isso, desça até Notas.', { align: 0.2 });
     await r.type(
       note,
       'Respondi pelo WhatsApp. Separei 200 sextavados inox 1/4 x 2 em Itaipu, ela retira na sexta.',
       'Escreva o que você combinou com a cliente. A nota fica só para a equipe: a cliente nunca vê.',
     );
+    // The note grew while typing and pushed the button under the sticky Responder bar: bring it back into view.
+    await sheet.getByRole('button', { name: 'Adicionar observação' }).evaluate((el) => el.scrollIntoView({ block: 'center' }));
+    await r.wait(400);
     await r.click(sheet.getByRole('button', { name: 'Adicionar observação' }), 'Toque em Adicionar observação.');
     const saved = sheet.locator('li').filter({ hasText: 'Respondi pelo WhatsApp' }).first();
     await r.say('Pronto. A nota fica registrada com quem escreveu e quando. Se a Ana ligar, quem atender já sabe o que foi combinado.', {

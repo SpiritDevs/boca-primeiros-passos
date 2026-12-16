@@ -31,10 +31,11 @@ export default defineVideo({
     });
     const pack = main.getByRole('link', { name: /^Embalar 1 pedido/ });
     const quotes = main.getByRole('link', { name: /^Orçamentos esperando por você/ });
-    await r.say('Hoje tem um pedido para embalar na Loja Itaipu e um orçamento esperando resposta. Outro já está com o cliente.', {
+    await r.say('Aqui aparecem os pedidos para embalar e os orçamentos que esperam por vocês, cada um com a quantidade.', {
       point: [
-        [pack, 'um pedido para embalar'],
-        [quotes, 'um orçamento esperando'],
+        [pack, 'os pedidos para embalar'],
+        [quotes, 'os orçamentos'],
+        [quotes.getByText(/^\d+$/).first(), 'a quantidade'],
       ],
     });
     await r.say('Clique numa linha e você vai direto para a lista certa, sem procurar.', {

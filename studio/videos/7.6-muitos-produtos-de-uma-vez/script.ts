@@ -2,7 +2,7 @@
 // "Conferir com uma simulação", Importar), then the Editor em massa (Custo for several sizes, Salvar).
 // The CSV (wb-tut/m7/upload/produtos-novos.csv) makes 3 draft products; they are deleted before and after the take.
 import { defineVideo, type Rec } from '../../lib/rec';
-import { api, hideStrayEnglish, noTour, quietTours, sheet, storeOps } from '../_m7-lib/helpers';
+import { api, noTour, quietTours, sheet, storeOps } from '../_m7-lib/helpers';
 
 const CSV = '/Users/coreybaines/wb-tut/m7/upload/produtos-novos.csv';
 const NAMES = ['Porca sextavada inox A2', 'Arruela de pressão zincada', 'Parafuso Allen sem cabeça inox'];
@@ -17,7 +17,6 @@ export default defineVideo({
   tip: 'Antes de importar uma planilha grande, exporte os produtos e guarde o arquivo. Se algo sair errado, vocês têm uma cópia de como tudo estava.',
   async run(r) {
     await quietTours(r);
-    await hideStrayEnglish(r, ['GST 10%']);
     await removeImported(r);
     try {
       await film(r);

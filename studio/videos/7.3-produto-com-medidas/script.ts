@@ -3,7 +3,7 @@
 // "Grade de medidas" selector, removing sizes that aren't made, "Combinações ausentes", "+ Adicionar", same names.
 // The example product stays (as a draft) for 7.5 and is deleted at the end of module 7.
 import { defineVideo, type Rec } from '../../lib/rec';
-import { hideStrayEnglish, noTour, productsNamed, quietTours, sheet, storeOps } from '../_m7-lib/helpers';
+import { noTour, productsNamed, quietTours, sheet, storeOps } from '../_m7-lib/helpers';
 
 export const EXEMPLO = 'Parafuso sextavado inox (exemplo)';
 
@@ -16,7 +16,6 @@ export default defineVideo({
   tip: 'Separe as medidas com ponto e vírgula e deixe a vírgula do número, como 4,2. E use sempre os mesmos nomes, Comprimento, Diâmetro, Espessura, em todos os produtos, para os filtros da loja juntarem tudo.',
   async run(r) {
     await quietTours(r);
-    await hideStrayEnglish(r, ['Add', 'GST 10%']);
     for (const old of await productsNamed(r, EXEMPLO)) await storeOps(r, [{ op: 'product.delete', productId: old.id }]);
     await film(r);
   },

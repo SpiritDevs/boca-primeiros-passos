@@ -3,7 +3,7 @@
 // The camera itself can't be filmed: the file chooser gets a real Boca washer photo.
 import { devices } from 'playwright';
 import { defineVideo, type Rec } from '../../lib/rec';
-import { hideStrayEnglish, noTour, productsNamed, quietTours, sheet, storeOps } from '../_m7-lib/helpers';
+import { noTour, productsNamed, quietTours, sheet, storeOps } from '../_m7-lib/helpers';
 
 const ARRUELA = 'Arruela lisa zincada 1/4" (pacote c/ 100)';
 const PHOTOS = '/Users/coreybaines/wb-tut/m7/upload';
@@ -17,7 +17,6 @@ export default defineVideo({
   tip: 'Separe um cantinho da loja para fotos: uma folha branca, uma régua e luz da janela. Fotografe as peças novas assim que chegarem, antes de ir para a prateleira.',
   async run(r) {
     await quietTours(r);
-    await hideStrayEnglish(r, ['Add', 'GST 10%']);
     const [prod] = await productsNamed(r, ARRUELA);
     if (!prod) throw new Error(`Run 7.2 first: "${ARRUELA}" is missing`);
     // Start without photos (an earlier take may have saved some).

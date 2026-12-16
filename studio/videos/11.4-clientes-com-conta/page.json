@@ -1,0 +1,31 @@
+{
+  "resumo": "Clientes podem ter uma conta no site da Boca para guardar listas e acompanhar pedidos. Veja onde essas contas ficam no painel, como suspender e devolver o acesso de um cliente e como fazer uma página só para clientes com conta.",
+  "passos": [
+    "No site, os clientes entram por Entrar, no alto da página, e criam a conta.",
+    "No painel, abra Complementos › Membros para ver a lista de clientes com conta.",
+    "Para chamar um cliente por e-mail, use Convidar.",
+    "Para ver quem espera aprovação, clique no ícone dos filtros, em Status e em Aguardando aprovação.",
+    "Clique no cliente para abrir a ficha: nome, e-mail e CPF ou CNPJ.",
+    "Para bloquear, clique em Suspender e confirme. Para devolver o acesso, clique em Restaurar.",
+    "Para uma página só de clientes, abra Configurações da página › Quem pode abrir esta página › Acesso para e escolha Clientes. Depois, publique a página."
+  ],
+  "dicas": [
+    "Em Membros › Configurações › Textos que os visitantes veem, escreva cliente e clientes. Assim o site e o painel falam de clientes, e não de membros.",
+    "Suspender não apaga nada: o cliente só deixa de entrar até você restaurar.",
+    "Uma página só para clientes é boa para condições especiais de quem compra sempre."
+  ],
+  "perguntas": [
+    {
+      "p": "O cliente precisa de conta para pedir orçamento?",
+      "r": "Não. Qualquer pessoa pede orçamento pelo carrinho ou pelo WhatsApp. A conta é para quem quer guardar listas e acompanhar os pedidos."
+    },
+    {
+      "p": "Suspendi um cliente sem querer. E agora?",
+      "r": "Abra a ficha dele em Membros e clique em Restaurar. Ele volta a entrar na hora, com tudo como estava."
+    },
+    {
+      "p": "Mudei Acesso para Clientes e a página continua aberta. Por quê?",
+      "r": "Como toda página, a mudança só vale no site depois de publicar. Clique em Publicar página."
+    }
+  ]
+}

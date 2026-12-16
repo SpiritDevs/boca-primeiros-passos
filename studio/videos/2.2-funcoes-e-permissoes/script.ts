@@ -4,7 +4,7 @@
 // Colaborador afterwards; the example people are removed when module 2/11/12 videos are done.
 import { defineVideo } from '../../lib/rec';
 import { morePrivacy, quietTours } from '../_m1-lib/helpers';
-import { PEOPLE, setSiteRole, signInAs, use } from '../_m12-lib/helpers';
+import { PEOPLE, ensureBeatrizInvite, ensurePerson, signInAs, use } from '../_m12-lib/helpers';
 
 export default defineVideo({
   id: '2.2',
@@ -17,7 +17,9 @@ export default defineVideo({
     const p = r.page;
     await morePrivacy(r);
     await quietTours(r, 'off');
-    await setSiteRole(r, PEOPLE.funcionario.id, 'editor');
+    // Off camera: Funcionário Exemplo an active Editor and Beatriz's invite pending (both removed after module 2).
+    await ensurePerson(r, PEOPLE.funcionario, 'editor');
+    await ensureBeatrizInvite(r);
     const admin = { context: r.context, page: r.page };
     // His browser, signed in off camera before the first step.
     const fe = await signInAs(r, PEOPLE.funcionario.email);

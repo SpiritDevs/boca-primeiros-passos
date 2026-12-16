@@ -90,6 +90,18 @@ export async function ensurePerson(r: Rec, who: { email: string; name: string },
   return u.id;
 }
 
+/** Beatriz Exemplo's pending Colaborador invite (from video 2.1), made again off camera if a later video cancelled it. */
+export async function ensureBeatrizInvite(r: Rec) {
+  if ((await people(r)).some((u) => u.email === PEOPLE.beatriz.email)) return;
+  await api(r, 'POST', `/admin/api/orgs/${ORG}/invites`, {
+    email: PEOPLE.beatriz.email,
+    name: PEOPLE.beatriz.name,
+    orgRole: 'member',
+    language: 'pt-BR',
+    projects: [{ projectId: PROJECT, roleId: 'contributor', permissions: ROLE_PERMISSIONS.contributor }],
+  });
+}
+
 type Session = { context: BrowserContext; page: Page };
 
 /** Make the recorder's "network quiet" wait follow another context. */

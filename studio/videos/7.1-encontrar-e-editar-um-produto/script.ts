@@ -1,7 +1,7 @@
 // 7.1 Encontrar e editar um produto. Comércio › Produtos: the list, filters, search by SKU and name, the product
 // sheet and its tabs, then a small edit (Resumo curto) that is saved and undone with "Desfazer".
 import { defineVideo, type Rec } from '../../lib/rec';
-import { api, hideStrayEnglish, noTour, quietTours, sheet, storeOps } from '../_m7-lib/helpers';
+import { api, noTour, quietTours, sheet, storeOps } from '../_m7-lib/helpers';
 
 const CHIP = 'prod_88c2c9779eef';
 
@@ -14,7 +14,6 @@ export default defineVideo({
   tip: 'Escreva o resumo curto dos produtos que mais saem. Uma frase com o uso e as medidas, como "para MDF, de 3 a 6 milímetros", ajuda o cliente a escolher sem precisar ligar.',
   async run(r) {
     await quietTours(r);
-    await hideStrayEnglish(r);
 
     // The summary starts empty, as on the real site.
     const before = await api(r, 'GET', `/admin/api/commerce/products/${CHIP}`);

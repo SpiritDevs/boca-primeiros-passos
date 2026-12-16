@@ -2,7 +2,7 @@
 // Organizar card (Marca, Tags), adding the tag "inox" to the 7.3 example, filtering by tag, the list's "Organizar"
 // dialog (shown, not saved) and "Alterar status" on the two example products. No real product is changed.
 import { defineVideo, type Rec } from '../../lib/rec';
-import { hideStrayEnglish, noTour, productsNamed, quietTours, storeOps } from '../_m7-lib/helpers';
+import { noTour, productsNamed, quietTours, storeOps } from '../_m7-lib/helpers';
 
 const EXEMPLO = 'Parafuso sextavado inox (exemplo)';
 const ARRUELA = 'Arruela lisa zincada 1/4" (pacote c/ 100)';
@@ -16,7 +16,6 @@ export default defineVideo({
   tip: 'Combinem uma lista curta de tags e usem sempre as mesmas palavras: inox, zincado, galvanizado, bicromatizado. Com a lista fixa, o filtro acha tudo e ninguém cria "Inox" e "inox" separados.',
   async run(r) {
     await quietTours(r);
-    await hideStrayEnglish(r, ['GST 10%', 'Kept for orders']);
     const [ex] = await productsNamed(r, EXEMPLO);
     const [arr] = await productsNamed(r, ARRUELA);
     if (!ex || !arr) throw new Error('Run 7.2 and 7.3 first: the example products are missing');
@@ -110,10 +109,10 @@ async function film(r: Rec) {
   await r.click(exRow.getByRole('checkbox'), 'Aqui, os dois de exemplo.');
   await r.click(p.getByRole('button', { name: 'Organizar', exact: true }), 'Na barra de baixo, Organizar…');
   const o = p.getByRole('dialog').last();
-  await r.say('serve para pôr numa coleção, adicionar ou tirar tags, ou trocar a marca de todos os marcados de uma vez.', {
+  await r.say('serve para pôr numa coleção, adicionar ou tirar etiquetas, ou trocar a marca de todos os marcados de uma vez.', {
     point: [
       [o.getByText('Coleção', { exact: true }), 'numa coleção'],
-      [o.getByText('Tags', { exact: true }), 'tags'],
+      [o.getByText('Etiquetas', { exact: true }), 'etiquetas'],
       [o.getByText('Marca', { exact: true }), 'a marca'],
     ],
   });
