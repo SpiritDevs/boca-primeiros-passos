@@ -199,3 +199,11 @@ export async function clean(p: Page) {
     if (!hit) break;
   }
 }
+
+/** The local builder is a Vite dev server, and other people edit its files while we film: each change reloads the
+ * editor and closes open panels mid-take. Keep Vite's reload socket (ws://host/?token=…) open but silent in this
+ * browser only; the editor's own live sync (/admin/ws…) is untouched. Call before the first r.open(). */
+export async function noDevReloads(r: Rec) {
+  const port = new URL(r.cfg.adminBase).port;
+  await r.context.routeWebSocket((u) => u.port === port && !u.pathname.startsWith('/admin'), () => {});
+}

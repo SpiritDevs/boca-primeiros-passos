@@ -2,7 +2,7 @@
 // and 4.3 (4.3 deletes it). Each take starts by removing the page from an earlier take.
 import { defineVideo } from '../../lib/rec';
 import { morePrivacy, quietTours } from '../_m1-lib/helpers';
-import { EXAMPLE_TITLE, clean, removeExample } from '../_m45-lib/helpers';
+import { clean, EXAMPLE_TITLE, noDevReloads, removeExample } from '../_m45-lib/helpers';
 
 export default defineVideo({
   id: '4.1',
@@ -15,6 +15,7 @@ export default defineVideo({
     const p = r.page;
     await morePrivacy(r);
     await quietTours(r);
+    await noDevReloads(r);
     await removeExample(r);
     await r.open('/store/edit');
     await clean(p);

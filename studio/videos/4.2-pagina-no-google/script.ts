@@ -2,7 +2,7 @@
 // one section of text and no SEO), then published with "Só esta página" so 4.3 starts from a live page.
 import { defineVideo } from '../../lib/rec';
 import { morePrivacy, quietTours } from '../_m1-lib/helpers';
-import { EXAMPLE_TITLE, clean, ensureExample, removeExample } from '../_m45-lib/helpers';
+import { clean, ensureExample, EXAMPLE_TITLE, noDevReloads, removeExample } from '../_m45-lib/helpers';
 
 export default defineVideo({
   id: '4.2',
@@ -15,6 +15,7 @@ export default defineVideo({
     const p = r.page;
     await morePrivacy(r);
     await quietTours(r);
+    await noDevReloads(r);
     await removeExample(r);
     const id = await ensureExample(r, { seo: null });
     await r.open(`/store/edit?doc=${id}`);
@@ -93,11 +94,16 @@ export default defineVideo({
       { target: kw, press: false },
     );
     await r.say('Depois de publicar, o editor dá uma nota para ela: se essa busca aparece no título, na descrição e no texto da página.', {
-      point: [[insp.getByRole('button', { name: /palavra-chave principal\. Detalhes/ }), 'dá uma nota']],
+      point: [
+        [p.getByText('Palavra-chave principal', { exact: true }).first(), 'dá uma nota'],
+        [p.getByText('Título de busca', { exact: true }).first(), 'no título'],
+        [p.getByText('Descrição para buscas', { exact: true }).first(), 'na descrição'],
+        [p.getByText('Texto de abertura', { exact: true }).first(), 'no texto da página'],
+      ],
     });
 
     // Share image
-    const pick = insp.getByRole('button', { name: /No image/ });
+    const pick = insp.getByRole('button', { name: /Sem imagem/ });
     await r.scroll(pick, 'Mais embaixo fica a Imagem de compartilhamento.', { align: 0.45, point: [[insp.getByText('Imagem de compartilhamento', { exact: true }), 'Imagem de compartilhamento']] });
     await r.click(pick, 'É a foto que aparece quando alguém manda o link no WhatsApp ou no Facebook. Clique para escolher.');
     await r.wait(800);
@@ -140,7 +146,7 @@ export default defineVideo({
     await r.act(
       async () => {
         await publish.click();
-        await banner.getByRole('button', { name: /^Publicado/ }).first().waitFor({ timeout: 60_000 });
+        await banner.getByRole('button', { name: /Página · Publicado/ }).first().waitFor({ timeout: 60_000 });
         await p.waitForTimeout(1500);
         await clean(p);
         await p.mouse.move(560, 28);
@@ -149,7 +155,7 @@ export default defineVideo({
       { target: publish },
     );
     await r.say('Pronto, publicada. O Google lê a página de novo na próxima visita dele, o que pode levar alguns dias. No próximo vídeo, a gente muda o endereço desta página.', {
-      point: [[banner.getByRole('button', { name: /^Publicado/ }).first(), 'publicada']],
+      point: [[banner.getByRole('button', { name: /Página · Publicado/ }).first(), 'publicada']],
     });
   },
 });

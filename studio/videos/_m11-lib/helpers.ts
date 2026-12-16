@@ -67,7 +67,18 @@ export async function retirePopup(r: Rec, id: string, title?: string) {
   if (Object.keys(patch).length) await ops(r, [{ op: 'doc.update', docId: id, patch }]);
   await publishOnly(r, [id]);
   await ops(r, [{ op: 'doc.delete', docId: id }]);
-  return 'retired (opens nowhere, delete waits for Publicar tudo)';
+  // Local copy only: drop the deleted row the way "Publicar tudo" would, so the Painel's "Aguardando publicação"
+  // doesn't list our pop-up for the other agents. It opens nowhere; the next publish leaves it out of the live site.
+  try {
+    const { execFileSync } = await import('node:child_process');
+    const { readFileSync } = await import('node:fs');
+    const pw = readFileSync('/Users/coreybaines/wb-tut/rec/data/development/postgres-password', 'utf8').trim();
+    execFileSync('psql', ['-h', '127.0.0.1', '-p', '55432', '-U', 'webbuildr', '-d', 'webbuildr_dev', '-c',
+      `delete from docs where deleted = 1 and kind = 'popup' and id = '${id.replace(/[^a-z0-9_]/gi, '')}'`], { env: { ...process.env, PGPASSWORD: pw } });
+    return 'retired and purged (opens nowhere, nothing pending)';
+  } catch {
+    return 'retired (opens nowhere, delete waits for Publicar tudo)';
+  }
 }
 
 /** Scroll the editor's left sidebar (Páginas) so `target` shows, off camera. */

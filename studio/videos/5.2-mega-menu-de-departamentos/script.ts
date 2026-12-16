@@ -3,7 +3,7 @@
 // The header must end exactly as it started: the run compares it and fails otherwise.
 import { defineVideo } from '../../lib/rec';
 import { morePrivacy, quietTours } from '../_m1-lib/helpers';
-import { clean, publishDocs, siteDiff, state } from '../_m45-lib/helpers';
+import { clean, noDevReloads, publishDocs, siteDiff, state } from '../_m45-lib/helpers';
 
 export default defineVideo({
   id: '5.2',
@@ -16,6 +16,7 @@ export default defineVideo({
     const p = r.page;
     await morePrivacy(r);
     await quietTours(r);
+    await noDevReloads(r);
     const g0 = (await state(r)).docs.globals;
     const before = JSON.stringify(g0.sections);
     await r.open('/store/edit');

@@ -3,7 +3,7 @@
 // to Ofertas. The delete is published only when nothing else is waiting; the redirects are removed at the end.
 import { defineVideo } from '../../lib/rec';
 import { morePrivacy, quietTours } from '../_m1-lib/helpers';
-import { EXAMPLE_TITLE, SEO_42, clean, ensureExample, examplePage, onlyOursPending, publishAllIfOurs, removeExample, removeRedirects } from '../_m45-lib/helpers';
+import { clean, ensureExample, EXAMPLE_TITLE, examplePage, noDevReloads, onlyOursPending, publishAllIfOurs, removeExample, removeRedirects, SEO_42 } from '../_m45-lib/helpers';
 
 export default defineVideo({
   id: '4.3',
@@ -16,6 +16,7 @@ export default defineVideo({
     const p = r.page;
     await morePrivacy(r);
     await quietTours(r);
+    await noDevReloads(r);
     // Start from the page as 4.2 leaves it: live, long address, no redirects.
     const doc = await examplePage(r);
     if (!doc || doc.slug !== 'promocoes-de-fim-de-ano' || !doc.publishedRev || doc.rev !== doc.publishedRev) await removeExample(r);
@@ -34,7 +35,7 @@ export default defineVideo({
     await r.say('Marcelo, Roberta: a página Promoções de fim de ano já está no ar. Neste vídeo, a gente encurta o endereço dela e, no fim, exclui a página.', {
       point: [
         [row, 'Promoções de fim de ano'],
-        [banner.getByRole('button', { name: /^Publicado/ }).first(), 'já está no ar'],
+        [banner.getByRole('button', { name: /Página · Publicado/ }).first(), 'já está no ar'],
       ],
     });
     await r.click(dots, 'Clique nos três pontinhos da página.');
@@ -93,7 +94,7 @@ export default defineVideo({
     await r.act(
       async () => {
         await publishOne.click();
-        await banner.getByRole('button', { name: /^Publicado/ }).first().waitFor({ timeout: 60_000 });
+        await banner.getByRole('button', { name: /Página · Publicado/ }).first().waitFor({ timeout: 60_000 });
         await p.waitForTimeout(1500);
         await p.keyboard.press('Escape');
         await p.waitForTimeout(500);
@@ -104,7 +105,7 @@ export default defineVideo({
       { target: publishOne },
     );
     await r.say('Publicado. Agora o endereço é barra ofertas, barra promocoes, e o antigo leva direto para ele.', {
-      point: [[banner.getByRole('button', { name: /^Publicado/ }).first(), 'Publicado']],
+      point: [[banner.getByRole('button', { name: /Página · Publicado/ }).first(), 'Publicado']],
     });
 
     // Taking it off the site: delete with a redirect

@@ -68,11 +68,20 @@ export default defineVideo({
       ],
     });
     const tree = p.getByRole('list', { name: 'Árvore de categorias' });
-    await r.click(tree.getByRole('button', { name: 'Parafusos', exact: true }), 'Abra Parafusos.');
-    await r.wait(800);
     const sheet = p.getByRole('dialog').last();
     const field = sheet.getByPlaceholder(/^Adicionar um filtro/);
-    await r.scroll(sheet.getByRole('heading', { name: /^Filtros/ }).first(), 'Desça até Filtros.', { align: 0.3 });
+    // Open and go straight to Filtros: the sheet's top still says "Dentro de: Top level" (ENGLISH-SEEN).
+    const parafusos = tree.getByRole('button', { name: 'Parafusos', exact: true });
+    await r.act(
+      async () => {
+        await parafusos.click();
+        await field.waitFor();
+        await p.waitForTimeout(500);
+        await field.evaluate((el) => el.scrollIntoView({ block: 'center', behavior: 'instant' as ScrollBehavior }));
+      },
+      'Abra Parafusos e desça até Filtros.',
+      { target: parafusos },
+    );
     await r.say('Está vazio. Vazio quer dizer que a loja mostra todos os filtros que os produtos têm, como você acabou de ver.', {
       point: [[field, 'Está vazio']],
     });

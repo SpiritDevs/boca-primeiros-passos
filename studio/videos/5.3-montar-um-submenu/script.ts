@@ -5,7 +5,7 @@
 import { readFileSync } from 'node:fs';
 import { defineVideo, type Rec } from '../../lib/rec';
 import { morePrivacy, quietTours } from '../_m1-lib/helpers';
-import { clean, ops, publishDocs, siteDiff, state } from '../_m45-lib/helpers';
+import { clean, noDevReloads, ops, publishDocs, siteDiff, state } from '../_m45-lib/helpers';
 
 /** The header as published when this video was planned (16/12): the menu must end exactly like this. */
 const START = '/Users/coreybaines/wb-tut/m53/snap-start.json';
@@ -23,14 +23,6 @@ async function restoreMenu(r: Rec) {
   const now = g.sections.find((s: any) => s.id === 's_header').data.departments;
   if (JSON.stringify(now) !== JSON.stringify(want))
     await ops(r, [{ op: 'section.set', docId: 'globals', sectionId: 's_header', path: 'departments', value: want }]);
-}
-
-/** The local builder is a Vite dev server, and other people edit its files while we film: each change reloads the
- * editor and closes the mega menu mid-take. Keep Vite's reload socket (ws://host/?token=…) open but silent in this
- * browser only. The editor's own live sync (/admin/ws…) is untouched. */
-export async function noDevReloads(r: Rec) {
-  const port = new URL(r.cfg.adminBase).port;
-  await r.context.routeWebSocket((u) => u.port === port && !u.pathname.startsWith('/admin'), () => {});
 }
 
 export default defineVideo({

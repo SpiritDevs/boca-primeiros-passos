@@ -1,0 +1,31 @@
+{
+  "resumo": "Quando o cliente aceita o orçamento, pelo WhatsApp, por telefone ou pelo link, você transforma o orçamento em pedido com os mesmos preços. Neste vídeo a Marina Exemplo vai pagar por Pix e buscar na Loja Itaipu: você cria o pedido, marca como pago, avisa que está pronto para retirada e registra a retirada.",
+  "passos": [
+    "Em Comércio › Orçamentos, abra a aba Com o cliente e clique no orçamento do cliente.",
+    "Clique em Transformar em pedido. O pedido novo já vem com o cliente, as peças e os preços.",
+    "Confira a Entrega (Retirada e a loja) e escolha o Pagamento. Para Pix, escolha Transferência bancária.",
+    "Clique em Criar pedido. O pedido fica aguardando a transferência.",
+    "Quando o dinheiro cair, anote a referência (se quiser) e clique em Marcar como pago.",
+    "Com as peças separadas no balcão, clique em Pronto para retirada. O cliente recebe um e-mail.",
+    "Quando o cliente buscar, escreva quem retirou e clique em Retirado."
+  ],
+  "dicas": [
+    "Só clique em Pronto para retirada quando as peças estiverem separadas no balcão. O cliente recebe o aviso na hora e já sai de casa.",
+    "Anote a referência do Pix ao marcar como pago. Fica fácil conferir com o extrato do banco no fim do mês.",
+    "Escreva o nome de quem retirou, principalmente quando é um funcionário da obra buscando para o patrão."
+  ],
+  "perguntas": [
+    {
+      "p": "O cliente precisa clicar em aceitar no link?",
+      "r": "Não. Se ele confirmar pelo WhatsApp ou por telefone, você mesmo transforma o orçamento em pedido."
+    },
+    {
+      "p": "E se ele quiser mudar uma quantidade antes de fechar?",
+      "r": "No pedido novo dá para mudar quantidades e preços antes de clicar em Criar pedido. Se o pedido já existe, use Editar pedido."
+    },
+    {
+      "p": "Por que o pedido não aparece em Para embalar logo que eu crio?",
+      "r": "Porque está aguardando a transferência. Quando você clica em Marcar como pago, ele passa para Para embalar."
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "resumo": "O site anota o que os clientes procuram na busca do alto da página. Em Complementos › Busca › Relatórios você vê os termos mais buscados e, o mais importante, o que procuraram e não acharam.",
+  "passos": [
+    "No site, a busca fica no alto da página. O cliente digita o nome ou a medida do item.",
+    "Quando a busca não acha nada, o cliente vê Nada encontrado e um botão para mandar uma foto pelo WhatsApp.",
+    "No painel, em Complementos, clique em Busca.",
+    "Clique em Relatórios e desça até as listas de termos.",
+    "Em Termos principais, veja o que os clientes mais procuram e se abriram algum resultado.",
+    "Em Termos sem resultados, veja o que procuraram e não acharam. Cadastre o produto ou escreva no nome dele a palavra que o cliente usa.",
+    "Em Termos sem resultado aberto, confira a foto e o nome dos produtos que apareceram e ninguém abriu."
+  ],
+  "dicas": [
+    "Uma vez por mês, abra Busca › Relatórios e leia os termos sem resultado. É uma lista de compras pronta.",
+    "Cliente escreve do jeito dele: 'veda rosca', 'fita veda', 'teflon'. Coloque essas palavras no nome ou na descrição do produto.",
+    "Só a busca do alto do site entra no relatório. Buscas no Google não aparecem aqui."
+  ],
+  "perguntas": [
+    {
+      "p": "O relatório mostra quem fez cada busca?",
+      "r": "Não. Ele guarda só o termo e quantas vezes foi buscado por dia. Nenhum nome, e-mail ou telefone. Termos que parecem e-mail ou telefone nem são anotados."
+    },
+    {
+      "p": "Cadastrei o produto que faltava. Preciso fazer mais alguma coisa?",
+      "r": "Um produto com o estado Publicado já aparece na busca. Se você mudou uma página, publique: a busca do site é atualizada quando você publica."
+    },
+    {
+      "p": "Posso ver as buscas de um período maior?",
+      "r": "Pode. No alto do relatório, troque 30 dias por outro período, como 90 dias."
+    }
+  ]
+}

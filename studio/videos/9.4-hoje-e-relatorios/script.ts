@@ -57,8 +57,8 @@ export default defineVideo({
     await r.say('Embaixo, os últimos pedidos, com o pagamento e a etapa de cada um.', {
       point: [
         [main.getByRole('heading', { name: 'Últimos pedidos' }), 'os últimos pedidos'],
-        [main.getByRole('cell', { name: 'Pago', exact: true }), 'o pagamento'],
-        [main.getByRole('cell', { name: 'Para embalar', exact: true }), 'a etapa'],
+        [main.getByRole('cell', { name: 'Pago', exact: true }).first(), 'o pagamento'],
+        [main.getByRole('cell', { name: 'Para embalar', exact: true }).first(), 'a etapa'],
       ],
     });
     const local = main.getByRole('combobox', { name: 'Local' });
