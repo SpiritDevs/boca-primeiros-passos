@@ -98,11 +98,14 @@ async function film(r: Rec) {
   await r.type(lib.getByRole('searchbox').or(lib.getByPlaceholder(/Pesquise seções/)).first(), 'produtos', 'Na busca da biblioteca, digite produtos.');
   await r.wait(800);
   const gridCard = lib.getByText(/^Produtos de uma categoria/).first();
-  const railCard = lib.getByText(/^Mais vendidos —/).first();
-  await r.say('Aparecem as seções da loja. Produtos é uma grade, com várias linhas. Carrossel de produtos é uma fileira que rola para o lado.', {
+  const shop = lib.getByRole('button', { name: /^Comércio \d+/ }).first();
+  await gridCard.scrollIntoViewIfNeeded();
+  await r.wait(500);
+  await rest(p);
+  await r.say('Aparecem as seções da loja, do Comércio. Produtos de uma categoria é uma grade, com várias linhas de produtos.', {
     point: [
-      [gridCard, 'Produtos é uma grade'],
-      [railCard, 'Carrossel de produtos'],
+      [shop, 'do Comércio'],
+      [gridCard, 'Produtos de uma categoria'],
     ],
   });
   const grid = frame.locator('[data-ve-type="commerce:grid"]').first();
@@ -250,6 +253,9 @@ async function film(r: Rec) {
   await r.wait(800);
   const rail = frame.locator('[data-ve-type="commerce:rail"]').first();
   const best = lib.getByText(/^Mais vendidos —/).first();
+  await r.say('O Carrossel de produtos é uma fileira só, que o cliente rola para o lado. Ocupa pouco espaço.', {
+    point: [[best, 'Carrossel de produtos']],
+  });
   await r.act(
     async () => {
       await best.click();
@@ -268,14 +274,24 @@ async function film(r: Rec) {
   await sheet.waitFor();
   await r.wait(800);
   const source = sheet.getByText('Mais vendidos', { exact: true }).first();
-  await r.click(source, 'A Boca vende por orçamento, então mais vendidos fica vazio. Clique em Mais vendidos para trocar…');
-  await r.click(p.getByRole('option', { name: 'Novidades' }), 'e escolha Novidades.');
-  await r.wait(2500);
-  await r.type(sheet.getByRole('textbox').first(), 'Chegaram na loja', 'Troque o título: Chegaram na loja.');
-  await r.wait(1500);
-  await r.say('O carrossel mostra os produtos mais novos do catálogo, sempre atualizado.', {
-    point: [[rail.locator('a[href*="/produtos/"]').first(), 'os produtos mais novos']],
+  const railCards = rail.locator('a[href*="/produtos/"]');
+  await r.say('Este carrossel vem com Mais vendidos: os produtos que mais saem entram sozinhos, e a lista se atualiza.', {
+    point: [
+      [source, 'Mais vendidos'],
+      [railCards.first(), 'entram sozinhos'],
+    ],
   });
+  await r.click(source, 'Em Produtos, você pode trocar.');
+  await r.say('Dá para mostrar Novidades, o que está Em promoção, ou uma categoria ou coleção, como na grade.', {
+    point: [
+      [p.getByRole('option', { name: 'Novidades' }), 'Novidades'],
+      [p.getByRole('option', { name: 'Em promoção' }), 'Em promoção'],
+      [p.getByRole('option', { name: 'Uma categoria ou coleção' }), 'uma categoria ou coleção'],
+    ],
+  });
+  await r.click(p.getByRole('option', { name: 'Mais vendidos' }), 'Aqui eu fico com Mais vendidos.');
+  await r.type(sheet.getByRole('textbox').first(), 'Os mais pedidos', 'Só troque o título: Os mais pedidos.');
+  await r.wait(1500);
   await r.click(sheet.getByRole('button', { name: 'Concluído' }), 'Clique em Concluído.');
   await r.wait(800);
   await rest(p);

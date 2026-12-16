@@ -1,0 +1,32 @@
+{
+  "resumo": "Como colocar produtos numa página do site: a grade Produtos, uma coleção manual escolhida à mão para uma campanha, e o Carrossel de produtos com os mais vendidos.",
+  "passos": [
+    "No editor, abra a página e clique em Adicionar uma seção (ou em Adicionar seção, na linha entre duas seções).",
+    "Na busca da biblioteca, digite produtos e clique em Produtos de uma categoria.",
+    "Clique na seção e depois em Editar produtos.",
+    "Troque o Título e, em Categoria ou coleção, escolha uma categoria da loja, como Buchas.",
+    "Para escolher os produtos à mão, clique em Nova coleção › Coleção manual, dê um nome e clique em Adicionar produtos.",
+    "Em Escolher produtos, busque, marque os produtos e clique em Adicionar. Troque Oculto para Visível e clique em Salvar coleção.",
+    "Para um carrossel, adicione Carrossel de produtos › Mais vendidos e, em Editar produtos, escolha o que ele mostra.",
+    "Quando a página estiver pronta, clique em Publicar página."
+  ],
+  "dicas": [
+    "Uma seção ligada a uma categoria se atualiza sozinha: produto novo na categoria aparece na página.",
+    "Use uma coleção manual quando quiser escolher os produtos e a ordem, como numa campanha da semana.",
+    "Deixe a coleção Visível: uma coleção oculta não aparece no site nem na lista da seção."
+  ],
+  "perguntas": [
+    {
+      "p": "Qual a diferença entre a grade Produtos e o Carrossel de produtos?",
+      "r": "A grade mostra os produtos em linhas, um embaixo do outro. O carrossel mostra uma fileira só, que o cliente rola para o lado. O carrossel ocupa menos espaço, bom para o fim de uma página."
+    },
+    {
+      "p": "Se eu mudar a coleção depois, preciso mexer na página?",
+      "r": "Não. A seção mostra o que estiver na coleção. Mude os produtos da coleção em Comércio › Produtos › Coleções e toda página que usa ela muda junto."
+    },
+    {
+      "p": "Os produtos aparecem no site assim que eu coloco a seção?",
+      "r": "No editor, sim, mas no site só depois de clicar em Publicar página. Os produtos em si já estão no ar; o que espera é a página."
+    }
+  ]
+}

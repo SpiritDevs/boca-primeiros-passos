@@ -120,14 +120,14 @@ export default defineVideo({
         [main.getByRole('row', { name: /^Orçamentos que viraram pedidos/ }), 'dos orçamentos'],
       ],
     });
-    await r.say('Produtos principais mostra o que mais vende. Até agora, o parafuso sextavado, com 300 unidades.', {
+    await r.say('Produtos principais mostra o que mais vende, em reais. Até agora, o parafuso sextavado vem na frente.', {
       point: [
         [main.getByRole('heading', { name: 'Produtos principais' }), 'Produtos principais'],
-        [main.getByRole('row', { name: /^Parafuso sextavado/ }), 'o parafuso sextavado'],
+        [main.getByRole('row', { name: /^Parafuso sextavado/ }).first(), 'o parafuso sextavado'],
       ],
     });
     await r.say('Com o tempo, essa lista mostra quais medidas não podem faltar no estoque.', {
-      point: [[main.getByRole('row', { name: /^Parafuso sextavado/ }), 'quais medidas']],
+      point: [[main.getByRole('row', { name: /^Parafuso sextavado/ }).first(), 'quais medidas']],
     });
   },
 });
