@@ -24,8 +24,8 @@
      {
       "_id": "tr2",
       "icon": "truck",
-      "title": "Entrega no mesmo dia",
-      "sub": "em toda Niterói"
+      "title": "Entrega em Niterói",
+      "sub": "prazo confirmado no orçamento"
      },
      {
       "_id": "tr3",
@@ -40,7 +40,8 @@
       "sub": "em até 7 dias"
      }
     ]
-   }
+   },
+   "hidden": true
   },
   {
    "id": "s_hero",
@@ -96,7 +97,7 @@
    "data": {
     "heading": "Como trabalhamos",
     "meta": "",
-    "body": "<p>Atendimento de balcão desde 1993: a equipe conhece cada medida de parafuso e ajuda a escolher o item certo para a obra, sem empurrar o que você não precisa.</p><ul><li><strong>Por unidade, caixa ou quilo.</strong> Leve só a quantidade que o trabalho pede.</li><li><strong>Mesmo preço nas duas lojas.</strong> Itaipu e Piratininga trabalham com a mesma tabela.</li><li><strong>Lista pelo WhatsApp.</strong> Mande a foto da lista, a loja separa e avisa quando estiver pronta.</li><li><strong>Entrega no mesmo dia.</strong> Pedidos até 15h saem no mesmo dia para a região de Niterói.</li></ul>"
+    "body": "<p>Atendimento de balcão desde 1993: a equipe conhece cada medida de parafuso e ajuda a escolher o item certo para a obra, sem empurrar o que você não precisa.</p><ul><li><strong>Por unidade, caixa ou quilo.</strong> Leve só a quantidade que o trabalho pede.</li><li><strong>Mesmo preço nas duas lojas.</strong> Itaipu e Piratininga trabalham com a mesma tabela.</li><li><strong>Lista pelo WhatsApp.</strong> Mande a foto da lista, a loja separa e avisa quando estiver pronta.</li><li><strong>Entrega em Niterói.</strong> O prazo e o frete são combinados no orçamento, conforme o bairro.</li></ul>"
    }
   },
   {
@@ -111,7 +112,8 @@
       "name": "Ciser",
       "link": {
        "label": "Ciser",
-       "href": "/loja/busca?q=Ciser"
+       "href": "https://wa.me/5521999487351?text=Ol%C3%A1!%20Vim%20do%20site%20e%20procuro%20produtos%20da%20marca%20Ciser.",
+       "newTab": true
       }
      },
      {
@@ -119,7 +121,8 @@
       "name": "Belenus",
       "link": {
        "label": "Belenus",
-       "href": "/loja/busca?q=Belenus"
+       "href": "https://wa.me/5521999487351?text=Ol%C3%A1!%20Vim%20do%20site%20e%20procuro%20produtos%20da%20marca%20Belenus.",
+       "newTab": true
       }
      },
      {
@@ -127,7 +130,7 @@
       "name": "Fischer",
       "link": {
        "label": "Fischer",
-       "href": "/loja/busca?q=Fischer"
+       "href": "brand:brand_bc_fischer"
       }
      },
      {
@@ -135,7 +138,8 @@
       "name": "Bosch",
       "link": {
        "label": "Bosch",
-       "href": "/loja/busca?q=Bosch"
+       "href": "https://wa.me/5521999487351?text=Ol%C3%A1!%20Vim%20do%20site%20e%20procuro%20produtos%20da%20marca%20Bosch.",
+       "newTab": true
       }
      },
      {
@@ -143,7 +147,8 @@
       "name": "Vonder",
       "link": {
        "label": "Vonder",
-       "href": "/loja/busca?q=Vonder"
+       "href": "https://wa.me/5521999487351?text=Ol%C3%A1!%20Vim%20do%20site%20e%20procuro%20produtos%20da%20marca%20Vonder.",
+       "newTab": true
       }
      },
      {
@@ -151,7 +156,8 @@
       "name": "Tramontina",
       "link": {
        "label": "Tramontina",
-       "href": "/loja/busca?q=Tramontina"
+       "href": "https://wa.me/5521999487351?text=Ol%C3%A1!%20Vim%20do%20site%20e%20procuro%20produtos%20da%20marca%20Tramontina.",
+       "newTab": true
       }
      },
      {
@@ -159,7 +165,8 @@
       "name": "Placo",
       "link": {
        "label": "Placo",
-       "href": "/loja/busca?q=Placo"
+       "href": "https://wa.me/5521999487351?text=Ol%C3%A1!%20Vim%20do%20site%20e%20procuro%20produtos%20da%20marca%20Placo.",
+       "newTab": true
       }
      },
      {
@@ -167,7 +174,8 @@
       "name": "Pial Legrand",
       "link": {
        "label": "Pial Legrand",
-       "href": "/loja/busca?q=Pial%20Legrand"
+       "href": "https://wa.me/5521999487351?text=Ol%C3%A1!%20Vim%20do%20site%20e%20procuro%20produtos%20da%20marca%20Pial%20Legrand.",
+       "newTab": true
       }
      },
      {
@@ -175,7 +183,8 @@
       "name": "3M",
       "link": {
        "label": "3M",
-       "href": "/loja/busca?q=3M"
+       "href": "https://wa.me/5521999487351?text=Ol%C3%A1!%20Vim%20do%20site%20e%20procuro%20produtos%20da%20marca%203M.",
+       "newTab": true
       }
      },
      {
@@ -183,7 +192,8 @@
       "name": "Tigre",
       "link": {
        "label": "Tigre",
-       "href": "/loja/busca?q=Tigre"
+       "href": "https://wa.me/5521999487351?text=Ol%C3%A1!%20Vim%20do%20site%20e%20procuro%20produtos%20da%20marca%20Tigre.",
+       "newTab": true
       }
      }
     ]
@@ -195,7 +205,7 @@
    "preset": "default",
    "data": {
     "heading": "Nossas lojas na Região Oceânica",
-    "body": "Duas lojas a 10 minutos uma da outra, com os mesmos preços. Retire após nossa confirmação ou receba no mesmo dia.",
+    "body": "Duas lojas a 10 minutos uma da outra, com os mesmos preços. Retire após nossa confirmação ou peça a entrega, com prazo combinado no orçamento.",
     "primaryCta": {
      "label": "Ver lojas no mapa",
      "href": "/lojas"

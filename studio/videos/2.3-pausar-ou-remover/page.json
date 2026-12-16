@@ -1,0 +1,31 @@
+{
+  "resumo": "Como tirar o acesso de alguém da equipe: Desativar acesso para uma pausa que dá para desfazer, e Remover de Boca para quem saiu da loja. E como cancelar um convite que ainda não foi aceito.",
+  "passos": [
+    "Abra Usuários e clique na pessoa.",
+    "Abra Acesso, o ícone do escudo, e desça até Conta.",
+    "Para uma pausa, clique em Desativar e confirme em Desativar acesso. Na lista, a pessoa aparece como Desativado.",
+    "Para devolver o acesso, abra a ficha dela de novo e clique em Ativar. Ela entra com a mesma senha.",
+    "Para tirar de vez, clique em Remover e confirme em Remover de Boca. A senha dela é apagada, mas o nome continua nas edições que ela fez.",
+    "Para desfazer um convite que ainda não foi aceito, clique nos três pontinhos do convite, em Cancelar convite, e confirme.",
+    "Ninguém muda o próprio acesso, e o painel não deixa remover o último Administrador."
+  ],
+  "dicas": [
+    "Saiu da loja? Remova o acesso no mesmo dia.",
+    "Férias ou licença? Use Desativar: tudo fica como estava e volta com um clique.",
+    "Se mudar de ideia depois de remover alguém, é só mandar um convite novo."
+  ],
+  "perguntas": [
+    {
+      "p": "Se eu remover um funcionário, o que ele mudou no site some?",
+      "r": "Não. As páginas, fotos e textos continuam como estão, e o nome dele fica no histórico das edições."
+    },
+    {
+      "p": "Qual a diferença entre Desativar e Remover?",
+      "r": "Desativar é uma pausa: a pessoa não entra, mas volta com um clique em Ativar, com a mesma senha. Remover tira a pessoa de Boca e apaga a senha; para voltar, só com um convite novo."
+    },
+    {
+      "p": "Posso remover a minha própria conta?",
+      "r": "Não. Ninguém muda o próprio acesso. Peça a outro Proprietário ou Administrador. E o último Administrador nunca pode ser removido, para a Boca não ficar sem ninguém no comando."
+    }
+  ]
+}

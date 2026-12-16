@@ -24,8 +24,8 @@
      {
       "_id": "tr2",
       "icon": "truck",
-      "title": "Entrega no mesmo dia",
-      "sub": "em toda Niterói"
+      "title": "Entrega em Niterói",
+      "sub": "prazo confirmado no orçamento"
      },
      {
       "_id": "tr3",
@@ -40,7 +40,8 @@
       "sub": "em até 7 dias"
      }
     ]
-   }
+   },
+   "hidden": true
   },
   {
    "id": "s_hero",
@@ -72,13 +73,13 @@
      },
      {
       "_id": "q2",
-      "question": "Vocês entregam no mesmo dia?",
-      "answer": "<p>Sim, em toda a região de Niterói. Pedidos confirmados até as 15h saem no mesmo dia; depois disso, no dia útil seguinte. O frete é combinado no orçamento, conforme o bairro e o volume.</p>"
+      "question": "Vocês fazem entrega?",
+      "answer": "<p>Sim, na região de Niterói. O prazo e o frete são combinados no orçamento, conforme o bairro e o volume do pedido.</p>"
      },
      {
       "_id": "q3",
-      "question": "O estoque do site é o da loja?",
-      "answer": "<p>É a quantidade na loja escolhida em “Sua loja”. Ela é atualizada ao longo do dia; para quantidades grandes, a equipe confirma no WhatsApp antes de separar.</p>"
+      "question": "O site mostra o estoque das lojas?",
+      "answer": "<p>Não. O site não mostra a quantidade em estoque. A equipe confirma a disponibilidade de cada item no orçamento, antes de separar o pedido.</p>"
      },
      {
       "_id": "q4",
@@ -117,7 +118,7 @@
      },
      {
       "_id": "pt3",
-      "text": "Entrega no mesmo dia"
+      "text": "Entrega combinada no orçamento"
      }
     ],
     "primary": {
@@ -134,7 +135,7 @@
  ],
  "seo": {
   "title": "Perguntas frequentes | Boca dos Parafusos",
-  "description": "Retirada na loja, entrega no mesmo dia, venda por unidade ou quilo, trocas e pagamento: as respostas do balcão da Boca dos Parafusos."
+  "description": "Retirada na loja, entrega em Niterói, venda por unidade ou quilo, trocas e pagamento: as respostas do balcão da Boca dos Parafusos."
  },
  "rev": 48,
  "publishedRev": 48,
